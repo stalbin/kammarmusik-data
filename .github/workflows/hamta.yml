@@ -1,0 +1,62 @@
+# Hämtar kammarmusikkonserter från arrangörernas webbplatser och lägger konserter.json här i datarepot, som appen läser
+# (raw.githubusercontent.com). Körs varje natt och kan startas för hand: Actions → "Hämta konserter" → Run workflow.
+# Koden (hämtaren) ligger i det privata repot stalbin/kammarmusik-i-sverige och hämtas med CODE_DEPLOY_KEY,
+# en läsnyckel som är inlagd som "deploy key" där.
+# Hämtaren följer robots.txt (Disallow och Crawl-delay) och hämtar högst en sida i sekunden per webbplats; därför tar en
+# körning ungefär 25 minuter. Biljett- och Nortic-cachen (cache/) sparas här så att sidor inte hämtas om varje natt.
+name: Hämta konserter
+
+on:
+  schedule:
+    - cron: "15 1 * * *"   # 01:15 UTC (02:15 svensk vintertid)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hamta
+  cancel-in-progress: false
+
+jobs:
+  hamta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hämta koden
+        uses: actions/checkout@v4
+        with:
+          repository: stalbin/kammarmusik-i-sverige
+          ssh-key: ${{ secrets.CODE_DEPLOY_KEY }}
+          path: kod
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installera
+        run: pip install -r kod/scraper/requirements.txt
+
+      - name: Förra körningens data och cache
+        run: |
+          # Förra datafilen behövs: arrangörer vars sida inte svarar behåller sina konserter till nästa natt
+          cp konserter.json kod/data/konserter.json
+          cp cache/*.json kod/data/ 2>/dev/null || true
+
+      - name: Hämta
+        run: python kod/scraper/run.py
+
+      - name: Publicera
+        run: |
+          cp kod/data/konserter.json konserter.json
+          cp kod/data/status.json status.json
+          cp kod/data/biljett-cache.json kod/data/nortic-cache.json cache/
+          cp kod/play-store/privacy-policy.md privacy-policy.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A konserter.json status.json cache privacy-policy.md
+          if git diff --cached --quiet; then echo "Ingen ny data"; exit 0; fi
+          git commit -m "Data $(date -u +%F)"
+          git push
