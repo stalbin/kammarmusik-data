@@ -3,37 +3,37 @@
   "id": "kammarmusikens-vanner-i-allhelgonakyrkan",
   "count": 7,
   "error": "",
-  "seconds": 6.4
+  "seconds": 24.5
  },
  {
   "id": "kammaren",
   "count": 20,
   "error": "",
-  "seconds": 3.5
+  "seconds": 3.3
  },
  {
   "id": "musik-i-immanuel",
   "count": 14,
   "error": "",
-  "seconds": 2.2
+  "seconds": 1.6
  },
  {
   "id": "musik-pa-udden",
   "count": 2,
   "error": "",
-  "seconds": 2.1
+  "seconds": 1.9
  },
  {
   "id": "piano-visions",
   "count": 7,
   "error": "",
-  "seconds": 1.4
+  "seconds": 1.0
  },
  {
   "id": "uppsala-kammarmusikforening",
   "count": 6,
   "error": "",
-  "seconds": 0.8
+  "seconds": 0.6
  },
  {
   "id": "foreningen-musik-i-gryt",
@@ -45,29 +45,29 @@
   "id": "linkopings-kammarmusikforening",
   "count": 8,
   "error": "",
-  "seconds": 6.2
+  "seconds": 5.6
  },
  {
   "id": "vadstena-akademien",
   "count": 11,
   "error": "",
-  "seconds": 1.3
+  "seconds": 0.4
  },
  {
   "id": "vaxjo-konsertforening",
   "count": 5,
   "error": "",
-  "seconds": 1.2
+  "seconds": 0.9
  },
  {
   "id": "aspelands-musikforening",
   "count": 3,
   "error": "",
-  "seconds": 3.2
+  "seconds": 2.6
  },
  {
   "id": "oskarshamns-kammarmusikforening",
-  "count": 1,
+  "count": 5,
   "error": "",
   "seconds": 2.4
  },
@@ -75,7 +75,7 @@
   "id": "sevedebygdens-musikforening",
   "count": 3,
   "error": "",
-  "seconds": 2.2
+  "seconds": 2.4
  },
  {
   "id": "musikaliska-sallskapet-i-visby",
@@ -87,13 +87,13 @@
   "id": "vamlingbo-kammarmusikfestival",
   "count": 0,
   "error": "",
-  "seconds": 0.4
+  "seconds": 0.2
  },
  {
   "id": "kammarmusikforeningen-pro-musica",
   "count": 1,
   "error": "",
-  "seconds": 0.6
+  "seconds": 0.4
  },
  {
   "id": "music-masters",
@@ -105,13 +105,13 @@
   "id": "helsingborgs-kammarmusikforening",
   "count": 6,
   "error": "",
-  "seconds": 2.9
+  "seconds": 3.2
  },
  {
   "id": "lunds-kammarmusiksallskap",
   "count": 7,
   "error": "",
-  "seconds": 4.3
+  "seconds": 4.0
  },
  {
   "id": "osby-konsertforening",
@@ -123,139 +123,139 @@
   "id": "ribbingsberg-konsert-galleri",
   "count": 1,
   "error": "",
-  "seconds": 2.3
+  "seconds": 1.9
  },
  {
   "id": "sallskapet-pro-musica",
   "count": 1,
   "error": "",
-  "seconds": 3.3
+  "seconds": 3.1
  },
  {
   "id": "falkenbergs-konsertforening",
   "count": 5,
   "error": "",
-  "seconds": 7.3
+  "seconds": 6.9
  },
  {
   "id": "halmstads-konsertforening",
   "count": 7,
   "error": "",
-  "seconds": 1.2
+  "seconds": 1.0
  },
  {
   "id": "laholms-konsertforening",
   "count": 2,
   "error": "",
-  "seconds": 2.3
+  "seconds": 2.0
  },
  {
   "id": "varbergs-konsertforening",
   "count": 4,
   "error": "",
-  "seconds": 0.9
+  "seconds": 0.6
  },
  {
   "id": "frontside",
   "count": 11,
   "error": "",
-  "seconds": 23.4
+  "seconds": 17.0
  },
  {
   "id": "pianosallskapet-i-vast",
   "count": 12,
   "error": "",
-  "seconds": 3.2
+  "seconds": 2.9
  },
  {
   "id": "kammarmusik-i-lerum",
   "count": 4,
   "error": "",
-  "seconds": 1.2
+  "seconds": 0.8
  },
  {
   "id": "kammarmusiken-i-boras",
   "count": 4,
   "error": "",
-  "seconds": 2.2
+  "seconds": 3.8
  },
  {
   "id": "lidkopings-konsertforening",
   "count": 6,
   "error": "",
-  "seconds": 12.9
+  "seconds": 13.8
  },
  {
   "id": "trollhattans-konsertforening",
   "count": 7,
   "error": "",
-  "seconds": 3.3
+  "seconds": 16.7
  },
  {
   "id": "vanersborgs-musikforening",
   "count": 5,
   "error": "",
-  "seconds": 4.4
+  "seconds": 4.3
  },
  {
   "id": "torsby-kammarmusikvanner",
   "count": 1,
   "error": "",
-  "seconds": 0.4
+  "seconds": 0.2
  },
  {
   "id": "orebro-kammarmusikforening",
   "count": 6,
   "error": "",
-  "seconds": 3.2
+  "seconds": 2.9
  },
  {
   "id": "arboga-musikforening",
   "count": 3,
   "error": "",
-  "seconds": 1.2
+  "seconds": 0.6
  },
  {
   "id": "kopings-kammarmusikforening",
-  "count": 1,
+  "count": 0,
   "error": "",
-  "seconds": 1.6
+  "seconds": 1.4
  },
  {
   "id": "spelrum-kammarmusik-i-falun",
   "count": 4,
   "error": "",
-  "seconds": 1.2
+  "seconds": 0.7
  },
  {
   "id": "gavle-kammarmusikforening",
   "count": 3,
   "error": "",
-  "seconds": 5.5
+  "seconds": 5.4
  },
  {
   "id": "kilafors-kammarmusikforening",
   "count": 4,
   "error": "",
-  "seconds": 2.0
+  "seconds": 0.9
  },
  {
   "id": "musik-i-ljusdal",
   "count": 3,
   "error": "",
-  "seconds": 183.5
+  "seconds": 183.3
  },
  {
   "id": "norra-halsinglands-konsertforening",
-  "count": 4,
+  "count": 5,
   "error": "",
-  "seconds": 5.7
+  "seconds": 6.9
  },
  {
   "id": "sandvikens-kammarmusikforening",
   "count": 5,
   "error": "",
-  "seconds": 0.7
+  "seconds": 1.9
  },
  {
   "id": "soderhamns-kammarmusikforening",
@@ -267,37 +267,37 @@
   "id": "lulea-kammarmusikforening",
   "count": 4,
   "error": "",
-  "seconds": 2.0
+  "seconds": 1.0
  },
  {
   "id": "pitebygdens-musikforbund",
-  "count": 1,
+  "count": 0,
   "error": "",
-  "seconds": 1.2
+  "seconds": 1.7
  },
  {
   "id": "kulturforeningen-katrina",
   "count": 1,
   "error": "",
-  "seconds": 1.4
+  "seconds": 1.0
  },
  {
   "id": "eric-ericson-choral-centre",
   "count": 4,
   "error": "",
-  "seconds": 4.1
+  "seconds": 3.7
  },
  {
   "id": "lumen-project",
   "count": 1,
   "error": "",
-  "seconds": 0.4
+  "seconds": 0.3
  },
  {
   "id": "karlskoga-konsertforening",
   "count": 1,
   "error": "",
-  "seconds": 5.7
+  "seconds": 5.1
  },
  {
   "id": "levande-musik",
@@ -309,7 +309,7 @@
   "id": "mariakyrkan-ystad-lunchkonserter",
   "count": 0,
   "error": "",
-  "seconds": 22.6
+  "seconds": 21.2
  },
  {
   "id": "bohuslans-kammarmusikfestival",
@@ -327,31 +327,31 @@
   "id": "festival-omodernt",
   "count": 7,
   "error": "",
-  "seconds": 8.0
+  "seconds": 7.7
  },
  {
   "id": "lycka-kammarmusikfestival",
   "count": 1,
   "error": "",
-  "seconds": 0.8
+  "seconds": 0.6
  },
  {
   "id": "musik-i-kullabygden",
   "count": 1,
   "error": "",
-  "seconds": 1.2
+  "seconds": 0.8
  },
  {
   "id": "kalvfestivalen",
   "count": 1,
   "error": "",
-  "seconds": 4.1
+  "seconds": 4.3
  },
  {
   "id": "storkyrkan-st-jacob",
-  "count": 50,
+  "count": 49,
   "error": "",
-  "seconds": 0.6
+  "seconds": 0.5
  },
  {
   "id": "lindome-lordagsmusik",
