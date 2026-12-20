@@ -1,6 +1,6 @@
 {
 "version": 1,
-"generated": "2026-12-19T06:19:52+00:00",
+"generated": "2026-12-20T06:31:38+00:00",
 "source": "Arrangörernas egna webbplatser; konserthusen via EU Concerts",
 "genres": [
 "Kammarmusik",
@@ -9,7 +9,8 @@
 "Orgel",
 "Tidig musik",
 "Orkester",
-"Barn & familj"
+"Barn & familj",
+"Jazz"
 ],
 "counties": [
 "Stockholms län",
@@ -40,7 +41,9 @@
 "member": true,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://kammarmusikens-vanner.se"
+"web": "https://kammarmusikens-vanner.se",
+"logo": "https://kammarmusikens-vanner.se/wp-content/uploads/2022/10/logga-Notext_280.png",
+"photo": "https://kammarmusikens-vanner.se/wp-content/uploads/2022/10/spiran.png"
 },
 {
 "id": "kammaren",
@@ -85,7 +88,8 @@
 "member": true,
 "city": "Uppsala",
 "county": "Uppsala län",
-"web": "https://kammarmusikiuppsala.se/generalprogram.html"
+"web": "https://kammarmusikiuppsala.se/generalprogram.html",
+"logo": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikiuppsala.se/media/kammarmusikiuppsala.se/onewebmedia/Kammarmusikfo%CC%88reningen-logga.png?etag=W%2F%2224b89-14f8aa87520%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=265%2B68"
 },
 {
 "id": "foreningen-musik-i-gryt",
@@ -94,7 +98,8 @@
 "member": true,
 "city": "Stjärnhov",
 "county": "Södermanlands län",
-"web": "https://musikigryt.se/program"
+"web": "https://musikigryt.se/program",
+"logo": "https://musikigryt.se/assets/mig-logo-D-xqgO13.png"
 },
 {
 "id": "linkopings-kammarmusikforening",
@@ -274,7 +279,10 @@
 "member": true,
 "city": "Göteborg",
 "county": "Västra Götalands län",
-"web": "https://www.frontside-festival.se/sv/coming-up-festival-2027/"
+"web": "https://www.frontside-festival.se/sv/coming-up-festival-2027/",
+"theme": "Under ytan",
+"logo": "https://www.frontside-festival.se/wp-content/uploads/2025/12/favico.png",
+"photo": "https://www.frontside-festival.se/wp-content/uploads/2026/10/diving-into-blue-seascape-exploring-underwater-beauty-generated-by-ai-scaled.jpg"
 },
 {
 "id": "pianosallskapet-i-vast",
@@ -283,7 +291,8 @@
 "member": true,
 "city": "Göteborg",
 "county": "Västra Götalands län",
-"web": "https://www.pianosallskapetivast.se/konserter1.html"
+"web": "https://www.pianosallskapetivast.se/konserter1.html",
+"logo": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/published/pianosallskapetivast-170920.jpg?1506425707"
 },
 {
 "id": "kammarmusik-i-lerum",
@@ -319,7 +328,8 @@
 "member": true,
 "city": "Trollhättan",
 "county": "Västra Götalands län",
-"web": "http://www.trollhattanskonsertforening.se"
+"web": "http://www.trollhattanskonsertforening.se",
+"logo": "https://www.trollhattanskonsertforening.se/wp-content/uploads/2014/02/tkf_logo_final.png"
 },
 {
 "id": "vanersborgs-musikforening",
@@ -328,7 +338,8 @@
 "member": true,
 "city": "Vänersborg",
 "county": "Västra Götalands län",
-"web": "https://www.vanersborgsmusikforening.se/program/"
+"web": "https://www.vanersborgsmusikforening.se/program/",
+"logo": "https://www-static.vanersborgsmusikforening.se/wp-content/uploads/2019/12/vmf_logo.png"
 },
 {
 "id": "torsby-kammarmusikvanner",
@@ -346,7 +357,8 @@
 "member": true,
 "city": "Örebro",
 "county": "Örebro län",
-"web": "https://www.orebrokammarmusik.se/konserter/"
+"web": "https://www.orebrokammarmusik.se/konserter/",
+"logo": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/332f8e53-1eea-4d84-b7d9-519d6231fce3/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1796921955299"
 },
 {
 "id": "arboga-musikforening",
@@ -391,7 +403,8 @@
 "member": true,
 "city": "Kilafors",
 "county": "Gävleborgs län",
-"web": "http://www.kikamusik.se/"
+"web": "http://www.kikamusik.se/",
+"logo": "https://www-static.kikamusik.se/wp-content/uploads/2020/10/KiKalogga-med-kvist.jpg"
 },
 {
 "id": "musik-i-ljusdal",
@@ -436,7 +449,8 @@
 "member": true,
 "city": "Luleå",
 "county": "Norrbottens län",
-"web": "http://www.lkmf.se/"
+"web": "http://www.lkmf.se/",
+"logo": "http://www.lkmf.se/wp-content/uploads/2012/10/cropped-lkmfhuvud221.jpg"
 },
 {
 "id": "pitebygdens-musikforbund",
@@ -463,7 +477,8 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://www.ericsonchoralcentre.se/events/"
+"web": "https://www.ericsonchoralcentre.se/events/",
+"logo": "https://www.ericsonchoralcentre.se/wp-content/uploads/EIC-20th-gold-3.png"
 },
 {
 "id": "lumen-project",
@@ -508,7 +523,8 @@
 "member": false,
 "city": "Orust",
 "county": "Västra Götalands län",
-"web": "https://k-v.se/festivaler/"
+"web": "https://k-v.se/festivaler/",
+"logo": "https://k-v.se/wp-content/uploads/2026/07/KV-logo-vit-tvarader-4.gif"
 },
 {
 "id": "the-funas-festival",
@@ -517,7 +533,8 @@
 "member": false,
 "city": "Funäsdalen",
 "county": "Jämtlands län",
-"web": "https://k-v.se/festivaler/"
+"web": "https://k-v.se/festivaler/",
+"logo": "https://k-v.se/wp-content/uploads/2026/07/KV-logo-vit-tvarader-4.gif"
 },
 {
 "id": "festival-omodernt",
@@ -526,7 +543,8 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://omodernt.com/festival"
+"web": "https://omodernt.com/festival",
+"logo": "https://omodernt.com/pagespeed_static/1.JiBnMqyl6S.gif"
 },
 {
 "id": "lycka-kammarmusikfestival",
@@ -535,7 +553,8 @@
 "member": false,
 "city": "Karlskrona",
 "county": "Blekinge län",
-"web": "https://www.lyckafestival.com/"
+"web": "https://www.lyckafestival.com/",
+"logo": "https://impro.usercontent.one/appid/oneComWsb/domain/lyckafestival.com/media/lyckafestival.com/onewebmedia/LoggaText800Transp.gif?etag=W%2F%225b78-158e87b8d28%22&sourceContentType=image%2Fgif&ignoreAspectRatio&resize=273%2B142&png&extract=7%2B0%2B262%2B142"
 },
 {
 "id": "musik-i-kullabygden",
@@ -544,7 +563,9 @@
 "member": false,
 "city": "Höganäs",
 "county": "Skåne län",
-"web": "https://www.musikikullabygd.se/"
+"web": "https://www.musikikullabygd.se/",
+"logo": "https://images.squarespace-cdn.com/content/v1/64f58899a239d6749b074bf0/f958486c-f9ce-4351-b41c-e6a25c6b274a/MiKLogo_UtanPayOf_sedan1946_black.png?format=1500w",
+"photo": "http://static1.squarespace.com/static/64f58899a239d6749b074bf0/t/657aa3a8f31b6206f4eb8f48/1702536104317/MiKLogo2023.png?format=1500w"
 },
 {
 "id": "kalvfestivalen",
@@ -562,7 +583,9 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling"
+"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "lindome-lordagsmusik",
@@ -571,7 +594,9 @@
 "member": false,
 "city": "Lindome",
 "county": "Västra Götalands län",
-"web": "https://www.svenskakyrkan.se/lindome"
+"web": "https://www.svenskakyrkan.se/lindome",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "ludvika-ulrika-kyrka",
@@ -580,7 +605,9 @@
 "member": false,
 "city": "Ludvika",
 "county": "Dalarnas län",
-"web": "https://www.svenskakyrkan.se/ludvika"
+"web": "https://www.svenskakyrkan.se/ludvika",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "st-staffans-forsamling",
@@ -598,7 +625,9 @@
 "member": false,
 "city": "Södertälje",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/sodertalje"
+"web": "https://www.svenskakyrkan.se/sodertalje",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "konserthuset-stockholm",
@@ -607,7 +636,9 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://www.konserthuset.se"
+"web": "https://www.konserthuset.se",
+"logo": "https://www.konserthuset.se/globalassets/logo/logo4.svg",
+"photo": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/vicki_powell_2020_1200x832.jpg"
 },
 {
 "id": "goteborgs-konserthus",
@@ -661,52 +692,12 @@
 "member": false,
 "city": "Malmö",
 "county": "Skåne län",
-"web": "https://malmolive.se"
+"web": "https://malmolive.se",
+"logo": "https://malmolive.se/themes/custom/malmo_live_emulsify/images/malmolive.svg",
+"photo": "https://malmolive.se/sites/default/files/2022/08/Malmo%20Live%20Konserthuset.jpeg"
 }
 ],
 "events": [
-{
-"id": "lindome-lordagsmusik:2026-12-19:1600:l-rdagsmusik-julkonsert",
-"title": "Lördagsmusik - Julkonsert",
-"genre": "Kammarmusik",
-"date": "2026-12-19",
-"time": "16:00",
-"endTime": "",
-"church": "Lindome kyrka",
-"parish": "Lindome kyrka Lördagsmusik",
-"city": "Lindome",
-"county": "Västra Götalands län",
-"url": "https://www.svenskakyrkan.se/kalender?eventId=06f73594c68d4df2af9ee1e0b1f255a6",
-"ticketUrl": "",
-"status": "",
-"description": "",
-"kind": "Kyrka",
-"member": false,
-"arranger": "lindome-lordagsmusik",
-"lat": 57.57748,
-"lon": 12.10929
-},
-{
-"id": "trollhattans-konsertforening:2026-12-19:1700:julkonsert-med-trollh-ttans-kammark-r",
-"title": "Julkonsert med Trollhättans Kammarkör",
-"genre": "Kör & vokal",
-"date": "2026-12-19",
-"time": "17:00",
-"endTime": "",
-"church": "Pingstkyrkan, Trollhättan",
-"parish": "Trollhättans konsertförening",
-"city": "Trollhättan",
-"county": "Västra Götalands län",
-"url": "https://www.trollhattanskonsertforening.se/",
-"ticketUrl": "",
-"status": "",
-"description": "",
-"kind": "Förening",
-"member": true,
-"arranger": "trollhattans-konsertforening",
-"lat": 58.28649,
-"lon": 12.2869
-},
 {
 "id": "eu:goteborgs-konserthus:2026-12-21::n-tkn-pparen-klassisk-julbalett-med-str-",
 "title": "Nötknäpparen – klassisk julbalett med stråkkvartett",
@@ -726,7 +717,8 @@
 "description": "Världsklassföreställning av Etoile Production. Den världsberömda baletten Nötknäpparen framförd av ukrainska balettstjärnor blir en magisk julklapp till hela familjen! Måndag 21 december 2026 15.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/05/nutcracker-1920x1080-empty-1920x860.png"
 },
 {
 "id": "ludvika-ulrika-kyrka:2026-12-23:1700:julkonsert",
@@ -831,7 +823,8 @@
 "member": true,
 "arranger": "ribbingsberg-konsert-galleri",
 "cityLat": 55.55653,
-"cityLon": 14.35037
+"cityLon": 14.35037,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/ribbingsberg.com/media/ribbingsberg.com/onewebmedia/DSC00671%20kopiera.jpg?etag=W%2F%227c0dc-1a22c532ff8%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=553%2B368&quality=85"
 },
 {
 "id": "kammarmusikens-vanner-i-allhelgonakyrkan:2026-12-28:1800:kvah-s-mellandagskonsert",
@@ -852,7 +845,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Dragarbild_mellandagskonsert-1024x683.jpg"
 },
 {
 "id": "kammarmusikforeningen-pro-musica:2026-12-29:1900:ny-rskonsert-med-karlshamns-kammark-r-oc",
@@ -873,7 +867,8 @@
 "member": true,
 "arranger": "kammarmusikforeningen-pro-musica",
 "lat": 56.17139,
-"lon": 14.86216
+"lon": 14.86216,
+"image": "https://images.squarespace-cdn.com/content/v1/5ff6d590eaa9b578ef9d98c1/9e172b9e-a0c5-4fae-b831-fd7036925fa6/nyarskonsertkarlshamn.png"
 },
 {
 "id": "oskarshamns-kammarmusikforening:2026-12-31:1500:camerata-nordica-ny-rskonsert-2027",
@@ -894,7 +889,8 @@
 "member": true,
 "arranger": "oskarshamns-kammarmusikforening",
 "cityLat": 57.26455,
-"cityLon": 16.44837
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/New-Year-16-9.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2026-12-31:1600:ny-rskonsert",
@@ -957,7 +953,8 @@
 "member": true,
 "arranger": "sevedebygdens-musikforening",
 "cityLat": 57.66588,
-"cityLon": 15.85515
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/New-Year-16-9.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-01-06:1600:gl-ns-ver-sj-och-strand",
@@ -1062,7 +1059,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://osbykonsertforening.weebly.com/uploads/5/6/6/4/5664522/published/per-gross.jpg?1797588806"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-01-12:1900:pianisten-gustav-piekut",
@@ -1083,7 +1081,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/GustavPiekut.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-13:1212:lunchmusik",
@@ -1146,7 +1145,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000389-29e4429e46/x1080_Gustav-Piekut.jpeg?ph=28789afd2c"
 },
 {
 "id": "frontside:2027-01-15:1215:skiftningar",
@@ -1188,7 +1188,8 @@
 "description": "Dansk lekfullhet med Gade och slaviska tongångar hos Pejačević. Niels W. Gades tredje och sista violinsonat är både varmt romantisk och lekfull. Gade var under 1800-talet Danmarks internationellt mest uppmärksammade tonsättare och kompis med Felix Mendelssohn-Bartholdy. Gade var själv en framstående violinist och skrev förutom de tre sonaterna också en violinkonsert. Profilstark under sin levnad var också kroatiska Dora Pejacevic. Hon började skriva musik redan som tolvåring och turnerade i början av 1900-talet som pianosolist i egna verk. I hennes musik finns drag av Wagner, Brahms och Bruckner, men den är också starkt personlig – här med vissa slaviska inslag.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/soppa-15-jan-ns-1400x832.jpg"
 },
 {
 "id": "frontside:2027-01-15:1800:mellan-yta-och-djup",
@@ -1251,7 +1252,8 @@
 "member": true,
 "arranger": "falkenbergs-konsertforening",
 "cityLat": 56.90552,
-"cityLon": 12.49118
+"cityLon": 12.49118,
+"image": "http://falkenbergskonsertforening.se/program-26-27/7/ad.jpeg"
 },
 {
 "id": "frontside:2027-01-16:1500:sjunkna-v-rldar",
@@ -1293,7 +1295,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "lat": 58.41139,
-"lon": 15.62492
+"lon": 15.62492,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2026-2027-ut2_1-1.jpg/bd7e2af65ce179b8e41cba5943dc8b8f/2026-2027-ut2_1-1.jpg"
 },
 {
 "id": "frontside:2027-01-16:1900:dolda-landskap",
@@ -1335,7 +1338,8 @@
 "description": "Musik mellan himmel och jord med Sara Parkman och Maria W Horn. I STHLM Blue Tide välkomnas sådant som trotsar färdiga mallar – musik och musiker som inte enkelt låter sig kategoriseras. Funeral Folk är ett musikaliskt samarbete mellan Sara Parkman, Maria W Horn och Mats Erlandsson. Debutalbumet Funeral Folk släpptes 2022 och musiken har sedan dess framförts på festivaler och scener runt om i Europa. Det som började som ett samarbete mellan barndomsvännerna Maria W Horn och Sara Parkman har med tiden utvecklats till en trio, där Mats Erlandsson bidrar med cittra, sång och gitarr. Nu förbereder de sitt andra album, med arbetsnamnet Ornament.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/funeral-folkes-1400x832.jpg"
 },
 {
 "id": "frontside:2027-01-16:2130:bakom-masken",
@@ -1419,7 +1423,8 @@
 "description": "Musik av Johann Sebastian Bach, Claude Debussy och Frédéric Chopin. Beatrice Rana en av de mest efterfrågade solisterna på den globala konsertarenan och framträder med ledande orkestrar i både Europa och USA. I oktober framför hon tillsammans med Kungliga Filharmonikerna och Manfred Honeck Brahms andra pianokonsert. Hon ger regelbundet också solorecitaler och hyllas både för sina tolkningar av Johann Sebastian Bachs musik och den stora romantiska och impressionistiska repertoaren. Vid den här konserten hör vi henne inledningsvis i just musik av Bach, därefter i sex av Claude Debussys visionära etyder för piano, tillägnade Frédéric Chopins minne.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/beatrice-rana-simon-fowler-1400x832.jpg"
 },
 {
 "id": "eu:malmo-live:2027-01-17:1500:ukraina-sverige",
@@ -1434,8 +1439,8 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/ukraina-sverige",
-"ticketUrl": "https://biljetter.malmolive.se/events/31712/31713/price-selection",
+"url": "https://malmolive.se/index%2Ephp/program/ukraina-sverige",
+"ticketUrl": "",
 "status": "",
 "description": "Svensk nationalromantik, ukrainska folktoner och en hyllning till tangons Astor Piazzolla.",
 "arranger": "malmo-live",
@@ -1482,7 +1487,8 @@
 "member": true,
 "arranger": "vaxjo-konsertforening",
 "cityLat": 56.87767,
-"cityLon": 14.80906
+"cityLon": 14.80906,
+"image": "https://www.nygatan6.se/wp-content/uploads/sites/4/2026/11/roland-p_02_highres-foto-simonlarsson_nygatan6-700x646.jpg"
 },
 {
 "id": "orebro-kammarmusikforening:2027-01-17:1600:romeos-t-rar",
@@ -1503,7 +1509,8 @@
 "member": true,
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
-"lon": 15.22892
+"lon": 15.22892,
+"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/87b2dcbb-7f67-4c03-8d1d-3e3713b5ad78/l0,t211,w2000,h1500/image-768x576.jpg"
 },
 {
 "id": "frontside:2027-01-17:1600:under-klangen",
@@ -1587,7 +1594,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-20:1212:lunchmusik-kl-12-12",
@@ -1629,7 +1637,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb1_1-1.jpg/d8ca6d8defcb98d5edadad485164ab85/2025-2026-kb1_1-1.jpg"
 },
 {
 "id": "eu:vasteras-konserthus:2027-01-21:1900:torleif-thed-en-marianna-shirinyan",
@@ -1671,7 +1680,8 @@
 "description": "Musiker ur Jönköpings Sinfonietta spelar Franz Schuberts välkända Forellkvintett där en av satserna är ett variationsverk som bygger på temat från kompositörens kända sång Die Forelle (Forellen). Franz Schubert komponerade verket då han var 22 år gammal på begäran av en välbärgad amatörcellist som var särskilt förtjust i just Die Forelle. Verket består av totalt fem satser och framförs med ovanlig besättning: piano, violin, viola, cello och kontrabas.",
 "arranger": "spira-jonkoping",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://kulturhusetspira.se/contentassets/2c3d84881fc3418fb7893c2377ac259b/forellkvintetten_1920x720.jpg?preset=landscapeArticle"
 },
 {
 "id": "vaxjo-konsertforening:2027-01-22:1900:musica-vitae-violinisten-charlotte-scott",
@@ -1692,7 +1702,8 @@
 "member": true,
 "arranger": "vaxjo-konsertforening",
 "cityLat": 56.87767,
-"cityLon": 14.80906
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/johannesmarmen-700x500.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-01-22:1900:piano-evolutions",
@@ -1713,7 +1724,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/medverkande-montage-horisontell_orig.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-01-23:1100:piano-fragmentations",
@@ -1818,7 +1830,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50171,
-"lon": 13.15212
+"lon": 13.15212,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Hirvonen%20och%20Ekblad.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-01-23:1900:piano-reflections",
@@ -1902,7 +1915,8 @@
 "member": true,
 "arranger": "kammarmusiken-i-boras",
 "lat": 57.72017,
-"lon": 12.9473
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/09/l1000022-1024x683.jpeg"
 },
 {
 "id": "trollhattans-konsertforening:2027-01-24::italiensk-afton-med-william-davis-lind-o",
@@ -1923,7 +1937,8 @@
 "member": true,
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
-"cityLon": 12.28864
+"cityLon": 12.28864,
+"image": "https://www.trollhattanskonsertforening.se/wp-content/uploads/2026/11/tkk-Jul-2026--724x1024.jpg"
 },
 {
 "id": "lunds-kammarmusiksallskap:2027-01-25:1900:trio-lingo-pianotrio-med-musiker-fr-n-da",
@@ -2028,7 +2043,8 @@
 "description": "Möt accordeonisten Minna Weurlander i ett soloprogram där instrumentets fulla klangliga och emotionella register utforskas. Med virtuos teknik och ett djupt personligt uttryck skapar Weurlander en musikupplevelse som rör sig mellan det meditativa och det explosiva. Programmet rör sig över flera epoker och musikaliska landskap – från barock till minimalismens pulserande energi, romantikens djup och, naturligtvis, den passionerade världen av tango nuevo.",
 "arranger": "spira-jonkoping",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://kulturhusetspira.se/globalassets/produktionsbilder/2026-ht/mc-minna-weurlander-1920x720.jpg?preset=landscapeArticle"
 },
 {
 "id": "linkopings-kammarmusikforening:2027-01-28:1800:-stg-ta-brasskvintett-fr-n-stg-tamusiken",
@@ -2049,7 +2065,30 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb3_1-1.jpg/f53da04840dd3fc68537737dd9d4c4b4/2025-2026-kb3_1-1.jpg"
+},
+{
+"id": "oskarshamns-kammarmusikforening:2027-01-28:1900:ale-m-ller-johan-graden-olle-linder",
+"title": "Ale Möller-Johan Graden-Olle Linder",
+"genre": "Kammarmusik",
+"date": "2027-01-28",
+"time": "19:00",
+"endTime": "",
+"church": "Oscarsgymnasiets konsertsal",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/ale-moller-johan-graden-olle-linder/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Ale Möller Musik & anekdoter från en livsresa världen över. Sveriges meste och bäste multimusikant Ale Möller, bygger ett eget musiklandskap grundat på musiktraditioner från många håll. Där rör han sig […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"cityLat": 57.26455,
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/foto-thorn-ullberg-ale1-16x9-1.jpg"
 },
 {
 "id": "musik-i-ljusdal:2027-01-29:1800:anders-j-dahlin-nordiska-kammarensemblen",
@@ -2070,7 +2109,8 @@
 "member": true,
 "arranger": "musik-i-ljusdal",
 "cityLat": 61.82883,
-"cityLon": 16.09126
+"cityLon": 16.09126,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/2ab6c0e75c084092b9e2ffe2c1f32845/kammarserien-2027-nordiska-kammarensemblen-och-anders-j-dahlin.webp"
 },
 {
 "id": "storkyrkan-st-jacob:2027-01-29:1900:cecilia-musikens-skyddshelgon-jubilate",
@@ -2112,7 +2152,8 @@
 "member": true,
 "arranger": "norra-halsinglands-konsertforening",
 "cityLat": 61.72744,
-"cityLon": 17.10558
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26664-1024x407.jpg"
 },
 {
 "id": "vanersborgs-musikforening:2027-01-30:1500:ryd-n-och-rehac",
@@ -2175,7 +2216,8 @@
 "member": true,
 "arranger": "sandvikens-kammarmusikforening",
 "cityLat": 60.61667,
-"cityLon": 16.76667
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image.png"
 },
 {
 "id": "gavle-kammarmusikforening:2027-01-30:1700:stina-ekblad-och-strindbergs-musikaliska",
@@ -2196,7 +2238,8 @@
 "member": true,
 "arranger": "gavle-kammarmusikforening",
 "cityLat": 60.67452,
-"cityLon": 17.14174
+"cityLon": 17.14174,
+"image": "https://fefa2756f2.clvaw-cdnwnd.com/6a9f7c96295813b0a7966d65327c0a4c/200000184-e87e6e87e9/700/ekblad%20sparf%20h%C3%A4renstam%202-8.jpeg?ph=fefa2756f2"
 },
 {
 "id": "kammarmusikens-vanner-i-allhelgonakyrkan:2027-01-30:1800:forgotten-composers-bortgl-mda-tons-ttar",
@@ -2217,7 +2260,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Hedvig-Josef-och-Matti-1024x730.jpg"
 },
 {
 "id": "vaxjo-konsertforening:2027-01-30:2030:kulturnatt-himmel-helvete",
@@ -2238,7 +2282,8 @@
 "member": true,
 "arranger": "vaxjo-konsertforening",
 "cityLat": 56.87767,
-"cityLon": 14.80906
+"cityLon": 14.80906,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/vaxjokonsertforening.se/media/vaxjokonsertforening.se/onewebmedia/Kulturnatt%20foto%201.jpg?etag=W%2F%226ec92-1a21cbdfd98%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=586%2B159&quality=85"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-01-31:1500:filharmoniker-i-n-rbild-norman-och-maier",
@@ -2259,7 +2304,8 @@
 "description": "En vårflod hörs när filharmoniker spelar romantisk svensk musik. Amanda Maier-Röntgens romantiskt brusande pianotrio var försvunnen i bortåt 140 år, men återfanns lyckligtvis 2016. Det är musik av en blott drygt 20-årig Amanda Maier, som just flyttat till Leipzig och var förälskad i sin blivande make Julius Röntgen. En av Amanda Maiers sentida släktingar har sagt om sista satsen i trion att ”det är som att höra vårfloden välla fram efter den stränga vintern” – en träffande bild av musiken. Ludvig Normans stråkoktett är komponerad bara åtta år före Amanda Maier-Röntgens pianotrio. Norman var en av sin tids stora musikpersonligheter.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/fin-31-jan-ns-025-1400x832.jpg"
 },
 {
 "id": "eu:malmo-live:2027-01-31:1500:xplore-invisible-curve",
@@ -2274,7 +2320,7 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/xplore-invisible-curve",
+"url": "https://malmolive.se/index%2Ephp/program/xplore-invisible-curve",
 "ticketUrl": "https://biljetter.malmolive.se/events/30479/30498?lang=sv",
 "status": "",
 "description": "Under säsongen kommer Malmö SymfoniOrkester att framföra musik i det större formatet av Karen Tanaka, men i den här konserten presenteras hennes kammarmusik. Tanaka skriver personligt men samtidigt lättillgängligt och vackert – en musik med rötter i tre olika kulturer – den japanska, den europeiska och den amerikanska.",
@@ -2301,7 +2347,8 @@
 "member": true,
 "arranger": "kammarmusik-i-lerum",
 "lat": 57.7704,
-"lon": 12.26643
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-01-31/2027-01-31%20ver%202.jpeg?etag=W%2F%221c31f4-19eab222838%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "linkopings-kammarmusikforening:2027-01-31:1630:stina-ekblad-och-strindbergs-musikaliska",
@@ -2322,7 +2369,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2026-2027-ta4_1-1.jpg/22ec9203f93a086e21b83414196087e8/2026-2027-ta4_1-1.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-01-31:1800:love-derwinger-och-erik-wahlgren",
@@ -2385,7 +2433,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb2_1-1.jpg/097da57bbdacbb59c2a606e769d62bd3/2025-2026-kb2_1-1.jpg"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-02-03:1900:mosaik-en-gr-ns-verskridande-musikalisk-",
@@ -2406,7 +2455,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/Margareta.Jan_.web_.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-02-05:1200:lunchmusik",
@@ -2448,7 +2498,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/petar-pejcic-clara-evens-1200x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-02-05:1700:orgelkonsert-nordiska-m-ten",
@@ -2490,7 +2541,8 @@
 "member": true,
 "arranger": "aspelands-musikforening",
 "cityLat": 57.48815,
-"cityLon": 15.84357
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Classics-16-9.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-02-05:1800:konsert",
@@ -2532,7 +2584,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kvartetter/amelio-trio-irene-zandel-1400x832.jpg"
 },
 {
 "id": "kammarmusiken-i-boras:2027-02-06:1400:barnkonsert-t-rtsv-ng-med-pippi-och-beet",
@@ -2553,7 +2606,8 @@
 "member": true,
 "arranger": "kammarmusiken-i-boras",
 "cityLat": 57.72101,
-"cityLon": 12.9401
+"cityLon": 12.9401,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/08/Tartsvang-2024-663x442-1.jpg"
 },
 {
 "id": "arboga-musikforening:2027-02-06:1500:nordiska-saxofonkvartetten",
@@ -2616,7 +2670,8 @@
 "member": true,
 "arranger": "falkenbergs-konsertforening",
 "cityLat": 56.90552,
-"cityLon": 12.49118
+"cityLon": 12.49118,
+"image": "http://falkenbergskonsertforening.se/program-26-27/8/ssens.jpeg"
 },
 {
 "id": "piano-visions:2027-02-06:1600:bobo-stenson-pianoafton",
@@ -2658,7 +2713,8 @@
 "description": "Den österrikiska stråkkvartetten är en av årets ECHO Rising Stars och spelar bland annat musik av syskonen Mendelssohn. Javus Quartet har nominerats av Wiener Konzerthaus, Musikverein Wien och Elbphilharmonie Hamburg. Kvartetten grundades i Salzburg 2016 och är numera baserad i Wien. Kvartetten består av violinistarna Marie-Therese Schwöllinger och Alexandra Moser, violasten Marvin Stark samt cellisten Oscar Hagen. Javus Quartett har tilldelats ett flertal priser på senare år. Vi hör musik av Haydn – ett av kvartettmästarens sista fullbordade verk där livslång erfarenhet är kombinerad med en aldrig sinande skaparkraft och energi.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kvartetter/javus-quartett-theresa-pewal-1400x832.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-02-06:1600:magiska-v-rldar-och-v-sen-quartetto-magi",
@@ -2679,11 +2735,12 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
-"id": "osby-konsertforening:2027-02-06:1600:margareta-bengtsson-s-ng-harpa-jan-bengt",
-"title": "Margareta Bengtsson - sång, harpa Jan Bengtsson - flöjt",
+"id": "osby-konsertforening:2027-02-06:1600:margareta-bengtson-s-ng-harpa-jan-bengts",
+"title": "Margareta Bengtson - sång, harpa Jan Bengtson - flöjt",
 "genre": "Recital",
 "date": "2027-02-06",
 "time": "16:00",
@@ -2700,7 +2757,8 @@
 "member": true,
 "arranger": "osby-konsertforening",
 "cityLat": 56.38165,
-"cityLon": 13.99364
+"cityLon": 13.99364,
+"image": "https://osbykonsertforening.weebly.com/uploads/5/6/6/4/5664522/margareta-jan-bengtson_orig.jpg"
 },
 {
 "id": "lidkopings-konsertforening:2027-02-06:1700:markus-schwartz-magnus-svensson",
@@ -2721,7 +2779,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50171,
-"lon": 13.15212
+"lon": 13.15212,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Schwartz%20och%20Svensson.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-06:1900:echo-rising-stars-med-barocksopran",
@@ -2742,7 +2801,8 @@
 "description": "Elionor Martínez. Foto: Elisenda Canals Josep Maria Marti. Foto: Sabrina Seyfried",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/elionor-martinez-elisenda-canals-1200x832.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-07:1500:echo-rising-stars-med-violin",
@@ -2763,7 +2823,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/ava-bahari-sylvain-barres-sv-1400x832.jpg"
 },
 {
 "id": "sallskapet-pro-musica:2027-02-07:1545:margareta-och-jan-bengtsson-s-ng-och-fl-",
@@ -2784,7 +2845,8 @@
 "member": true,
 "arranger": "sallskapet-pro-musica",
 "cityLat": 55.55653,
-"cityLon": 14.35037
+"cityLon": 14.35037,
+"image": "https://www.sallskapetpromusica.se/wp-content/uploads/Margareta-Jan-Bengtson-hemsidan-2048x1097-1.jpg"
 },
 {
 "id": "piano-visions:2027-02-07:1600:bobo-stenson-pianoafton",
@@ -2826,7 +2888,8 @@
 "member": true,
 "arranger": "music-masters",
 "lat": 56.16118,
-"lon": 15.58796
+"lon": 15.58796,
+"image": "http://kammarmusik.se/.cm4all/uproc.php/0/kammar%2027/.camerata%20nordica.jpg/picture-200?_=1a237f143e1"
 },
 {
 "id": "lunds-kammarmusiksallskap:2027-02-08:1900:syskonen-margareta-jan-bengtson-s-ng-har",
@@ -2847,7 +2910,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://osbykonsertforening.weebly.com/uploads/5/6/6/4/5664522/margareta-jan-bengtson_orig.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-02-10:1212:lunchmusik-kl-12-12",
@@ -2889,7 +2953,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "kammaren:2027-02-10:1945:cecilia-zilliacus-violin-peter-friis-joh",
@@ -2910,7 +2975,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "kammaren:2027-02-11:1615:cecilia-zilliacus-violin-peter-friis-joh",
@@ -2931,7 +2997,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-11:1900:the-gaze-of-eternity",
@@ -2973,7 +3040,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-02-12:1200:lunchmusik",
@@ -3036,7 +3104,8 @@
 "member": true,
 "arranger": "vaxjo-konsertforening",
 "cityLat": 56.87767,
-"cityLon": 14.80906
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/johannesmarmen-700x500.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-12:1900:o-mozart-requiem",
@@ -3162,7 +3231,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/12/Lorenzen-Ekberg-scaled_b1024.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-13:1900:o-mozart-requiem",
@@ -3204,7 +3274,8 @@
 "description": "Kammarmusikkonsert med Johan Dalene. Säsongens artist i fokus, Johan Dalene, och pianisten Christian Ihle Hadland bjuder på ett härligt kammarmusikprogram med Beethovens fyra...",
 "arranger": "norrkopings-symfoniorkester",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://dhkfm2mvf62gb.cloudfront.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjIzNjYxLCJwdXIiOiJibG9iX2lkIn19--51a6620358f8b30dc1e1780dbfa2f4e26d44b09a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZmlsbCI6WzEyMDAsNjMwLHsiY3JvcCI6ImNlbnRyZSJ9XSwic2F2ZXIiOnsicXVhbGl0eSI6OTAsImJhY2tncm91bmQiOjI1NX19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2e41c5ec1823e593326a559170d12b6722090b50/v6-JohanDalene_Beethovensonater_webb.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-14:1500:beethovens-violinsonater-del-i",
@@ -3225,7 +3296,8 @@
 "description": "Johan Dalene. Foto: Mats Bäcker Christian Ihle Hadland. Foto: Nikolaj Lund",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/johan-dalene-mats-backer-orange-1200x832.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-14:1600:baltic-bridges",
@@ -3325,7 +3397,7 @@
 "url": "https://www.svenskakyrkan.se/kalender?eventId=d57062f188314b9a9a4bad6c4d0865ed",
 "ticketUrl": "",
 "status": "",
-"description": "",
+"description": "Mozart- en feel goodkonsert med damkören Ad-Astra, Patrik Ahlberg -flöjt, Nicole Johansson -piano och orgel, Barbro Rydhamn-sång",
 "kind": "Kyrka",
 "member": false,
 "arranger": "ludvika-ulrika-kyrka",
@@ -3351,7 +3423,8 @@
 "member": true,
 "arranger": "varbergs-konsertforening",
 "cityLat": 57.10557,
-"cityLon": 12.25078
+"cityLon": 12.25078,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/GustavPiekut.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-14:1830:sing-gently-",
@@ -3435,7 +3508,8 @@
 "member": true,
 "arranger": "gavle-kammarmusikforening",
 "lat": 60.67288,
-"lon": 17.15314
+"lon": 17.15314,
+"image": "https://fefa2756f2.clvaw-cdnwnd.com/6a9f7c96295813b0a7966d65327c0a4c/200000186-97e7297e74/700/KIK07068%20Fotograf%20Kaupo%20Kikkas.jpeg?ph=fefa2756f2"
 },
 {
 "id": "halmstads-konsertforening:2027-02-17:1900:villads-littauer-bendixsen-violin-miyu-m",
@@ -3456,7 +3530,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000395-01d5e01d60/Sk%C3%A4rmbild%202026-12-06%20031123.jpeg?ph=28789afd2c"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-17:1930:sthlm-blue-tide-karin-hellqvist",
@@ -3477,7 +3552,8 @@
 "description": "Ny och utforskande musik för soloviolin – och för kassettbandspelare. I STHLM Blue Tide välkomnas sådant som trotsar färdiga mallar – musik och musiker som inte enkelt låter sig kategoriseras. Violinisten Karin Hellqvist verkar i framkanten av den samtida musiken. Som solist och kammarmusiker är hon känd för sina nära samarbeten med tonsättare och för att ständigt vidga violinens klangvärld. Här möter vi henne i musik för soloviolin där nya uttryck och annorlunda speltekniker står i centrum. I programmet ingår ett nytt verk av Marie Samuelsson, liksom ny musik av Marta Forsberg – som låter violinen ställas mot inspelade ljud från en kassettbandspelare.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/karin-hellqvist-mira-akerman-1400x832.jpg"
 },
 {
 "id": "kilafors-kammarmusikforening:2027-02-18:1900:kristina-winiarski-cello-itamar-calmeri-",
@@ -3498,7 +3574,8 @@
 "member": true,
 "arranger": "kilafors-kammarmusikforening",
 "cityLat": 61.23333,
-"cityLon": 16.56667
+"cityLon": 16.56667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-2.png"
 },
 {
 "id": "pianosallskapet-i-vast:2027-02-18:1930:magiska-v-rldar-och-v-sen-quartetto-magi",
@@ -3519,7 +3596,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-02-19:1200:lunchmusik",
@@ -3561,7 +3639,8 @@
 "description": "Kärleksduett på Beethovens vis och en rapsodi av pionjären Rebecca Clarke. En av de mest älskade melodierna i Mozarts Trollflöjten är Paminas och Papagenos kärleksduett Bei Männern, welche Liebe fühlen. Beethoven drabbades också han av duettens varma stämning och använde melodin i ett variationsverk för cello och piano. Med fantasi och finess låter Beethoven instrumenten turas om att belysa temat ur olika perspektiv, ibland lekfullt, ibland romantiskt längtande. Brittiska Rebecca Clarke var en av landets första kvinnliga professionella orkestermusiker. Hon studerade komposition för Sir Charles Stanford och skrev många stycken för sitt eget instrument, violan.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/soppa-19-feb-ns-191-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-02-19:1700:orgelkonsert-bachkonsert-till-gunnel-nil",
@@ -3603,7 +3682,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/ehnes_23feb_1200x832.png"
 },
 {
 "id": "sevedebygdens-musikforening:2027-02-19:1800:diplomanderna-miyu-manabe-villads-littau",
@@ -3624,7 +3704,8 @@
 "member": true,
 "arranger": "sevedebygdens-musikforening",
 "cityLat": 57.66588,
-"cityLon": 15.85515
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Diplomander-scaled-1.jpg"
 },
 {
 "id": "norra-halsinglands-konsertforening:2027-02-19:1900:fantasia-kristina-winiarski-itamar-carme",
@@ -3645,7 +3726,8 @@
 "member": true,
 "arranger": "norra-halsinglands-konsertforening",
 "cityLat": 61.72744,
-"cityLon": 17.10558
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26665-1024x768.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-20:1400:verket-och-v-ven-nobelpriset",
@@ -3666,7 +3748,8 @@
 "description": "Om Konserthuset och Nobelprisutdelningen – en tradition sedan 1926. Verket och väven består av föreläsningar och livemusik. Vi lär oss mer om konstnärer och konsthantverkare med koppling till Konserthuset, och i anslutning till föreläsningarna framförs musik av medlemmar ur Kungliga Filharmonikerna. Musiken Ungefärliga tider",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ovrigt/nobel_1400x832.jpg"
 },
 {
 "id": "falkenbergs-konsertforening:2027-02-20:1500:g-ran-s-llscher-gitarr-",
@@ -3687,12 +3770,13 @@
 "member": true,
 "arranger": "falkenbergs-konsertforening",
 "cityLat": 56.90552,
-"cityLon": 12.49118
+"cityLon": 12.49118,
+"image": "http://falkenbergskonsertforening.se/program-26-27/9/gs.jpeg"
 },
 {
 "id": "oskarshamns-kammarmusikforening:2027-02-20:1500:-rjan-hult-n-kvintett",
 "title": "Örjan Hultén kvintett",
-"genre": "Kammarmusik",
+"genre": "Jazz",
 "date": "2027-02-20",
 "time": "15:00",
 "endTime": "",
@@ -3708,7 +3792,8 @@
 "member": true,
 "arranger": "oskarshamns-kammarmusikforening",
 "cityLat": 57.26455,
-"cityLon": 16.44837
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/009_Orjan_Hulten_-16x9-1.jpg"
 },
 {
 "id": "sandvikens-kammarmusikforening:2027-02-20:1600:fantasia-kristina-winiarski-och-itamar-c",
@@ -3729,7 +3814,8 @@
 "member": true,
 "arranger": "sandvikens-kammarmusikforening",
 "cityLat": 60.61667,
-"cityLon": 16.76667
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-2.png"
 },
 {
 "id": "lindome-lordagsmusik:2027-02-20:1600:l-rdagsmusik",
@@ -3753,8 +3839,8 @@
 "lon": 12.10929
 },
 {
-"id": "osby-konsertforening:2027-02-21:1600:gitarrkonsert-med-calum-graham-och-micka",
-"title": "Gitarrkonsert med Calum Graham och Mickael Ekstrand",
+"id": "osby-konsertforening:2027-02-21:1600:gitarrkonsert-med-calum-graham-och-mikae",
+"title": "Gitarrkonsert med Calum Graham och Mikael Ekstrand",
 "genre": "Kammarmusik",
 "date": "2027-02-21",
 "time": "16:00",
@@ -3771,7 +3857,8 @@
 "member": true,
 "arranger": "osby-konsertforening",
 "cityLat": 56.38165,
-"cityLon": 13.99364
+"cityLon": 13.99364,
+"image": "https://osbykonsertforening.weebly.com/uploads/5/6/6/4/5664522/published/calum-1.jpg?1797629041"
 },
 {
 "id": "soderhamns-kammarmusikforening:2027-02-21:1600:l-nnebergakvartetten",
@@ -3792,7 +3879,8 @@
 "member": true,
 "arranger": "soderhamns-kammarmusikforening",
 "cityLat": 61.30373,
-"cityLon": 17.05921
+"cityLon": 17.05921,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/5de8a2d9f89b4aa0b5fba44d08ea17dc/kammarserien-2027-lonnebergakvartetten.webp"
 },
 {
 "id": "vaxjo-konsertforening:2027-02-21:1600:stina-ekblad-och-strindbergs-musikaliska",
@@ -3813,7 +3901,8 @@
 "member": true,
 "arranger": "vaxjo-konsertforening",
 "cityLat": 56.87767,
-"cityLon": 14.80906
+"cityLon": 14.80906,
+"image": "https://www.nygatan6.se/wp-content/uploads/sites/4/2026/11/august_strindberg_1886-700x878.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-02-21:1600:ukrainska-b-ner",
@@ -3876,7 +3965,8 @@
 "member": true,
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
-"cityLon": 12.28864
+"cityLon": 12.28864,
+"image": "https://kulturhusetspira.se/globalassets/produktionsbilder/2026-ht/mc-minna-weurlander-1920x720.jpg?preset=landscapeArticle"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-22:1900:ntligen-m-ndag-med-str-kar",
@@ -3897,7 +3987,8 @@
 "description": "Liza Ferschtman. Foto: Marco Borggreve Cecilia Zilliacus och Kati Raitinen. Foto: Tina Axelsson",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/liza-ferschtman-marco-borggreve-1200x832.jpg"
 },
 {
 "id": "spelrum-kammarmusik-i-falun:2027-02-23:1900:lute-duo",
@@ -3918,7 +4009,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2127/luteduo.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-02-24:1212:lunchmusik-kl-12-12",
@@ -4002,7 +4094,8 @@
 "description": "Vad händer när musiken smälter, bokstavligt talat? Terje Isungset och hans Ice Quartet spelar på instrument snidade av naturligt frusen is från norska sjöar. Upplev toner och klanger som bara existerar här och nu. Fredag 26 februari 2027 19.00 Ingår i: Världsmusik-abonnemanget Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2025/12/terje-isungset-icemusicquartet-press-by-knutbry-1920x1254-1.jpg"
 },
 {
 "id": "eu:goteborgs-konserthus:2027-02-27:1100:fikastr-ket",
@@ -4023,7 +4116,8 @@
 "description": "Kaffe, macka och ljuv kammarmusik med Göteborgs Symfonikers musiker och sångare, ett samarbete med Göteborgs Symfonikers Vänner. Lördag 27 februari 2027 11.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/01/fikastraket_1920x1254_1920x860_acf_cropped-3.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-27:1500:beethovens-violinsonater-del-iii",
@@ -4044,7 +4138,8 @@
 "description": "Janine Jansen tillsammans med pianisten Denis Kozhukhin i bland annat Kreutzersonaten. När violinstjärnan Janine Jansen och pianisten Denis Kozhukhin tidigare besökte Konserthuset tillsammans skrev DN:s recensent att det ”slog gnistor” och beskrev Jansens stråke som ”ett trollspö”. Nu får vi uppleva dem igen i ett program helt ägnat Beethoven. Sonaterna för violin och piano är alla individuella mästerverk med helt olika karaktär. G-dursonaten som inleder den här konserten är lekfull och humoristisk medan A-dursonaten är avspänd och varm. Pianot var ju Beethovens eget instrument, men han kunde locka fram violinens hela potential.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/-janine-jansen_denis-kozhukhin_1400x832.jpg"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-02-27:1600:monbijoukvartetten-en-ny-svensk-sp-nnand",
@@ -4065,7 +4160,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/Monbijou4.web_.jpg"
 },
 {
 "id": "kammarmusikens-vanner-i-allhelgonakyrkan:2027-02-27:1800:den-saknade-satsen-mahlers-pianokvartett",
@@ -4149,7 +4245,8 @@
 "member": false,
 "arranger": "lumen-project",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://lumenproject.se/assets/img/events/lumen-spring-2027.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-28:1500:piano-solo-h-l-ne-grimaud",
@@ -4170,7 +4267,8 @@
 "description": "Den franska superstjärnan i mogna verk av Beethoven och Schubert. Hélène Grimaud är en av vår tids mest framstående pianister. Hon slog igenom internationellt i slutet av 1980-talet när hon bjöds in av Daniel Barenboim att framträda med Orchestre de Paris. Sedan dess har hon spelat med många av världens ledande orkestrar och dirigenter och framträder regelbundet i både recitaler och annan kammarmusik. Vid sidan av musiken är hon djupt engagerad i människorättsfrågor och naturvård, bland annat som medgrundare till ett varg-center utanför New York. Vid den här konserten spelar hon två av musikhistoriens mest betydelsefulla avskedsverk: Beethovens och Schuberts sista pianosonater.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/helene-grimaud-1400x832.png"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-28:1600:konsert-med-orkesterakademin",
@@ -4212,7 +4310,8 @@
 "member": true,
 "arranger": "sandvikens-kammarmusikforening",
 "cityLat": 60.61667,
-"cityLon": 16.76667
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-3.png"
 },
 {
 "id": "kammarmusik-i-lerum:2027-02-28:1600:tv-rfl-jt-gitarr-med-laura-michelin-och-",
@@ -4233,7 +4332,8 @@
 "member": true,
 "arranger": "kammarmusik-i-lerum",
 "lat": 57.7704,
-"lon": 12.26643
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-02-28/2027-02-28.1.jpeg?etag=W%2F%221dd2ac-19eab2289e0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "pianosallskapet-i-vast:2027-02-28:1800:magiska-v-rldar-och-v-sen-quartetto-magi",
@@ -4254,7 +4354,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "lat": 57.77581,
-"lon": 12.28276
+"lon": 12.28276,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-02-28:1800:per-gross-och-leif-karlsson",
@@ -4317,7 +4418,8 @@
 "description": "Extern arrangör: Ait Music & Goldenzwaig Creative Solutions Den internationellt framstående pianisten Polina Osetinskaja återvänder till Konserthuset Stockholm, nu i ett soloprogram med musik av Bach, Beethoven, Franck och Rachmaninov. Vid sitt senaste besök, våren 2026, framträdde hon tillsammans med violinisten Maxim Vengerov, som hon sedan många år har ett kammarmusiksamarbete med. Den här gången hör vi henne i Rachmaninovs pianoarrangemang av tre satser ur Bachs tredje partita för soloviolin och Harold Bauers arrangemang av César Francks Prélude, Fugue et Variation, som ursprungligen skrevs för orgel. I centrum står Beethovens näst sista pianosonat, opus 110.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/externa-arrangorer/-osetinskaya-1400832.png"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-03-03:1212:lunchmusik-kl-12-12",
@@ -4401,7 +4503,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-03-06:1500:magiska-v-rldar-och-v-sen-quartetto-magi",
@@ -4422,7 +4525,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
 "id": "falkenbergs-konsertforening:2027-03-06:1500:ode-to-noise-slagverk-",
@@ -4443,7 +4547,8 @@
 "member": true,
 "arranger": "falkenbergs-konsertforening",
 "cityLat": 56.90552,
-"cityLon": 12.49118
+"cityLon": 12.49118,
+"image": "http://falkenbergskonsertforening.se/program-26-27/10/o2n.jpeg"
 },
 {
 "id": "sandvikens-kammarmusikforening:2027-03-06:1600:opus13-violinister-fr-n-norge",
@@ -4464,7 +4569,8 @@
 "member": true,
 "arranger": "sandvikens-kammarmusikforening",
 "cityLat": 60.61667,
-"cityLon": 16.76667
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-4.png"
 },
 {
 "id": "musik-i-ljusdal:2027-03-06:1600:stina-ekblad-strindbergs-musikaliska-v-r",
@@ -4485,7 +4591,8 @@
 "member": true,
 "arranger": "musik-i-ljusdal",
 "cityLat": 61.82883,
-"cityLon": 16.09126
+"cityLon": 16.09126,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/325020728be0447f8d61867ab446ccc0/kammarserien-2027-ekblad-och-strindberg.webp"
 },
 {
 "id": "lidkopings-konsertforening:2027-03-06:1700:peaux-duo",
@@ -4506,7 +4613,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50171,
-"lon": 13.15212
+"lon": 13.15212,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Peaux%20duo.jpg"
 },
 {
 "id": "vanersborgs-musikforening:2027-03-07:1300:familjef-rest-llning-guld-pojken-och-den",
@@ -4542,7 +4650,7 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/kammarkonsert-3",
+"url": "https://malmolive.se/index%2Ephp/program/kammarkonsert-3",
 "ticketUrl": "https://biljetter.malmolive.se/events/30649/30653?lang=sv",
 "status": "",
 "description": "Musik från Malmö och Paris med en blåskvintett från Malmö Symfoniorkester.",
@@ -4569,7 +4677,8 @@
 "member": true,
 "arranger": "kilafors-kammarmusikforening",
 "cityLat": 61.23333,
-"cityLon": 16.56667
+"cityLon": 16.56667,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/325020728be0447f8d61867ab446ccc0/kammarserien-2027-ekblad-och-strindberg.webp"
 },
 {
 "id": "aspelands-musikforening:2027-03-07:1600:gitarrens-odyss-med-talos-guitar-duo",
@@ -4590,7 +4699,8 @@
 "member": true,
 "arranger": "aspelands-musikforening",
 "cityLat": 57.48815,
-"cityLon": 15.84357
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/Talos-Guitar-Duo_DSC6266-webb16x9.jpg"
 },
 {
 "id": "music-masters:2027-03-07:1600:jeroen-bewaerts-musica-vitae",
@@ -4611,7 +4721,8 @@
 "member": true,
 "arranger": "music-masters",
 "lat": 56.16118,
-"lon": 15.58796
+"lon": 15.58796,
+"image": "http://kammarmusik.se/.cm4all/uproc.php/0/kammar%2027/.MusicaVitae-JaroenBerwearts-2048x1152.jpg/picture-200?_=1a237f148b3"
 },
 {
 "id": "storkyrkan-st-jacob:2027-03-07:1600:musik-som-leker-och-l-ker",
@@ -4653,7 +4764,8 @@
 "member": true,
 "arranger": "norra-halsinglands-konsertforening",
 "cityLat": 61.72744,
-"cityLon": 17.10558
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26667-1024x576.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-07:1600:orfeus-barock-det-extatiska-palatset",
@@ -4674,7 +4786,8 @@
 "description": "Tillsammans med gambisten Liam Byrne utforskas den engelska instrumentalmusikens guldålder. Engelsk gambamusik från Byrd till Purcell. Under 1500- och 1600-talen utvecklades en unik musikkultur i England, där viola da gamba-ensemblen – the consort – gav upphov till en musikform med såväl klanglig förfining som emotionellt djup. Programmet följer linjen från William Byrds och Orlando Gibbons strikta renässansformer till Henry Purcells färgstarka barock. Däremellan möter vi de stora gambamästarna: William Lawes täta harmonik, John Jenkins eleganta linjer och John Dowlands drabbande melankoli. Vi hör även hur pionjärer som Daniel Farrant och Alfonso Ferrabosco d.y.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ensembler_orkestrar/orfeus_barock_skattkammare_2024_1200x832.jpg"
 },
 {
 "id": "orebro-kammarmusikforening:2027-03-07:1600:v-rsalongen",
@@ -4695,7 +4808,8 @@
 "member": true,
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
-"lon": 15.22892
+"lon": 15.22892,
+"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/023e31f5-dedf-44b5-b896-0f882eed3edc/l0,t57,w2000,h1500/image-768x576.jpg"
 },
 {
 "id": "eric-ericson-choral-centre:2027-03-07:1800:ericsong-vokalharmonin",
@@ -4716,7 +4830,8 @@
 "member": false,
 "arranger": "eric-ericson-choral-centre",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www.ericsonchoralcentre.se/wp-content/uploads/ericsong-20270307-desktop-scaled.jpg"
 },
 {
 "id": "varbergs-konsertforening:2027-03-07:1800:let-s-make-some-noise-ode-to-noise",
@@ -4758,7 +4873,8 @@
 "description": "Internationellt uppmärksammade Anna von Hausswolff tar över Konserthusets stora orgel i ett unikt soloprogram. Hör verk från teater och scen för orgel, träblås och elektronik, allt med von Hausswolffs säregna atmosfär. Söndag 7 mars 2027 15.00 Utsålt!",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/02/1920x1254-gunnar-idenstam-146_1920x860_acf_cropped.jpg"
 },
 {
 "id": "gavle-kammarmusikforening:2027-03-08:1900:opus13",
@@ -4779,7 +4895,8 @@
 "member": true,
 "arranger": "gavle-kammarmusikforening",
 "lat": 60.67288,
-"lon": 17.15314
+"lon": 17.15314,
+"image": "https://fefa2756f2.clvaw-cdnwnd.com/6a9f7c96295813b0a7966d65327c0a4c/200000188-935b2935b3/700/Opus13_2026%C2%A9JuliaWesely_HIGHRES-9486.jpeg?ph=fefa2756f2"
 },
 {
 "id": "halmstads-konsertforening:2027-03-09:1900:ne-me-quitte-pas-l-mna-mig-inte-musica-v",
@@ -4800,7 +4917,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000397-1156511567/MusicaVitae-JaroenBerwearts-2048x1152.png?ph=28789afd2c"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-03-10:1212:lunchmusik-kl-12-12",
@@ -4863,7 +4981,8 @@
 "member": true,
 "arranger": "oskarshamns-kammarmusikforening",
 "lat": 57.26145,
-"lon": 16.44329
+"lon": 16.44329,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/Luiz-Mura-Tuva-Faerden_16x9.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-03-12:1200:lunchmusik",
@@ -4926,7 +5045,8 @@
 "member": true,
 "arranger": "sevedebygdens-musikforening",
 "cityLat": 57.66588,
-"cityLon": 15.85515
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Luiz-Mura-Tuva-Faerden-moter-unit-scaled-1.jpg"
 },
 {
 "id": "halmstads-konsertforening:2027-03-13:1600:j-nk-pings-sinfonietta-claire-levacher-d",
@@ -4947,7 +5067,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000401-60d8b60d8d/Claire-Levacher-foto-George-Grigoriadis_edited.jpeg?ph=28789afd2c"
 },
 {
 "id": "piano-visions:2027-03-13:1600:mariam-batsashvili-pianoafton",
@@ -4989,7 +5110,8 @@
 "description": "Stråktrio ur Kungliga Filharmonikerna i musik från barock till nutid. När en tonsättare väljer att kalla ett stycke för fantasi förstår man viljan att låta musiken flöda och spinna iväg som det faller sig. Från barocken finns det många exempel på fantastiska fantasior, till exempel de här av Purcell, där jagade stämmor imiterar och slingrar sig om varandra. Betydligt mer klassisk elegans hör vi i Beethovens stråktrio i G-dur. Det är musik i Haydns fotspår med härligt driv och sprittande melodier. Det är uppenbart att publiken ska bli underhållen, men det är ju Beethoven, så här bjuds också på både sting och äventyrliga utflykter.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/fin-14-mars-ns-178-1400x832.jpg"
 },
 {
 "id": "kammarmusik-i-lerum:2027-03-14:1600:borrowed-not-stolen-med-woodpeckers-bloc",
@@ -5010,7 +5132,8 @@
 "member": true,
 "arranger": "kammarmusik-i-lerum",
 "lat": 57.7704,
-"lon": 12.26643
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-03-14/2027-03-14.1.jpeg?etag=W%2F%221e6ae2-19eab22eb88%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-03-14:1600:brantelid-svensk-cellokultur-i-v-rldskla",
@@ -5031,7 +5154,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/Andreas.Brantelid.web_.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-03-14:1600:k-r-och-orgel-till-marias-ra",
@@ -5115,7 +5239,8 @@
 "member": true,
 "arranger": "laholms-konsertforening",
 "cityLat": 56.51207,
-"cityLon": 13.04371
+"cityLon": 13.04371,
+"image": "https://www-static.laholmskonsertforening.se/wp-content/uploads/2026/08/trio.jpg"
 },
 {
 "id": "eric-ericson-choral-centre:2027-03-14:1630:svenska-kammark-ren-simon-kim-phipps-dir",
@@ -5136,7 +5261,8 @@
 "member": false,
 "arranger": "eric-ericson-choral-centre",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www.ericsonchoralcentre.se/wp-content/uploads/Gastspel-20270314-desktop-scaled.jpg"
 },
 {
 "id": "trollhattans-konsertforening:2027-03-14::viva-italia-med-g-teborg-wind-orchestra-",
@@ -5199,7 +5325,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/tonsattare/bucht-1400x832.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-03-17:1212:lunchmusik-kl-12-12",
@@ -5325,7 +5452,8 @@
 "member": true,
 "arranger": "norra-halsinglands-konsertforening",
 "cityLat": 61.72744,
-"cityLon": 17.10558
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/nhk-beethoven-1024x796.jpg"
 },
 {
 "id": "kammaren:2027-03-18:1945:ami-louise-johnsson-viola-mats-bergstr-m",
@@ -5388,7 +5516,8 @@
 "description": "En kör av celloröster. Kungliga Filharmonikernas cellostämma spelar Piazzolla, nyskrivet och historiska fynd för enbart cellor. Med sitt breda register från mörkt, varmt djup till ett nästan sopranlikt sjungande högt läge kan cellon uttrycka både innerlighet och kraftfull dramatik. Det är också det instrument som brukar sägas ligga närmast den mänskliga rösten. I den här soppkonserten möts cellisterna i Kungliga Filharmonikerna i ett program där instrumentets hela register kommer till uttryck. Konserten inleds med ett nytt stycke av Josep Castanyer Alonso, skrivet för cellostämman i Kungliga Filharmonikerna, där han själv är medlem.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/cellostamman-2025-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-03-19:1700:orgelkonsert-bach-p-franska",
@@ -5430,7 +5559,8 @@
 "description": "Pianoduon Duo Bizart bjuder på musik av Bizet, Barber och Mahler – spelandes fyrhändigt på en flygel. I denna konsert möter vi pianoduon Duo Bizart, bestående av Geoffrey Baptiste och André Roe – två framstående pianister som tillsammans skapar musik med precision och uttrycksfullhet. Med en passion för samspel och konstnärligt djup formar de en dynamisk duo, och spelandes fyrhändigt på samma flygel blir det något utöver det vanliga. Kvällens program rymmer både lekfullhet, nostalgi och storslagna musikaliska världar. Georges Bizets svit Jeux d'enfants innehåller tolv korta musikaliska miniatyrer som fångar små barns lekar, fantasier och upptåg.",
 "arranger": "vara-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://cdn.sanity.io/images/holvvzlx/production/434685f4771156a2178b4dd74bcf4ada627bf0a0-1920x1080.jpg"
 },
 {
 "id": "arboga-musikforening:2027-03-20:1500:arboga-bl-sorkester",
@@ -5451,12 +5581,13 @@
 "member": true,
 "arranger": "arboga-musikforening",
 "cityLat": 59.39387,
-"cityLon": 15.83882
+"cityLon": 15.83882,
+"image": "http://www.arboga-musikforening.se/index-filer/image027.jpg"
 },
 {
 "id": "oskarshamns-kammarmusikforening:2027-03-20:1500:magnus-hasselgren-kvartett",
 "title": "Magnus Hasselgren kvartett",
-"genre": "Kammarmusik",
+"genre": "Jazz",
 "date": "2027-03-20",
 "time": "15:00",
 "endTime": "",
@@ -5472,7 +5603,8 @@
 "member": true,
 "arranger": "oskarshamns-kammarmusikforening",
 "cityLat": 57.26455,
-"cityLon": 16.44837
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/magnus-hasselgren-IMG_6793-16x9-1.jpg"
 },
 {
 "id": "falkenbergs-konsertforening:2027-03-20:1500:yura-lee-violin-viola-och-gustav-piekut-",
@@ -5493,7 +5625,8 @@
 "member": true,
 "arranger": "falkenbergs-konsertforening",
 "cityLat": 56.90552,
-"cityLon": 12.49118
+"cityLon": 12.49118,
+"image": "http://falkenbergskonsertforening.se/program-26-27/11/yl-gp.jpg"
 },
 {
 "id": "lindome-lordagsmusik:2027-03-20:1600:l-rdagsmusik",
@@ -5535,7 +5668,8 @@
 "description": "Beethovens sista, svensk senromantik och musik inspirerad av strupsång. Stenhammar Quartet är en av Skandinaviens främsta stråkkvartetter. Den har turnerat över hela Europa och spelat in en rad uppmärksammade album som hyllats av kritiker i såväl svensk som internationell press. Kvartetten har besökt Konserthuset Stockholm vid flera tillfällen tidigare. Som en del av Konserthusets stora Beethoven-satsning tar kvartetten sig an hans allra sista fullbordade verk, den sextonde stråkkvartetten. Och det är som om musiken bär spår av ett livs samlade erfarenheter.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ensembler_orkestrar/stenhammar-quartet-1400x832.jpg"
 },
 {
 "id": "lidkopings-konsertforening:2027-03-20:1700:trio-odd-str-ktrio",
@@ -5556,7 +5690,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50171,
-"lon": 13.15212
+"lon": 13.15212,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Trio%20ODD%20Foto%20Johan%20Stern.jpeg"
 },
 {
 "id": "kammarmusikens-vanner-i-allhelgonakyrkan:2027-03-20:1800:ern-von-dohnanyi-150-r",
@@ -5598,7 +5733,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/Gitarrfiol.web_.jpg"
 },
 {
 "id": "vanersborgs-musikforening:2027-03-21:1500:duo-pannakotta",
@@ -5640,7 +5776,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000335-9dc099dc0a/x800_16-9-2_Stefan-J-Nilsson_241006_JN_4302b1a.jpeg?ph=28789afd2c"
 },
 {
 "id": "storkyrkan-st-jacob:2027-03-21:1600:j-s-bach-matteuspassionen",
@@ -5682,7 +5819,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2026-2027-ta5_1-1.jpg/6c479350005fbe28a36b46864ef9c522/2026-2027-ta5_1-1.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-03-21:1800:gotlandsmusikens-bl-skvintett-med-g-ster",
@@ -5745,7 +5883,8 @@
 "member": true,
 "arranger": "kammarmusiken-i-boras",
 "lat": 57.72017,
-"lon": 12.9473
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/06/DSC_5535GWO-2024-WEBB-Foto-Harald-Nilsson-1920x630-1-1024x336.jpg"
 },
 {
 "id": "eric-ericson-choral-centre:2027-03-21::360-konsertperformance-haga-vokalensembl",
@@ -5808,7 +5947,8 @@
 "description": "Sångerskan Sara Aldén har på kort tid rönt internationella framgångar. Nu kommer hon till Jönköpings Jazzklubb med sin trio där också pianisten Alice Hernqvist och kontrabasisten Daniel Andersson Runevad ingår.",
 "arranger": "spira-jonkoping",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://kulturhusetspira.se/contentassets/f963dba5fd624d6e8da8565b2edfa5eb/sara-alden-trio-1920x720.jpg?preset=landscapeArticle"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-03-24:1212:lunchmusik-kl-12-12",
@@ -5976,7 +6116,8 @@
 "description": "Evelina Berglund berättar om Carl Milles och Orfeusstatyn. Verket och väven består av föreläsningar och livemusik. Vi lär oss mer om konstnärer och konsthantverkare med koppling till Konserthuset, och i anslutning till föreläsningarna framförs musik av medlemmar ur Kungliga Filharmonikerna. Musiken Ungefärliga tider",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/konserthuset-exterior/orfeusstatyn-1400x832.jpg"
 },
 {
 "id": "halmstads-konsertforening:2027-04-03:1600:hans-p-lsson-piano",
@@ -5997,7 +6138,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "cityLat": 56.67446,
-"cityLon": 12.85676
+"cityLon": 12.85676,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000186-d1c23d1c26/Hans%20Pa%CC%8Alsson.jpeg?ph=28789afd2c"
 },
 {
 "id": "eu:malmo-live:2027-04-04:1500:opus-13-love-stories",
@@ -6012,7 +6154,7 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/opus-13-love-stories",
+"url": "https://malmolive.se/index%2Ephp/program/opus-13-love-stories",
 "ticketUrl": "https://biljetter.malmolive.se/events/31609/31610?lang=sv",
 "status": "",
 "description": "Lyhört, intelligent, helhjärtat! Opus13, hyllade av P2:s Musikrevy, bjuder i Love Stories – Kärlekshistorier på tre intima verk där känslor blir musik, bland dem Mendelssohns stråkkvartett i a-moll skriven av en förälskad tonsättare för 200 år sedan.",
@@ -6039,7 +6181,8 @@
 "member": true,
 "arranger": "osby-konsertforening",
 "cityLat": 56.38165,
-"cityLon": 13.99364
+"cityLon": 13.99364,
+"image": "https://osbykonsertforening.weebly.com/uploads/5/6/6/4/5664522/published/per-gross.jpg?1797588806"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-04:1600:the-entertainer",
@@ -6102,7 +6245,8 @@
 "description": "En kväll där nordiska klanger, nyskapande verk och kammarmusikens mästerverk möts. Måndag 5 april 2027 19.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/06/1920x1254-cn-octet-lisa-madestam-1920x860.jpg"
 },
 {
 "id": "lunds-kammarmusiksallskap:2027-04-05:1900:far-dotter-och-son-i-trio-cortabarr-a",
@@ -6144,7 +6288,8 @@
 "member": true,
 "arranger": "vanersborgs-musikforening",
 "cityLat": 58.38075,
-"cityLon": 12.3234
+"cityLon": 12.3234,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "arboga-musikforening:2027-04-07:1900:winged-trad",
@@ -6186,7 +6331,8 @@
 "member": true,
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
-"cityLon": 12.28864
+"cityLon": 12.28864,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "sodertalje-pastorat:2027-04-09:1200:lunchmusik",
@@ -6249,7 +6395,8 @@
 "member": true,
 "arranger": "kammarmusiken-i-boras",
 "lat": 57.72017,
-"lon": 12.9473
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/06/SisaksLaidna-1-1600x1023-1-1024x655.jpeg"
 },
 {
 "id": "eu:goteborgs-konserthus:2027-04-10:1100:fikastr-ket",
@@ -6270,7 +6417,8 @@
 "description": "Kaffe, macka och ljuv kammarmusik med Göteborgs Symfonikers musiker och sångare, ett samarbete med Göteborgs Symfonikers Vänner. Lördag 10 april 2027 11.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/02/fikastraket_1920x1254_1920x860_acf_cropped.jpg"
 },
 {
 "id": "lindome-lordagsmusik:2027-04-10:1600:l-rdagsmusik",
@@ -6312,7 +6460,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50171,
-"lon": 13.15212
+"lon": 13.15212,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Laidna%20-%20Sisask.jpg"
 },
 {
 "id": "laholms-konsertforening:2027-04-10:1800:folkmusik-fr-n-armenien-med-trion-arsen-",
@@ -6333,7 +6482,8 @@
 "member": true,
 "arranger": "laholms-konsertforening",
 "cityLat": 56.51207,
-"cityLon": 13.04371
+"cityLon": 13.04371,
+"image": "https://www-static.laholmskonsertforening.se/wp-content/uploads/2026/08/arm.jpg"
 },
 {
 "id": "aspelands-musikforening:2027-04-11:1600:by-the-fireside-med-julia-sigova",
@@ -6354,7 +6504,8 @@
 "member": true,
 "arranger": "aspelands-musikforening",
 "cityLat": 57.48815,
-"cityLon": 15.84357
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/JSigova_MB-9498_webb.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-11:1600:n-r-unga-r-ster-m-ts-k-rs-ng-fr-n-sverig",
@@ -6396,7 +6547,8 @@
 "member": true,
 "arranger": "kammarmusik-i-lerum",
 "lat": 57.7704,
-"lon": 12.26643
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "eric-ericson-choral-centre:2027-04-11:1800:g-stspel-linnea",
@@ -6438,7 +6590,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "lat": 58.4142,
-"lon": 15.60026
+"lon": 15.60026,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/Zetterkvist_1-1.jpg/a0a9eef30402beed9e94a14b90c34776/Zetterkvist_1-1.jpg"
 },
 {
 "id": "spelrum-kammarmusik-i-falun:2027-04-12:1900:easy-beats-percussion-trio",
@@ -6459,7 +6612,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/6295/easy-beats-percussion-trio.jpg"
 },
 {
 "id": "uppsala-kammarmusikforening:2027-04-12:1900:edsbergs-diplomander",
@@ -6522,7 +6676,8 @@
 "member": true,
 "arranger": "kilafors-kammarmusikforening",
 "cityLat": 61.23333,
-"cityLon": 16.56667
+"cityLon": 16.56667,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/1ad172d03b2544748c0d3c031cb10754/kammarserien-2027-rydvall--moller.webp"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-14:1930:sthlm-blue-tide-for-everywhere-and-nowhe",
@@ -6543,7 +6698,8 @@
 "description": "Norsk-franska Dans les arbres uppsöker instrumentens döda vinklar. I STHLM Blue Tide välkomnas sådant som trotsar färdiga mallar – musik och musiker som inte enkelt låter sig kategoriseras. Dit hör den norsk-franska kvartetten Dans les arbres, ett kollektiv där improvisation och lyhört samspel står i centrum. Klarinettisten Xavier Charles, en centralgestalt inom den europeiska improvisationsscenen, utforskar instrumentets hela register, från andningsljud och viskningar till rena, klara toner.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ensembler_orkestrar/dans-les-arbres-eve-lagger-1400x832.jpg"
 },
 {
 "id": "kammaren:2027-04-14:1945:gr-na-linjen-kammarmusik-pianokvartett-",
@@ -6606,7 +6762,8 @@
 "member": true,
 "arranger": "soderhamns-kammarmusikforening",
 "cityLat": 61.30373,
-"cityLon": 17.05921
+"cityLon": 17.05921,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/1ad172d03b2544748c0d3c031cb10754/kammarserien-2027-rydvall--moller.webp"
 },
 {
 "id": "kammaren:2027-04-15:1945:gr-na-linjen-kammarmusik-pianokvartett-",
@@ -6648,7 +6805,8 @@
 "description": "Låt de minsta förtrollas av den klassiska musikens värld i Mini. Kom nära musikerna i Grünewaldsalen – och upptäck orkesterns instrument. Denna gång tillsammans med en blåskvintett ur Kungliga Filharmonikerna. Efter konserten, som varar ca 30 minuter, finns det möjlighet att prova instrument i foajén.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ovrigt/mini-fler-barn-1400x832.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-16:1130:mini-f-r-f-rskolan-bl-skvintett",
@@ -6669,7 +6827,8 @@
 "description": "Låt de minsta förtrollas av den klassiska musikens värld i Mini. Kom nära musikerna i Grünewaldsalen – och upptäck orkesterns instrument. Denna gång tillsammans med en blåskvintett ur Kungliga Filharmonikerna. Efter konserten, som varar ca 30 minuter, finns det möjlighet att prova instrument i foajén.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ovrigt/mini-fler-barn-1400x832.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-04-16:1200:lunchmusik",
@@ -6732,7 +6891,8 @@
 "member": true,
 "arranger": "norra-halsinglands-konsertforening",
 "cityLat": 61.72744,
-"cityLon": 17.10558
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26669-1024x576.jpg"
 },
 {
 "id": "musik-i-ljusdal:2027-04-17:1600:rydvall-m-ller",
@@ -6753,7 +6913,8 @@
 "member": true,
 "arranger": "musik-i-ljusdal",
 "cityLat": 61.82883,
-"cityLon": 16.09126
+"cityLon": 16.09126,
+"image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/1ad172d03b2544748c0d3c031cb10754/kammarserien-2027-rydvall--moller.webp"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-17:1600:tutti-frutti",
@@ -6795,7 +6956,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/lise-de-la-salle-stephane-gallois-1400x832.jpg"
 },
 {
 "id": "orebro-kammarmusikforening:2027-04-18:1600:en-fransk-vind",
@@ -6816,7 +6978,8 @@
 "member": true,
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
-"lon": 15.22892
+"lon": 15.22892,
+"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/5a640d88-7d47-43d8-bb88-ca48161c8cc5/l0,t146,w2000,h1500/image-768x576.jpg"
 },
 {
 "id": "sandvikens-kammarmusikforening:2027-04-18:1600:erik-rydvall-m-ter-ale-m-ller",
@@ -6837,7 +7000,8 @@
 "member": true,
 "arranger": "sandvikens-kammarmusikforening",
 "cityLat": 60.61667,
-"cityLon": 16.76667
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-5.png"
 },
 {
 "id": "music-masters:2027-04-18:1600:kristine-nowlain-vindla-string-quartet",
@@ -6858,7 +7022,8 @@
 "member": true,
 "arranger": "music-masters",
 "lat": 56.16118,
-"lon": 15.58796
+"lon": 15.58796,
+"image": "http://kammarmusik.se/.cm4all/uproc.php/0/kammar%2027/.Kristine%20Nowlain%20%26%20Vindla%20String%20Quartet.jpg/picture-200?_=1a237f1464b"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-18:1600:livets-br-d",
@@ -6921,7 +7086,8 @@
 "description": "Blomkrukor, klockor och xylofon när Zilliacuskvartetten gästas av portugisisk slagverkare. Äntligen måndag är konsertserien där Cecilia Zilliacus och Kati Raitinen bjuder in gästartister, och tillsammans presenterar man både nyare och äldre musik. Den här gången gästas Äntligen måndag både av Zilliacuskvartetten där Zilliacus och Raitinen är medlemmar, och av slagverkaren Agostinho Sequeira. I David Langs stuttered chant – ungefär ”stammande ramsa” – förenas cello och slagverk i en gemensam puls med hypnotisk verkan. Caroline Shaw använder i sin Boris Kerner blomkrukor i olika storlekar och former som slagverk i ett nära samspel med cellon.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ensembler_orkestrar/zpr_2023_3_tina_axelsson_1400x832.jpg"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-04-20:1900:daniel-kuzmins-str-ktrio-tre-str-lande-m",
@@ -6942,7 +7108,8 @@
 "member": true,
 "arranger": "helsingborgs-kammarmusikforening",
 "cityLat": 56.04673,
-"cityLon": 12.69437
+"cityLon": 12.69437,
+"image": "https://hkmf.se/wp-content/uploads/2026/12/Kuzmin-trio.web_.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-20:1900:echo-rising-stars-med-sopran",
@@ -6963,7 +7130,8 @@
 "description": "",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/camilla-mandillo-jose-frade-1200x832.jpg"
 },
 {
 "id": "kammarmusikens-vanner-i-allhelgonakyrkan:2027-04-22:1900:chiaroscurokvartetten",
@@ -7005,7 +7173,8 @@
 "description": "200 år efter Beethovens död uppmärksammar vi hans gärning med två verk från mästerkompositörens ungdomsår. Pianisten Nikita Khnykin spelar första satsen ur Pianosonat nummer 8 i c-moll (även kallad Sonata Pathétique) som anses vara en bro mellan Wienerklassicismen och den tidiga romantiken. Dessutom får vi höra den lekfulla Kvintett i Ess-dur för piano och blåsinstrument som är starkt inspirerad av Mozart.",
 "arranger": "spira-jonkoping",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://kulturhusetspira.se/contentassets/73c1962f6c824ffeb36196c7a7560cad/en-hyllning-till-beethoven-1920x720.jpg?preset=landscapeArticle"
 },
 {
 "id": "sodertalje-pastorat:2027-04-23:1200:lunchmusik",
@@ -7068,7 +7237,8 @@
 "member": true,
 "arranger": "halmstads-konsertforening",
 "lat": 56.6733,
-"lon": 12.85642
+"lon": 12.85642,
+"image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000407-9740c9740f/brandenburger-symphoniker-2024.jpeg?ph=28789afd2c"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-24:1600:quatuor-b-ne",
@@ -7089,7 +7259,8 @@
 "description": "Den franska kvartetten återvänder till Beethoven – bland annat repertoarens Mount Everest: op 130 med Grosse Fuge. Kammarmusik live är något alldeles särskilt. Att se musikerna utbyta blickar med varandra, känna andningen och höra fingrarnas förflyttningar över instrumenten ger en stark och nära musikupplevelse. Vi får uppleva det tillsammans med franska Quatuor Ébène som är tillbaka i Konserthuset Stockholm, nu med ett program helt ägnat åt Ludwig van Beethoven. När kvartetten firade 20 år 2019/20 spelade man in samtliga Beethovens kvartetter. Beethovens stråkkvartetter utgör också ett alldeles unikt musikaliskt universum.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kvartetter/quatuorebene-julien-mignot-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-24:1800:kulturnattskonsert-when-i-close-my-eyes-",
@@ -7209,7 +7380,7 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/xplore-ny-kammarmusik",
+"url": "https://malmolive.se/index%2Ephp/program/xplore-ny-kammarmusik",
 "ticketUrl": "https://biljetter.malmolive.se/events/30477/30499?lang=sv",
 "status": "",
 "description": "Almakvartetten bjuder in till en kammarkonsert med spännande ny musik av tonsättarna Maria Lithell Flyg, Karen Tanaka och Jan W Morthenson. Maria Lithell Flyg har skrivit ett nytt stycke för sopran och stråkkvartett samt en klarinettkvintett. Vi hör också Karen Tanakas stråkkvartett Metal Strings och tonsättaren och bildkonstnären Jan W Morthensons mycket uppmärksammade och hyllade stråkkvartett Ancora från 1983, ett verk som sällan framförs i Sverige.",
@@ -7299,7 +7470,8 @@
 "member": true,
 "arranger": "linkopings-kammarmusikforening",
 "cityLat": 58.41086,
-"cityLon": 15.62157
+"cityLon": 15.62157,
+"image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2026-2027-ta6_1-1.jpg/e475df0f20e8dc2d222f0fc4386dbc90/2026-2027-ta6_1-1.jpg"
 },
 {
 "id": "eu:goteborgs-konserthus:2027-04-25:1800:carbe-med-g-ster",
@@ -7320,7 +7492,8 @@
 "description": "Pianisten och entertainern David Carbe kommer till Göteborgs konserthus tillsammans med fyra av Västsveriges mest omtyckta sångsolister, liveband och stråkkvartett. Söndag 25 april 2027 18.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/09/carbe-1920x1254-72-dpi_1920x860_acf_cropped.png"
 },
 {
 "id": "uppsala-kammarmusikforening:2027-04-26:1900:dahlkvistkvartetten",
@@ -7551,7 +7724,8 @@
 "member": true,
 "arranger": "foreningen-musik-i-gryt",
 "cityLat": 59.08333,
-"cityLon": 17.0
+"cityLon": 17.0,
+"image": "https://musikigryt.se/__l5e/assets-v1/58266bdf-254b-4e7e-bcdb-bd29752d2792/musik-i-gryt-filmstill.jpg"
 },
 {
 "id": "piano-visions:2027-05-09:1600:anders-kilstr-m-pianoafton",
@@ -7614,7 +7788,8 @@
 "description": "Upplev amerikanske visionären Aaron Parks, en av den moderna jazzens mest inflytelserika pianister. Han gör jazz för vår tid och mixar allt från hiphop till rock och bebop. Denna kväll med Cornelia Nilsson på trummor. Måndag 10 maj 2027 19.00 Ingår i: Jazz-abonnemanget Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2025/12/1920x1254-aaron-parks-13-ph-by-isaac-namias.jpg"
 },
 {
 "id": "uppsala-kammarmusikforening:2027-05-10:1900:violinisten-ester-st-lberg",
@@ -7677,7 +7852,8 @@
 "description": "Engelsk och rysk musik med stråkar ur Kungliga Filharmonikerna. Aleksandr Borodin skrev sin andra stråkkvartett som en hyllning till sin hustru, pianisten Ekaterina Protopopova. Musiken sjuder av lyrisk värme, kärleksfulla melodier och dansant elegans. Flera av kvartettens teman arrangerades och återanvändes senare i Broadwaymusikalen Kismet från 1953, en berättelse om list och kärlek som utspelar sig i det medeltida Bagdad. Före Borodin möter vi musik av den brittiska tonsättaren Cheryl Frances-Hoad (född 1980). Hon studerade cello vid den berömda Yehudi Menuhin School och har skrivit en rad stycken där just stråkinstrument står i centrum.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/soppa-14-maj-ns-088-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-05-14:1700:orgelkonsert-improvisationsfest-",
@@ -7713,7 +7889,7 @@
 "county": "Skåne län",
 "lat": 55.60735,
 "lon": 12.99365,
-"url": "https://malmolive.se/program/kammarkonsert-4",
+"url": "https://malmolive.se/index%2Ephp/program/kammarkonsert-4",
 "ticketUrl": "https://biljetter.malmolive.se/events/30651/30654?lang=sv",
 "status": "",
 "description": "Pianisten Francisca Skoogh och fem blåsare från MSO spelar två sextetter och en technoinspirerad trio.",
@@ -7740,7 +7916,8 @@
 "description": "Prokofjev i krig och kärlek, Mozarts fantasi i c-moll och Widmanns lek med Mozart. Med sitt innerligt poetiska och virtuost färgstarka spel är den sydkoreanske pianisten Seong-Jin Cho en av de mest efterfrågade solisterna på världens stora konsertscener. Det stora språnget i karriären skedde 2015 när han vann den berömda International Chopin Piano Competition i Warszawa. För att förstå tyngden av det bör man nämna att storheter som Martha Argerich, Maurizio Pollini och Krystian Zimerman finns bland de tidigare vinnarna. Cho har gästat Konserthuset vid flera tillfällen under senare år, både i recital och tillsammans med Kungliga Filharmonikerna.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/solister/cho-seongjin-benwolf-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-05-16:1600:f-rkl-dd-gud",
@@ -7782,7 +7959,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2127/musikkonservatoriet_cmyk.jpg"
 },
 {
 "id": "musik-pa-udden:2027-05-19:1830:v-rkonsert",
@@ -7824,7 +8002,8 @@
 "description": "Det våldsamma, det sköra, det högteknologiska och det existentiella. I STHLM Blue Tide välkomnas sådant som trotsar färdiga mallar – musik och musiker som inte enkelt låter sig kategoriseras. Göteborgsbaserade nutida musik-ensemblen Gageego! har varit en experimentell kraft i Sverige sedan 1995. Esaias Järnegards musik pendlar mellan det extremt sköra och det väldigt påtagliga. I tunnlar. diken. gravar antyder titeln en underjordisk geografi och musik som gräver sig fram. Italienska Clara Iannotta låter gärna instrumenten förvandlas. I Eclipse Plumage står till exempel en ”antimaskin” i centrum – skapat för att generera magnetfält kring pianots strängar så att det uppstår osynliga krafter.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/ensembler_orkestrar/gageego-1400x832.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-05-21:1200:lunchmusik",
@@ -7887,7 +8066,8 @@
 "description": "Den prisbelönta norsk-svenska stråkkvartetten i musik av Brahms och Stenhammar samt ett nyskrivet verk av Säsongens tonsättare Djuro Zivkovic. Wilhelm Stenhammar var verkligen en gigant i svenskt musikliv runt sekelskiftet 1900. Skicklig pianist, framgångsrik dirigent och en alldeles lysande originell tonsättare. Med en kombination av nordisk melankoli och influenser från den europeiska senromantiken skapade han musik som fortfarande berör. I den fjärde av hans sex stråkkvartetter möter vi intensitet och lyrisk skönhet och både andra och fjärde satsen bygger på svenska folkvisor. Brahms första stråkkvartett är ett annat monument inom kvartettrepertoaren.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kvartetter/opus13-string-quartet-elvira-glante-1400x832.jpg"
 },
 {
 "id": "lidkopings-konsertforening:2027-05-22:1700:svenska-kammark-ren-dygnet-runt",
@@ -7908,7 +8088,8 @@
 "member": true,
 "arranger": "lidkopings-konsertforening",
 "lat": 58.50144,
-"lon": 13.16041
+"lon": 13.16041,
+"image": "https://lidkopingskonsertforening.se/Userfiles/Svenska%20Kammarko%CC%88ren%2C%20foto%20Anna%20Hult.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-05-23:1500:filharmoniker-i-n-rbild-sjostakovitj-och",
@@ -7929,7 +8110,8 @@
 "description": "Poetiskt och spännande när filharmoniker framför en trio och två kvintetter. Stråkar ur Kungliga Filharmonikerna förstärkta av gästande pianisten Stefan Vârtejaru bildar kvintett och framför två spännande pianokvintetter av Dmitrij Sjostakovitj och Sofia Gubajdulina. Dessutom Sjostakovitj lekfulla och poetiskt vackra första pianotrio, tillägnad Tatjana Glivenko, en av hans tidiga förälskelser. Kvintetten kom till långt senare och mot en mörk fond, krigsåret 1940. I musiken som är full av kontraster och överraskande infall målar Sjostakovitj upp tragikomiska scener, musikaliska tillbakablickar och hoppfulla gester. Det är ett av hans mest kända och omtyckta kammarmusikverk.",
 "arranger": "konserthuset-stockholm",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/fin-23-maj-ns-026-1400x832.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-05-23:1600:im-wundersch-nen-monat-mai",
@@ -7992,7 +8174,8 @@
 "description": "En kväll vigd åt Astor Piazzollas sensuella musik. Med stråkkvartett och bandoneon får vi höra älskade stycken ur den argentinska mästarens rika repertoar, framförda av musiker ur Göteborgs Symfoniker. Söndag 23 maj 2027 18.00 Ingår i: Kammar-abonnemanget Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2026/02/1920x1254-gso-emirzeth-henriquez-197-fotoannahult_1920x860_acf_cropped.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-05-23:1800:konsert-med-ulrika-motettk-r",
@@ -8034,7 +8217,8 @@
 "member": true,
 "arranger": "oskarshamns-kammarmusikforening",
 "lat": 57.26145,
-"lon": 16.44329
+"lon": 16.44329,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/AdobeStock_1826051979-16x9-1.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-05-28:1200:lunchmusik",
@@ -8097,7 +8281,8 @@
 "description": "Kaffe, macka och ljuv kammarmusik med Göteborgs Symfonikers musiker och sångare, ett samarbete med Göteborgs Symfonikers Vänner. Lördag 29 maj 2027 11.00 Köp biljett",
 "arranger": "goteborgs-konserthus",
 "kind": "Konserthus",
-"member": null
+"member": null,
+"image": "https://www.gso.se/wp-content/uploads/2020/01/fikastraket_1920x1254-1920x860.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-05-30:1600:finalkonsert-med-orkesterakademin",
@@ -8245,6 +8430,27 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.3259,
 "lon": 18.0708
+},
+{
+"id": "storkyrkan-st-jacob:2027-06-18:1700:orgelkonsert-mellan-fj-ll-och-dalar",
+"title": "Orgelkonsert | Mellan fjäll och dalar",
+"genre": "Orgel",
+"date": "2027-06-18",
+"time": "17:00",
+"endTime": "",
+"church": "S:t Jacobs kyrka",
+"parish": "Storkyrkan / S:t Jacobs kyrka musik",
+"city": "Stockholm",
+"county": "Stockholms län",
+"url": "https://www.svenskakyrkan.se/kalender?eventId=42c6ada71b2b4549bf50ab10813c3688",
+"ticketUrl": "",
+"status": "",
+"description": "Varje fredag kl. 17.00 fylls av klangen från den magnifika Marcussenorgeln. Välkommen till en orgel-afterwork – en musikalisk paus mellan arbetsveckan och helgen. En stund att lyssna, andas och uppleva kyrkorummets unika klang och atmosfär. I dag sitter Johan Hammarström vid orgeln. Program: Per Thunarf Parafras över Jämtländsk brudmarsch David Wikander Elegi Anna-Karin Klockar Naiva akvareller Vågor | Polska | Fågelbråk Oskar Lindberg Sonat g-moll op. 23 Marcia elegiaca | Adagio | Alla Sarabanda | Finale: Allegro con brio",
+"kind": "Kyrka",
+"member": false,
+"arranger": "storkyrkan-st-jacob",
+"lat": 59.33039,
+"lon": 18.07055
 },
 {
 "id": "bohuslans-kammarmusikfestival:2027-06-18:1800:invigningskonsert",
@@ -8473,7 +8679,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-07-27:1830:den-sjungande-n",
@@ -8494,7 +8701,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-07-29:1830:den-sjungande-n",
@@ -8515,7 +8723,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-01:1630:den-sjungande-n",
@@ -8536,7 +8745,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-02:1830:den-sjungande-n",
@@ -8557,7 +8767,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-04:1830:den-sjungande-n",
@@ -8578,26 +8789,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
-},
-{
-"id": "kulturforeningen-katrina:2027-08-04::katrina-kammarmusikfestival-2027",
-"title": "Katrina Kammarmusikfestival 2027",
-"genre": "Kammarmusik",
-"date": "2027-08-04",
-"time": "",
-"endTime": "",
-"church": "Åland",
-"parish": "Kulturföreningen Katrina",
-"city": "Mariehamn",
-"county": "Åland",
-"url": "https://www.katrina.ax/kalender/katrina-kammarmusikfestival-2027",
-"ticketUrl": "",
-"status": "",
-"description": "Festival på Åland 4-7.8.2027 Fyra dagar med ett tiotal evenemang på olika platser på Åland. Konstnärlig ledare: Cecilia Zilliacus (violin) Tema: MINNE Vi kan lova dig en festival som är öppen, familjär och nyfiken. Programmet är variationsrikt och överraskar. På Katrina kammarmusikfestival möts internationellt verksamma solister och kammarmusiker från Finland, Sverige och hela Europa. Musikerna samlas i olika konstellationer och ensembler, både nya och etablerade, och får möjlighet att utforska musiken tillsammans. I mötet mellan olika musikaliska personligheter, erfarenheter och uttryck växer festivalens unika klangvärld fram. Passion möter professionalism – och ljuv musik uppstår.",
-"kind": "Förening",
-"member": true,
-"arranger": "kulturforeningen-katrina"
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-07:1830:den-sjungande-n",
@@ -8618,7 +8811,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-08:1630:den-sjungande-n",
@@ -8639,7 +8833,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-10:1830:den-sjungande-n",
@@ -8660,7 +8855,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "vadstena-akademien:2027-08-12:1830:den-sjungande-n",
@@ -8681,7 +8877,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "kalvfestivalen:2027-08-12::kalvfestivalen-2027",
@@ -8700,7 +8897,8 @@
 "description": "",
 "kind": "Festival",
 "member": false,
-"arranger": "kalvfestivalen"
+"arranger": "kalvfestivalen",
+"image": "https://kalvfestival.se/wp/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png"
 },
 {
 "id": "vadstena-akademien:2027-08-13:1830:den-sjungande-n",
@@ -8721,7 +8919,8 @@
 "member": true,
 "arranger": "vadstena-akademien",
 "cityLat": 58.44863,
-"cityLon": 14.88969
+"cityLon": 14.88969,
+"image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-08-29:1800:systrarna-backlund",
@@ -8952,7 +9151,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26665-1024x768.jpg"
 },
 {
 "id": "kammaren:2027-09-15:1945:kristina-winiarski-cello-itamar-carmeli-",
@@ -8973,7 +9173,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26665-1024x768.jpg"
 },
 {
 "id": "kammaren:2027-09-16:1615:kristina-winiarski-cello-itamar-carmeli-",
@@ -8994,7 +9195,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26665-1024x768.jpg"
 },
 {
 "id": "kammaren:2027-09-16:1945:kristina-winiarski-cello-itamar-carmeli-",
@@ -9015,7 +9217,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26665-1024x768.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-09-18::magiska-v-rldar-och-v-sen-quartetto-magi",
@@ -9036,7 +9239,8 @@
 "member": true,
 "arranger": "pianosallskapet-i-vast",
 "cityLat": 57.70716,
-"cityLon": 11.96679
+"cityLon": 11.96679,
+"image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-09-26:1800:zilliacuskvartetten",
