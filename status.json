@@ -3,259 +3,259 @@
   "id": "kammarmusikens-vanner-i-allhelgonakyrkan",
   "count": 7,
   "error": "",
-  "seconds": 4.3
+  "seconds": 7.3
  },
  {
   "id": "kammaren",
   "count": 20,
   "error": "",
-  "seconds": 3.3
+  "seconds": 5.7
  },
  {
   "id": "musik-i-immanuel",
   "count": 13,
   "error": "",
-  "seconds": 1.4
+  "seconds": 1.6
  },
  {
   "id": "musik-pa-udden",
   "count": 3,
   "error": "",
-  "seconds": 2.6
+  "seconds": 2.1
  },
  {
   "id": "piano-visions",
   "count": 7,
   "error": "",
-  "seconds": 1.0
+  "seconds": 1.2
  },
  {
   "id": "uppsala-kammarmusikforening",
-  "count": 6,
-  "error": "",
-  "seconds": 0.6
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='kammarmusikiuppsala.se', port=443): Max retries exceeded with url: /generalprogram.html (Caused by NewConnectionError(\"HTTPSConnection(host='kammarmusikiupps",
+  "seconds": 90.3
  },
  {
   "id": "foreningen-musik-i-gryt",
   "count": 3,
   "error": "",
-  "seconds": 0.6
+  "seconds": 0.8
  },
  {
   "id": "linkopings-kammarmusikforening",
   "count": 8,
   "error": "",
-  "seconds": 5.2
+  "seconds": 5.7
  },
  {
   "id": "vadstena-akademien",
   "count": 11,
   "error": "",
-  "seconds": 0.4
+  "seconds": 0.7
  },
  {
   "id": "vaxjo-konsertforening",
-  "count": 10,
-  "error": "",
-  "seconds": 0.9
+  "count": 0,
+  "error": "ConnectionError: HTTPConnectionPool(host='www.vaxjokonsertforening.se', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.vaxjokonsertforening.se', por",
+  "seconds": 90.2
  },
  {
   "id": "aspelands-musikforening",
-  "count": 3,
-  "error": "",
-  "seconds": 3.1
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='lansmusiken.se', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28 (Caused by NewConnectionError(\"H",
+  "seconds": 90.4
  },
  {
   "id": "oskarshamns-kammarmusikforening",
-  "count": 6,
-  "error": "",
-  "seconds": 2.3
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='lansmusiken.se', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28 (Caused by NewConnectionError(\"H",
+  "seconds": 61.1
  },
  {
   "id": "sevedebygdens-musikforening",
-  "count": 3,
-  "error": "",
-  "seconds": 2.4
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='lansmusiken.se', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-28 (Caused by NewConnectionError(\"H",
+  "seconds": 61.1
  },
  {
   "id": "musikaliska-sallskapet-i-visby",
   "count": 7,
   "error": "",
-  "seconds": 1.1
+  "seconds": 1.5
  },
  {
   "id": "vamlingbo-kammarmusikfestival",
   "count": 0,
   "error": "",
-  "seconds": 0.2
+  "seconds": 0.8
  },
  {
   "id": "kammarmusikforeningen-pro-musica",
   "count": 1,
   "error": "",
-  "seconds": 0.1
+  "seconds": 0.6
  },
  {
   "id": "music-masters",
   "count": 3,
   "error": "",
-  "seconds": 0.9
+  "seconds": 1.4
  },
  {
   "id": "helsingborgs-kammarmusikforening",
   "count": 6,
   "error": "",
-  "seconds": 3.0
+  "seconds": 2.5
  },
  {
   "id": "lunds-kammarmusiksallskap",
   "count": 7,
   "error": "",
-  "seconds": 4.0
+  "seconds": 5.3
  },
  {
   "id": "osby-konsertforening",
   "count": 3,
   "error": "",
-  "seconds": 0.3
+  "seconds": 0.2
  },
  {
   "id": "ribbingsberg-konsert-galleri",
-  "count": 2,
-  "error": "",
-  "seconds": 1.8
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='ribbingsberg.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ribbingsberg.com', port=443): Failed to e",
+  "seconds": 90.3
  },
  {
   "id": "sallskapet-pro-musica",
   "count": 1,
   "error": "",
-  "seconds": 2.8
+  "seconds": 3.4
  },
  {
   "id": "falkenbergs-konsertforening",
   "count": 5,
   "error": "",
-  "seconds": 6.6
+  "seconds": 7.2
  },
  {
   "id": "halmstads-konsertforening",
   "count": 7,
   "error": "",
-  "seconds": 1.0
+  "seconds": 1.1
  },
  {
   "id": "laholms-konsertforening",
-  "count": 2,
-  "error": "",
-  "seconds": 2.0
+  "count": 0,
+  "error": "RuntimeError: https://www.laholmskonsertforening.se/events/: ConnectionError",
+  "seconds": 90.2
  },
  {
   "id": "varbergs-konsertforening",
   "count": 4,
   "error": "",
-  "seconds": 0.8
+  "seconds": 1.0
  },
  {
   "id": "frontside",
   "count": 11,
   "error": "",
-  "seconds": 17.0
+  "seconds": 25.6
  },
  {
   "id": "pianosallskapet-i-vast",
   "count": 12,
   "error": "",
-  "seconds": 2.8
+  "seconds": 2.7
  },
  {
   "id": "kammarmusik-i-lerum",
-  "count": 4,
-  "error": "",
-  "seconds": 0.9
+  "count": 0,
+  "error": "ConnectionError: HTTPConnectionPool(host='www.kammarmusikilerum.se', port=80): Max retries exceeded with url: /index.html (Caused by NewConnectionError(\"HTTPConnection(host='www.kammarmusikilerum.se',",
+  "seconds": 90.2
  },
  {
   "id": "kammarmusiken-i-boras",
-  "count": 4,
-  "error": "",
-  "seconds": 2.8
+  "count": 0,
+  "error": "RuntimeError: https://www.kammarmusiken.se/konserter/: ConnectionError",
+  "seconds": 90.3
  },
  {
   "id": "lidkopings-konsertforening",
   "count": 6,
   "error": "",
-  "seconds": 12.4
+  "seconds": 13.5
  },
  {
   "id": "trollhattans-konsertforening",
   "count": 6,
   "error": "",
-  "seconds": 1.9
+  "seconds": 3.2
  },
  {
   "id": "vanersborgs-musikforening",
-  "count": 5,
-  "error": "",
-  "seconds": 1.9
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.vanersborgsmusikforening.se', port=443): Max retries exceeded with url: /program/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.vanersborgsmus",
+  "seconds": 90.3
  },
  {
   "id": "torsby-kammarmusikvanner",
   "count": 1,
   "error": "",
-  "seconds": 0.2
+  "seconds": 0.3
  },
  {
   "id": "orebro-kammarmusikforening",
   "count": 10,
   "error": "",
-  "seconds": 2.8
+  "seconds": 8.7
  },
  {
   "id": "arboga-musikforening",
   "count": 3,
   "error": "",
-  "seconds": 0.7
+  "seconds": 0.9
  },
  {
   "id": "kopings-kammarmusikforening",
   "count": 0,
   "error": "",
-  "seconds": 1.3
+  "seconds": 1.6
  },
  {
   "id": "spelrum-kammarmusik-i-falun",
   "count": 4,
   "error": "",
-  "seconds": 0.9
+  "seconds": 1.3
  },
  {
   "id": "gavle-kammarmusikforening",
   "count": 3,
   "error": "",
-  "seconds": 5.4
+  "seconds": 5.2
  },
  {
   "id": "kilafors-kammarmusikforening",
-  "count": 1,
-  "error": "",
-  "seconds": 1.0
+  "count": 0,
+  "error": "ConnectionError: HTTPConnectionPool(host='www.kikamusik.se', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.kikamusik.se', port=80): Failed to estab",
+  "seconds": 90.2
  },
  {
   "id": "musik-i-ljusdal",
   "count": 3,
   "error": "",
-  "seconds": 182.1
+  "seconds": 183.2
  },
  {
   "id": "norra-halsinglands-konsertforening",
-  "count": 3,
-  "error": "",
-  "seconds": 4.4
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.nhk.nu', port=443): Max retries exceeded with url: /program/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.nhk.nu', port=443): Failed to estab",
+  "seconds": 90.3
  },
  {
   "id": "sandvikens-kammarmusikforening",
-  "count": 5,
-  "error": "",
-  "seconds": 2.6
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.kammarmusik.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.kammarmusik.org', port=443): Faile",
+  "seconds": 90.3
  },
  {
   "id": "soderhamns-kammarmusikforening",
@@ -267,37 +267,37 @@
   "id": "lulea-kammarmusikforening",
   "count": 4,
   "error": "",
-  "seconds": 1.1
+  "seconds": 1.6
  },
  {
   "id": "pitebygdens-musikforbund",
-  "count": 0,
+  "count": 10,
   "error": "",
-  "seconds": 0.9
+  "seconds": 14.7
  },
  {
   "id": "kulturforeningen-katrina",
   "count": 1,
   "error": "",
-  "seconds": 1.0
+  "seconds": 1.5
  },
  {
   "id": "eric-ericson-choral-centre",
   "count": 4,
   "error": "",
-  "seconds": 4.6
+  "seconds": 4.5
  },
  {
   "id": "lumen-project",
   "count": 1,
   "error": "",
-  "seconds": 0.2
+  "seconds": 0.4
  },
  {
   "id": "karlskoga-konsertforening",
   "count": 2,
   "error": "",
-  "seconds": 6.6
+  "seconds": 8.0
  },
  {
   "id": "levande-musik",
@@ -309,49 +309,49 @@
   "id": "mariakyrkan-ystad-lunchkonserter",
   "count": 0,
   "error": "",
-  "seconds": 10.7
+  "seconds": 21.6
  },
  {
   "id": "bohuslans-kammarmusikfestival",
   "count": 8,
   "error": "",
-  "seconds": 2.2
+  "seconds": 4.1
  },
  {
   "id": "the-funas-festival",
   "count": 9,
   "error": "",
-  "seconds": 0.6
+  "seconds": 0.9
  },
  {
   "id": "festival-omodernt",
   "count": 7,
   "error": "",
-  "seconds": 7.7
+  "seconds": 8.2
  },
  {
   "id": "lycka-kammarmusikfestival",
-  "count": 1,
-  "error": "",
-  "seconds": 0.6
+  "count": 0,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.lyckafestival.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lyckafestival.com', port=443): F",
+  "seconds": 90.3
  },
  {
   "id": "musik-i-kullabygden",
   "count": 1,
   "error": "",
-  "seconds": 0.9
+  "seconds": 1.5
  },
  {
   "id": "kalvfestivalen",
   "count": 1,
   "error": "",
-  "seconds": 3.8
+  "seconds": 4.4
  },
  {
   "id": "storkyrkan-st-jacob",
   "count": 47,
   "error": "",
-  "seconds": 0.4
+  "seconds": 0.9
  },
  {
   "id": "lindome-lordagsmusik",
