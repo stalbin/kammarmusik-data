@@ -1,6 +1,6 @@
 {
 "version": 1,
-"generated": "2026-12-28T08:36:57+00:00",
+"generated": "2026-12-29T08:50:48+00:00",
 "source": "Arrangörernas egna webbplatser; konserthusen via EU Concerts",
 "genres": [
 "Kammarmusik",
@@ -95,7 +95,8 @@
 "member": true,
 "city": "Stjärnhov",
 "county": "Södermanlands län",
-"web": "https://musikigryt.se/program"
+"web": "https://musikigryt.se/program",
+"logo": "https://musikigryt.se/assets/mig-logo-D-xqgO13.png"
 },
 {
 "id": "linkopings-kammarmusikforening",
@@ -634,7 +635,7 @@
 "city": "Stockholm",
 "county": "Stockholms län",
 "web": "https://www.konserthuset.se",
-"logo": "https://www.konserthuset.se/globalassets/logo/logo1.svg",
+"logo": "https://www.konserthuset.se/globalassets/logo/logo4.svg",
 "photo": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/vicki_powell_2020_1200x832.jpg"
 },
 {
@@ -665,6 +666,18 @@
 "web": "https://www.varakonserthus.se"
 },
 {
+"id": "vasteras-konserthus",
+"name": "Västerås Konserthus (Västerås Sinfonietta)",
+"kind": "Konserthus",
+"member": false,
+"city": "Västerås",
+"county": "Västmanlands län",
+"web": "https://vastmanlandsmusiken.se/vasteras-konserthus/",
+"theme": "Upplev vårt utbud",
+"logo": "https://vastmanlandsmusiken.se/wp-content/uploads/2021/02/vmu-logo_vit.png",
+"photo": "https://vastmanlandsmusiken.se/wp-content/uploads/2024/06/vk-1.jpg"
+},
+{
 "id": "spira-jonkoping",
 "name": "Kulturhuset Spira",
 "kind": "Konserthus",
@@ -686,28 +699,6 @@
 }
 ],
 "events": [
-{
-"id": "kammarmusikens-vanner-i-allhelgonakyrkan:2026-12-28:1800:kvah-s-mellandagskonsert",
-"title": "KVAH:s mellandagskonsert",
-"genre": "Kammarmusik",
-"date": "2026-12-28",
-"time": "18:00",
-"endTime": "",
-"church": "Allhelgonakyrkan",
-"parish": "Kammarmusikens vänner i Allhelgonakyrkan",
-"city": "Stockholm",
-"county": "Stockholms län",
-"url": "https://kammarmusikens-vanner.se/2026-12-28-kvahs-mellandagskonsert/",
-"ticketUrl": "https://www.ticketmaster.se/event/101187761",
-"status": "",
-"description": "Stora pianokvartetter av Ernest Chausson och Johannes Brahms framförs av flera av våra ledande stråkmusiker tillsammans med KVAHs konstnärlige ledare Bengt Forsberg . Med Nils-Erik Sparf – violin , Bernt Lysell – viola , Erik Wahlgren – cello , och Bengt Forsberg vid flygeln Pianokvartett A-dur op. 30 (1897)(40 minuter) Pianokvartett nr 2 A-dur op. 26 (1862)(50 minuter) Bengt Forsberg – piano, Nils-Erik Sparf – violin, Bernt Lysell – viola och Erik Wahlgren – cello Nils-Erik Sparf , violin, har varit konsertmästare i Kungliga Hovkapellet och i Kgl Filharmoniska Orkestern i Stockholm samt i Uppsala Kammarsolister och Uppsala Kammarorkester.",
-"kind": "Förening",
-"member": true,
-"arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
-"lat": 59.30983,
-"lon": 18.07073,
-"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Dragarbild_mellandagskonsert-1024x683.jpg"
-},
 {
 "id": "kammarmusikforeningen-pro-musica:2026-12-29:1900:ny-rskonsert-med-karlshamns-kammark-r-oc",
 "title": "Nyårskonsert med Karlshamns kammarkör och solister",
@@ -1416,6 +1407,27 @@
 "image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb1_1-1.jpg/d8ca6d8defcb98d5edadad485164ab85/2025-2026-kb1_1-1.jpg"
 },
 {
+"id": "eu:vasteras-konserthus:2027-01-21:1900:torleif-thed-en-marianna-shirinyan",
+"title": "Torleif Thedéen & Marianna Shirinyan",
+"genre": "Kammarmusik",
+"date": "2027-01-21",
+"time": "19:00",
+"endTime": "",
+"church": "Västerås Konserthus",
+"parish": "Västerås Konserthus (Västerås Sinfonietta)",
+"city": "Västerås",
+"county": "Västmanlands län",
+"lat": 59.60904,
+"lon": 16.54965,
+"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"arranger": "vasteras-konserthus",
+"kind": "Konserthus",
+"member": null
+},
+{
 "id": "eu:spira-jonkoping:2027-01-22:1200:schuberts-forellkvintett",
 "title": "Schuberts Forellkvintett",
 "genre": "Kammarmusik",
@@ -1671,6 +1683,27 @@
 "cityLat": 55.70584,
 "cityLon": 13.19321,
 "image": "https://lkms.se/wp-content/uploads/2026/04/719-Trio-Lingo-79f228_4a5352f3d4654b6ebeb19f5e621093damv2.jpg.avif"
+},
+{
+"id": "eu:vasteras-konserthus:2027-01-26:1900:rigmor-gustafsson-kvartett",
+"title": "Rigmor Gustafsson kvartett",
+"genre": "Kammarmusik",
+"date": "2027-01-26",
+"time": "19:00",
+"endTime": "",
+"church": "Västerås Konserthus",
+"parish": "Västerås Konserthus (Västerås Sinfonietta)",
+"city": "Västerås",
+"county": "Västmanlands län",
+"lat": 59.60904,
+"lon": 16.54965,
+"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"arranger": "vasteras-konserthus",
+"kind": "Konserthus",
+"member": null
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-27:1212:lunchmusik-kl-12-12",
@@ -3801,7 +3834,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Kvartett-1.jpg"
 },
 {
 "id": "trollhattans-konsertforening:2027-02-27::familjef-rest-llning-doris-och-discot-ge",
@@ -7004,7 +7038,8 @@
 "member": true,
 "arranger": "foreningen-musik-i-gryt",
 "cityLat": 59.08333,
-"cityLon": 17.0
+"cityLon": 17.0,
+"image": "https://musikigryt.se/__l5e/assets-v1/58266bdf-254b-4e7e-bcdb-bd29752d2792/musik-i-gryt-filmstill.jpg"
 },
 {
 "id": "piano-visions:2027-05-09:1600:anders-kilstr-m-pianoafton",
