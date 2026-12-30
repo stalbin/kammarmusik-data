@@ -1,6 +1,6 @@
 {
 "version": 1,
-"generated": "2026-12-29T08:50:48+00:00",
+"generated": "2026-12-30T08:16:48+00:00",
 "source": "Arrangörernas egna webbplatser; konserthusen via EU Concerts",
 "genres": [
 "Kammarmusik",
@@ -9,13 +9,17 @@
 "Orgel",
 "Tidig musik",
 "Orkester",
-"Barn & familj"
+"Barn & familj",
+"Jazz"
 ],
 "counties": [
 "Stockholms län",
+"Uppsala län",
 "Södermanlands län",
 "Östergötlands län",
 "Jönköpings län",
+"Kronobergs län",
+"Kalmar län",
 "Gotlands län",
 "Blekinge län",
 "Skåne län",
@@ -37,9 +41,7 @@
 "member": true,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://kammarmusikens-vanner.se",
-"logo": "https://kammarmusikens-vanner.se/wp-content/uploads/2022/10/logga-Notext_280.png",
-"photo": "https://kammarmusikens-vanner.se/wp-content/uploads/2022/10/spiran.png"
+"web": "https://kammarmusikens-vanner.se"
 },
 {
 "id": "kammaren",
@@ -86,7 +88,8 @@
 "member": true,
 "city": "Uppsala",
 "county": "Uppsala län",
-"web": "https://kammarmusikiuppsala.se/generalprogram.html"
+"web": "https://kammarmusikiuppsala.se/generalprogram.html",
+"logo": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikiuppsala.se/media/kammarmusikiuppsala.se/onewebmedia/Kammarmusikfo%CC%88reningen-logga.png?etag=W%2F%2224b89-14f8aa87520%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=265%2B68"
 },
 {
 "id": "foreningen-musik-i-gryt",
@@ -96,7 +99,8 @@
 "city": "Stjärnhov",
 "county": "Södermanlands län",
 "web": "https://musikigryt.se/program",
-"logo": "https://musikigryt.se/assets/mig-logo-D-xqgO13.png"
+"logo": "https://musikigryt.se/assets/mig-logo-D-xqgO13.png",
+"photo": "https://musikigryt.se/__l5e/og-image/tfvFgHqfBk-Oe_beIyGAzXK8DFyMaULCF_DuN7NFSjo/lovp_4rk36fsgcr8ny8x81qsd759sbr/4ecef065ee0fe117ac3c1d7538183867_1797943810659.png"
 },
 {
 "id": "linkopings-kammarmusikforening",
@@ -159,10 +163,7 @@
 "member": true,
 "city": "Visby",
 "county": "Gotlands län",
-"web": "https://www.musikaliskavisby.se/evenemang",
-"theme": "Love Derwinger och Erik Wahlgren",
-"logo": "https://www.musikaliskavisby.se/wp-content/uploads/2013/09/cropped-loggagenosknlig-192x192.png",
-"photo": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
+"web": "https://www.musikaliskavisby.se/evenemang"
 },
 {
 "id": "vamlingbo-kammarmusikfestival",
@@ -338,7 +339,8 @@
 "member": true,
 "city": "Vänersborg",
 "county": "Västra Götalands län",
-"web": "https://www.vanersborgsmusikforening.se/program/"
+"web": "https://www.vanersborgsmusikforening.se/program/",
+"logo": "https://www-static.vanersborgsmusikforening.se/wp-content/uploads/2019/12/vmf_logo.png"
 },
 {
 "id": "torsby-kammarmusikvanner",
@@ -384,7 +386,8 @@
 "member": true,
 "city": "Falun",
 "county": "Dalarnas län",
-"web": "http://www.spelrum.se"
+"web": "http://www.spelrum.se",
+"logo": "https://images.staticjw.com/spe/7536/spelrum-logga_ny-liten.jpg"
 },
 {
 "id": "gavle-kammarmusikforening",
@@ -466,8 +469,7 @@
 "member": true,
 "city": "Mariehamn",
 "county": "Åland",
-"web": "https://www.katrina.ax/kalender",
-"logo": "https://www.katrina.ax/sites/default/files/katrina25.png"
+"web": "https://www.katrina.ax/kalender"
 },
 {
 "id": "eric-ericson-choral-centre",
@@ -552,7 +554,8 @@
 "member": false,
 "city": "Karlskrona",
 "county": "Blekinge län",
-"web": "https://www.lyckafestival.com/"
+"web": "https://www.lyckafestival.com/",
+"logo": "https://impro.usercontent.one/appid/oneComWsb/domain/lyckafestival.com/media/lyckafestival.com/onewebmedia/LoggaText800Transp.gif?etag=W%2F%225b78-158e87b8d28%22&sourceContentType=image%2Fgif&ignoreAspectRatio&resize=273%2B142&png&extract=7%2B0%2B262%2B142"
 },
 {
 "id": "musik-i-kullabygden",
@@ -581,9 +584,7 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling",
-"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
-"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
+"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling"
 },
 {
 "id": "lindome-lordagsmusik",
@@ -592,9 +593,7 @@
 "member": false,
 "city": "Lindome",
 "county": "Västra Götalands län",
-"web": "https://www.svenskakyrkan.se/lindome",
-"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
-"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
+"web": "https://www.svenskakyrkan.se/lindome"
 },
 {
 "id": "ludvika-ulrika-kyrka",
@@ -603,9 +602,7 @@
 "member": false,
 "city": "Ludvika",
 "county": "Dalarnas län",
-"web": "https://www.svenskakyrkan.se/ludvika",
-"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
-"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
+"web": "https://www.svenskakyrkan.se/ludvika"
 },
 {
 "id": "st-staffans-forsamling",
@@ -623,9 +620,7 @@
 "member": false,
 "city": "Södertälje",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/sodertalje",
-"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
-"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
+"web": "https://www.svenskakyrkan.se/sodertalje"
 },
 {
 "id": "konserthuset-stockholm",
@@ -666,18 +661,6 @@
 "web": "https://www.varakonserthus.se"
 },
 {
-"id": "vasteras-konserthus",
-"name": "Västerås Konserthus (Västerås Sinfonietta)",
-"kind": "Konserthus",
-"member": false,
-"city": "Västerås",
-"county": "Västmanlands län",
-"web": "https://vastmanlandsmusiken.se/vasteras-konserthus/",
-"theme": "Upplev vårt utbud",
-"logo": "https://vastmanlandsmusiken.se/wp-content/uploads/2021/02/vmu-logo_vit.png",
-"photo": "https://vastmanlandsmusiken.se/wp-content/uploads/2024/06/vk-1.jpg"
-},
-{
 "id": "spira-jonkoping",
 "name": "Kulturhuset Spira",
 "kind": "Konserthus",
@@ -700,26 +683,26 @@
 ],
 "events": [
 {
-"id": "kammarmusikforeningen-pro-musica:2026-12-29:1900:ny-rskonsert-med-karlshamns-kammark-r-oc",
-"title": "Nyårskonsert med Karlshamns kammarkör och solister",
-"genre": "Kör & vokal",
-"date": "2026-12-29",
-"time": "19:00",
+"id": "oskarshamns-kammarmusikforening:2026-12-31:1500:camerata-nordica-ny-rskonsert-2027",
+"title": "CAMERATA NORDICA: Nyårskonsert 2027",
+"genre": "Orkester",
+"date": "2026-12-31",
+"time": "15:00",
 "endTime": "",
-"church": "Carl Gustafs kyrka, Karlshamn",
-"parish": "Kammarmusikföreningen Pro Musica",
-"city": "Karlshamn",
-"county": "Blekinge län",
-"url": "https://www.promusicakarlshamn.com/",
-"ticketUrl": "https://nortic.se/ticket/event/85701",
+"church": "Forum, Oskarshamn",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/camerata-nordica-nyarskonsert-2027/",
+"ticketUrl": "https://cameratanordica.com/sv/production/nyarskonsert-2027/",
 "status": "",
-"description": "",
+"description": "ledare Colin Scobie violin Camerata Nordica Chamber Ensemble För fjärde året i rad ringer Camerata Nordica in det nya året med en kväll fylld av värme, humor och oemotståndlig musik. Ännu en gång står producenten och presentatören Urban Wedin på scenen som ciceron och guidar publiken genom ett program fullt av överraskningar och många leenden. I år sträcker sig den musikaliska resan långt bortom W",
 "kind": "Förening",
 "member": true,
-"arranger": "kammarmusikforeningen-pro-musica",
-"lat": 56.17139,
-"lon": 14.86216,
-"image": "https://images.squarespace-cdn.com/content/v1/5ff6d590eaa9b578ef9d98c1/9e172b9e-a0c5-4fae-b831-fd7036925fa6/nyarskonsertkarlshamn.png"
+"arranger": "oskarshamns-kammarmusikforening",
+"cityLat": 57.26455,
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/New-Year-16-9.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2026-12-31:1600:ny-rskonsert",
@@ -762,6 +745,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.3259,
 "lon": 18.0708
+},
+{
+"id": "sevedebygdens-musikforening:2027-01-03:1600:camerata-nordica-ny-rskonsert-2027",
+"title": "CAMERATA NORDICA: Nyårskonsert 2027",
+"genre": "Orkester",
+"date": "2027-01-03",
+"time": "16:00",
+"endTime": "",
+"church": "Tullportsteater på Kulturskolan, Vimmerby",
+"parish": "Sevedebygdens musikförening",
+"city": "Vimmerby",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/camerata-nordica-nyarskonsert-2027/",
+"ticketUrl": "https://cameratanordica.com/sv/production/nyarskonsert-2027/",
+"status": "",
+"description": "ledare Colin Scobie violin Camerata Nordica Chamber Ensemble För fjärde året i rad ringer Camerata Nordica in det nya året med en kväll fylld av värme, humor och oemotståndlig musik. Ännu en gång står producenten och presentatören Urban Wedin på scenen som ciceron och guidar publiken genom ett program fullt av överraskningar och många leenden. I år sträcker sig den musikaliska resan långt bortom W",
+"kind": "Förening",
+"member": true,
+"arranger": "sevedebygdens-musikforening",
+"cityLat": 57.66588,
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/New-Year-16-9.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-01-06:1600:gl-ns-ver-sj-och-strand",
@@ -1278,6 +1283,28 @@
 "cityLon": 22.15465
 },
 {
+"id": "vaxjo-konsertforening:2027-01-17:1600:med-pianot-som-b-sta-v-n",
+"title": "Med pianot som bästa vän",
+"genre": "Kammarmusik",
+"date": "2027-01-17",
+"time": "16:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/med-pianot-som-basta-van/",
+"ticketUrl": "https://www.nygatan6.se/kalender/med-pianot-som-basta-van/",
+"status": "",
+"description": "”MED PIANOT SOM BÄSTA VÄN” Minnesglimtar i ord och ton med konsertpianisten Roland Pöntinen Musik av Chopin, Beethoven, Debussy, Satie m fl SÖNDAG 17 JANUARI KL 16.00 NYGATAN 6 Foto: Simon Larsson Roland Pöntinen är en av Sveriges mest anlitade konsert-pianister, känd för sitt poetiska pianospel och sin tekniska briljans. Han har spelat på några av världens främsta scener för klassisk mu",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.nygatan6.se/wp-content/uploads/sites/4/2026/11/roland-p_02_highres-foto-simonlarsson_nygatan6-700x646.jpg"
+},
+{
 "id": "orebro-kammarmusikforening:2027-01-17:1600:romeos-t-rar",
 "title": "Romeos tårar",
 "genre": "Kammarmusik",
@@ -1342,6 +1369,27 @@
 "cityLon": 11.96679
 },
 {
+"id": "uppsala-kammarmusikforening:2027-01-18:1900:trio-aurora",
+"title": "Trio Aurora",
+"genre": "Kammarmusik",
+"date": "2027-01-18",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
+},
+{
 "id": "spelrum-kammarmusik-i-falun:2027-01-19:1900:pianoafton-med-peter-friis-johansson",
 "title": "Pianoafton med Peter Friis Johansson",
 "genre": "Recital",
@@ -1360,8 +1408,7 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296,
-"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
+"lon": 15.63296
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-20:1212:lunchmusik-kl-12-12",
@@ -1407,27 +1454,6 @@
 "image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb1_1-1.jpg/d8ca6d8defcb98d5edadad485164ab85/2025-2026-kb1_1-1.jpg"
 },
 {
-"id": "eu:vasteras-konserthus:2027-01-21:1900:torleif-thed-en-marianna-shirinyan",
-"title": "Torleif Thedéen & Marianna Shirinyan",
-"genre": "Kammarmusik",
-"date": "2027-01-21",
-"time": "19:00",
-"endTime": "",
-"church": "Västerås Konserthus",
-"parish": "Västerås Konserthus (Västerås Sinfonietta)",
-"city": "Västerås",
-"county": "Västmanlands län",
-"lat": 59.60904,
-"lon": 16.54965,
-"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
-"ticketUrl": "",
-"status": "",
-"description": "",
-"arranger": "vasteras-konserthus",
-"kind": "Konserthus",
-"member": null
-},
-{
 "id": "eu:spira-jonkoping:2027-01-22:1200:schuberts-forellkvintett",
 "title": "Schuberts Forellkvintett",
 "genre": "Kammarmusik",
@@ -1448,6 +1474,28 @@
 "kind": "Konserthus",
 "member": null,
 "image": "https://kulturhusetspira.se/contentassets/2c3d84881fc3418fb7893c2377ac259b/forellkvintetten_1920x720.jpg?preset=landscapeArticle"
+},
+{
+"id": "vaxjo-konsertforening:2027-01-22:1900:musica-vitae-violinisten-charlotte-scott",
+"title": "Musica Vitae & violinisten Charlotte Scott",
+"genre": "Recital",
+"date": "2027-01-22",
+"time": "19:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/charlotte-scott-och-musica-vitae/",
+"ticketUrl": "https://www.nygatan6.se/kalender/charlotte-scott-och-musica-vitae/",
+"status": "",
+"description": "MUSICA VITAE & VIOLINISTEN CHARLOTTE SCOTT FREDAG 22 JANUARI KL 19.00 NYGATAN 6 Försnack 18.30 Konserten är utan paus. om programmet",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/mv-royalstockholmphilharmonicorchestraacademy-fotojulianilcrantz-700x500.jpg"
 },
 {
 "id": "pianosallskapet-i-vast:2027-01-22:1900:piano-evolutions",
@@ -1504,7 +1552,7 @@
 "city": "Södertälje",
 "county": "Stockholms län",
 "url": "https://www.svenskakyrkan.se/kalender?eventId=4e37db4c331f4ea8a3886f307d928a96",
-"ticketUrl": "",
+"ticketUrl": "https://www.tickster.com/se/sv/events/ac4ujuea14gn9ze/2027-01-23/alvik-basket-dam-sodertalje-bbk",
 "status": "",
 "description": "Från Leipzig till London Södertälje symfoniorkester bjuder på en musikalisk resa från Bachs Leipzig och hans orkestersvit i C-dur till London och Haydns Londonsymfoni i D-dur.",
 "kind": "Kyrka",
@@ -1641,13 +1689,13 @@
 "cityLon": 11.96679
 },
 {
-"id": "trollhattans-konsertforening:2027-01-24::italiensk-afton-med-william-davis-lind-o",
+"id": "trollhattans-konsertforening:2027-01-24:1600:italiensk-afton-med-william-davis-lind-o",
 "title": "Italiensk Afton med William Davis Lind och Amanda Elvin",
 "genre": "Kammarmusik",
 "date": "2027-01-24",
-"time": "",
+"time": "16:00",
 "endTime": "",
-"church": "",
+"church": "TABITASALEN, KYRKANS HUS (Drottninggatan 42) TROLLHÄTTAN",
 "parish": "Trollhättans konsertförening",
 "city": "Trollhättan",
 "county": "Västra Götalands län",
@@ -1660,7 +1708,29 @@
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
 "cityLon": 12.28864,
-"image": "https://www.trollhattanskonsertforening.se/wp-content/uploads/2026/11/tkk-Jul-2026--724x1024.jpg"
+"image": "https://www.trollhattanskonsertforening.se/wp-content/uploads/2026/12/william-davis-lind550-1-295x300.webp"
+},
+{
+"id": "kammarmusiken-i-boras:2027-01-24:1800:elin-gabrielsson",
+"title": "Elin Gabrielsson",
+"genre": "Kammarmusik",
+"date": "2027-01-24",
+"time": "18:00",
+"endTime": "",
+"church": "Immanuelskyrkan",
+"parish": "Kammarmusiken i Borås",
+"city": "Borås",
+"county": "Västra Götalands län",
+"url": "https://www.kammarmusiken.se/konsert/elin-gabrielsson/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Elin Gabrielsson är en konserterande barockviolinist, ledare för Mälardalens barockensemble, och en flitigt anlitad konsertmästare i Orfeus Barock Stockholm och Drottningholms barockensemble samt på Drottningholms Slottsteater där hon också leder […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusiken-i-boras",
+"lat": 57.72017,
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/09/l1000022-1024x683.jpeg"
 },
 {
 "id": "lunds-kammarmusiksallskap:2027-01-25:1900:trio-lingo-pianotrio-med-musiker-fr-n-da",
@@ -1683,27 +1753,6 @@
 "cityLat": 55.70584,
 "cityLon": 13.19321,
 "image": "https://lkms.se/wp-content/uploads/2026/04/719-Trio-Lingo-79f228_4a5352f3d4654b6ebeb19f5e621093damv2.jpg.avif"
-},
-{
-"id": "eu:vasteras-konserthus:2027-01-26:1900:rigmor-gustafsson-kvartett",
-"title": "Rigmor Gustafsson kvartett",
-"genre": "Kammarmusik",
-"date": "2027-01-26",
-"time": "19:00",
-"endTime": "",
-"church": "Västerås Konserthus",
-"parish": "Västerås Konserthus (Västerås Sinfonietta)",
-"city": "Västerås",
-"county": "Västmanlands län",
-"lat": 59.60904,
-"lon": 16.54965,
-"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
-"ticketUrl": "",
-"status": "",
-"description": "",
-"arranger": "vasteras-konserthus",
-"kind": "Konserthus",
-"member": null
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-27:1212:lunchmusik-kl-12-12",
@@ -1792,6 +1841,28 @@
 "image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb3_1-1.jpg/f53da04840dd3fc68537737dd9d4c4b4/2025-2026-kb3_1-1.jpg"
 },
 {
+"id": "oskarshamns-kammarmusikforening:2027-01-28:1900:ale-m-ller-johan-graden-olle-linder",
+"title": "Ale Möller-Johan Graden-Olle Linder",
+"genre": "Kammarmusik",
+"date": "2027-01-28",
+"time": "19:00",
+"endTime": "",
+"church": "Oscarsgymnasiets konsertsal",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/ale-moller-johan-graden-olle-linder/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Ale Möller Musik & anekdoter från en livsresa världen över. Sveriges meste och bäste multimusikant Ale Möller, bygger ett eget musiklandskap grundat på musiktraditioner från många håll. Där rör han sig […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"cityLat": 57.26455,
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/foto-thorn-ullberg-ale1-16x9-1.jpg"
+},
+{
 "id": "musik-i-ljusdal:2027-01-29:1800:anders-j-dahlin-nordiska-kammarensemblen",
 "title": "Anders J Dahlin & Nordiska Kammarensemblen",
 "genre": "Kammarmusik",
@@ -1835,6 +1906,49 @@
 "lon": 18.0708
 },
 {
+"id": "norra-halsinglands-konsertforening:2027-01-29:1900:stina-ekblad-och-strindbergs-musikaliska",
+"title": "Stina Ekblad och Strindbergs musikaliska värld",
+"genre": "Kammarmusik",
+"date": "2027-01-29",
+"time": "19:00",
+"endTime": "",
+"church": "Baptistkyrkan, Hudiksvall",
+"parish": "Norra Hälsinglands Konsertförening",
+"city": "Hudiksvall",
+"county": "Gävleborgs län",
+"url": "https://www.nhk.nu/2026/12/12/fredag-29-januari-2027-1900/",
+"ticketUrl": "https://www.biljettkiosken.se/event/270129-nhk",
+"status": "",
+"description": "Möt en av Sveriges allra främsta skådespelare, Stina Ekblad, i ett personligt sammansatt kammarmusikprogram, där den svenska författaren och poeten August Strindberg är huvudperson. Vi får höra texter och dikter, några tonsatta, ur hela hans produktion. Vi får också höra musik som inspirerade August Strindberg, såväl som musik som inspirerades av August Strindberg. Musiken, texterna och sångerna vävs hela tiden in i varandra och målar tillsammans bilden av Strindberg genom musiken.",
+"kind": "Förening",
+"member": true,
+"arranger": "norra-halsinglands-konsertforening",
+"cityLat": 61.72744,
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26664-1024x407.jpg"
+},
+{
+"id": "vanersborgs-musikforening:2027-01-30:1500:ryd-n-och-rehac",
+"title": "Rydén och Rehac",
+"genre": "Kammarmusik",
+"date": "2027-01-30",
+"time": "15:00",
+"endTime": "",
+"church": "",
+"parish": "Vänersborgs Musikförening",
+"city": "Vänersborg",
+"county": "Västra Götalands län",
+"url": "https://www.vanersborgsmusikforening.se/program/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "vanersborgs-musikforening",
+"cityLat": 58.38075,
+"cityLon": 12.3234
+},
+{
 "id": "storkyrkan-st-jacob:2027-01-30:1600:lovsjung-i-guds-helgedom-jubilate",
 "title": "Lovsjung i Guds helgedom! | Jubilate",
 "genre": "Kör & vokal",
@@ -1854,6 +1968,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.3259,
 "lon": 18.0708
+},
+{
+"id": "sandvikens-kammarmusikforening:2027-01-30:1600:nordiska-kammarensemblen-tillsammans-med",
+"title": "Nordiska kammarensemblen tillsammans med Anders Dahlin",
+"genre": "Kammarmusik",
+"date": "2027-01-30",
+"time": "16:00",
+"endTime": "",
+"church": "Kulturcentrum, Musikverket, Sandviken",
+"parish": "Sandvikens kammarmusikförening",
+"city": "Sandviken",
+"county": "Gävleborgs län",
+"url": "https://www.kammarmusik.org",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "sandvikens-kammarmusikforening",
+"cityLat": 60.61667,
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image.png"
 },
 {
 "id": "gavle-kammarmusikforening:2027-01-30:1700:stina-ekblad-och-strindbergs-musikaliska",
@@ -1921,6 +2057,28 @@
 "lon": 18.0632
 },
 {
+"id": "vaxjo-konsertforening:2027-01-30:2030:kulturnatt-himmel-helvete",
+"title": "Kulturnatt Himmel & Helvete",
+"genre": "Kammarmusik",
+"date": "2027-01-30",
+"time": "20:30",
+"endTime": "",
+"church": "Lokalen Myran, Norrgatan 17",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "http://www.vaxjokonsertforening.se/",
+"ticketUrl": "",
+"status": "",
+"description": "KULTURNATT HIMMEL & HELVETE LÖRDAG 30 JANUARI KL 20.30 LOKALEN MYRAN, NORRGATAN 17 >> Hitta till lokalen FRI ENTRÈ",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/vaxjokonsertforening.se/media/vaxjokonsertforening.se/onewebmedia/Kulturnatt%20foto%201.jpg?etag=W%2F%226ec92-1a21cbdfd98%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=586%2B159&quality=85"
+},
+{
 "id": "eu:konserthuset-stockholm:2027-01-31:1500:filharmoniker-i-n-rbild-norman-och-maier",
 "title": "Filharmoniker i närbild – Norman och Maier-Röntgen",
 "genre": "Kammarmusik",
@@ -1962,6 +2120,28 @@
 "arranger": "malmo-live",
 "kind": "Konserthus",
 "member": null
+},
+{
+"id": "kammarmusik-i-lerum:2027-01-31:1600:musik-f-r-str-koktett-med-g-teborgs-str-",
+"title": "Musik för stråkoktett med Göteborgs stråkensemble",
+"genre": "Kammarmusik",
+"date": "2027-01-31",
+"time": "16:00",
+"endTime": "",
+"church": "Equmeniakyrkan, Lerum",
+"parish": "Kammarmusik i Lerum",
+"city": "Lerum",
+"county": "Västra Götalands län",
+"url": "http://www.kammarmusikilerum.se/index.html",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusik-i-lerum",
+"lat": 57.7704,
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-01-31/2027-01-31%20ver%202.jpeg?etag=W%2F%221c31f4-19eab222838%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "linkopings-kammarmusikforening:2027-01-31:1630:stina-ekblad-och-strindbergs-musikaliska",
@@ -2158,6 +2338,28 @@
 "lon": 18.07055
 },
 {
+"id": "aspelands-musikforening:2027-02-05:1800:classics-by-camerata",
+"title": "Classics by Camerata",
+"genre": "Kammarmusik",
+"date": "2027-02-05",
+"time": "18:00",
+"endTime": "",
+"church": "Valhall, Hultsfred",
+"parish": "Aspelands Musikförening",
+"city": "Hultsfred",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/classics-by-camerata/",
+"ticketUrl": "https://aspeland.info/?page_id=44",
+"status": "",
+"description": "<p>Denna konsert lyfter fram musiken som ligger Camerata Nordica allra närmast. Med Zéphyrin Rey-Bellet som ledare från cellon presenterar orkestern ett program som speglar ensemblets naturliga uttryckskraft, vitalitet och stilistiska […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "aspelands-musikforening",
+"cityLat": 57.48815,
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Classics-16-9.jpg"
+},
+{
 "id": "sodertalje-pastorat:2027-02-05:1800:konsert",
 "title": "Konsert",
 "genre": "Kammarmusik",
@@ -2241,6 +2443,28 @@
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27215,
 "lon": 15.21133
+},
+{
+"id": "kammarmusiken-i-boras:2027-02-06:1400:barnkonsert-t-rtsv-ng-med-pippi-och-beet",
+"title": "Barnkonsert: Tårtsväng med Pippi och Beethoven",
+"genre": "Barn & familj",
+"date": "2027-02-06",
+"time": "14:00",
+"endTime": "",
+"church": "Borås Kulturskola",
+"parish": "Kammarmusiken i Borås",
+"city": "Borås",
+"county": "Västra Götalands län",
+"url": "https://www.kammarmusiken.se/konsert/barnkonsert-tartsvang-med-pippi-och-beethoven/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Hur bakar man en wienervalstårta? Var ligger Bergakungens sal? Och hur låter en bebisfiol? Lönnebergakvartetten ger barnen ett spännande, lustfyllt och lättillgängligt möte med klassisk musik, fascinerande och njutbar oavsett […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusiken-i-boras",
+"cityLat": 57.72101,
+"cityLon": 12.9401,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/08/Tartsvang-2024-663x442-1.jpg"
 },
 {
 "id": "arboga-musikforening:2027-02-06:1500:nordiska-saxofonkvartetten",
@@ -2714,8 +2938,7 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "karlskoga-konsertforening:2027-02-10:1900:det-flerfaldigt-grammisnominerade-bandet",
@@ -2780,8 +3003,7 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "kammaren:2027-02-11:1615:cecilia-zilliacus-violin-peter-friis-joh",
@@ -2802,8 +3024,7 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "festival-omodernt:2027-02-11:1900:the-gaze-of-eternity",
@@ -2845,8 +3066,7 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "sodertalje-pastorat:2027-02-12:1200:lunchmusik",
@@ -2889,6 +3109,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.33039,
 "lon": 18.07055
+},
+{
+"id": "vaxjo-konsertforening:2027-02-12:1900:musica-vitae-violinisten-johannes-marm-n",
+"title": "Musica Vitae & violinisten Johannes Marmén",
+"genre": "Recital",
+"date": "2027-02-12",
+"time": "19:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/musica-vitae-och-johannes-marmen-1/",
+"ticketUrl": "https://www.nygatan6.se/kalender/musica-vitae-och-johannes-marmen-1/",
+"status": "",
+"description": "MUSICA VITAE & VIOLINISTEN JOHANNES MARMÉN FREDAG 12 FEBRUARI KL 19.00 NYGATAN 6 Öppen repetition onsdag 10 februari kl 12.00 BARTÓK-BONANZA!",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/johannesmarmen-700x500.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-12:1900:o-mozart-requiem",
@@ -3189,6 +3431,27 @@
 "lon": 18.0632
 },
 {
+"id": "uppsala-kammarmusikforening:2027-02-15:1900:malvakvartetten",
+"title": "Malvakvartetten",
+"genre": "Kammarmusik",
+"date": "2027-02-15",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": "framför ”Strum” av J Montgomery, Stråkkvartett nr 2 av P. Vasks ochStråkkvartett nr 3 av Sjostakovitj.",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
+},
+{
 "id": "ludvika-ulrika-kyrka:2027-02-17:1212:lunchmusik-kl-12-12",
 "title": "Lunchmusik kl 12.12",
 "genre": "Kammarmusik",
@@ -3384,6 +3647,28 @@
 "image": "https://www.konserthuset.se/globalassets/solister/ehnes_23feb_1200x832.png"
 },
 {
+"id": "sevedebygdens-musikforening:2027-02-19:1800:diplomanderna-miyu-manabe-villads-littau",
+"title": "DIPLOMANDERNA: Miyu Manabe & Villads Littauer Bendixen",
+"genre": "Kammarmusik",
+"date": "2027-02-19",
+"time": "18:00",
+"endTime": "",
+"church": "Kulturskolans aula",
+"parish": "Sevedebygdens musikförening",
+"city": "Vimmerby",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/diplomanderna-miyu-manabe-villads-littauer-bendixen/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Konstnärlig duett i världsklass – Miyu Manabe & Villads Littauer Bendixen tolkar violinsonatens magi Följ med på en musikalisk resa där två exceptionella unga musiker möts i en konstnärlig dialog […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "sevedebygdens-musikforening",
+"cityLat": 57.66588,
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Diplomander-scaled-1.jpg"
+},
+{
 "id": "pitebygdens-musikforbund:2027-02-20:1300:duo-carron-skareng-musikalisk-salong",
 "title": "Duo Carron & Skareng -Musikalisk salong",
 "genre": "Kammarmusik",
@@ -3450,6 +3735,50 @@
 "image": "http://falkenbergskonsertforening.se/program-26-27/9/gs.jpeg"
 },
 {
+"id": "oskarshamns-kammarmusikforening:2027-02-20:1500:-rjan-hult-n-kvintett",
+"title": "Örjan Hultén kvintett",
+"genre": "Jazz",
+"date": "2027-02-20",
+"time": "15:00",
+"endTime": "",
+"church": "Kulturhuset Oskarshamn",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/orjan-hulten-kvintett/",
+"ticketUrl": "https://nortic.se/ticket/organizer/3289",
+"status": "",
+"description": "<p>Saxofonisten, kompositören, musikpedagogen och bandledaren Örjan Hultén kommer denna gång tillsammans med några av Sveriges bästa jazzmusiker. Örjan sätter Sverige på musikkartan med sin personliga och variationsrika ton. På den […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"cityLat": 57.26455,
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/009_Orjan_Hulten_-16x9-1.jpg"
+},
+{
+"id": "sandvikens-kammarmusikforening:2027-02-20:1600:fantasia-kristina-winiarski-och-itamar-c",
+"title": "Fantasia – Kristina Winiarski och Itamar Calmeri",
+"genre": "Kammarmusik",
+"date": "2027-02-20",
+"time": "16:00",
+"endTime": "",
+"church": "Kulturcentrum, Musikverket, Sandviken",
+"parish": "Sandvikens kammarmusikförening",
+"city": "Sandviken",
+"county": "Gävleborgs län",
+"url": "https://www.kammarmusik.org",
+"ticketUrl": "https://tickets.nortic.se/ticket/event/90698",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "sandvikens-kammarmusikforening",
+"cityLat": 60.61667,
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-2.png"
+},
+{
 "id": "lindome-lordagsmusik:2027-02-20:1600:l-rdagsmusik",
 "title": "Lördagsmusik",
 "genre": "Kammarmusik",
@@ -3513,6 +3842,28 @@
 "cityLat": 61.30373,
 "cityLon": 17.05921,
 "image": "https://www.regiongavleborg.se/cdn-cgi/image/width=1250,height=1250,fit=cover,gravity=center/contentassets/5de8a2d9f89b4aa0b5fba44d08ea17dc/kammarserien-2027-lonnebergakvartetten.webp"
+},
+{
+"id": "vaxjo-konsertforening:2027-02-21:1600:stina-ekblad-och-strindbergs-musikaliska",
+"title": "Stina Ekblad och Strindbergs Musikaliska Värld",
+"genre": "Kammarmusik",
+"date": "2027-02-21",
+"time": "16:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/stina-ekblad-strindbergs-musikaliska-varld/",
+"ticketUrl": "https://www.nygatan6.se/kalender/stina-ekblad-strindbergs-musikaliska-varld/",
+"status": "",
+"description": "STINA EKBLAD OCH STRINDBERGS MUSIKALISKA VÄRLD Musik som inspirerade Strindberg, och musik som inspirerades av Strindberg. Foto: Knut Koivisto SÖNDAG 21 FEBRUARI KL 16.00 NYGATAN 6 STINA EKBLAD, textläsning DAVID HÄRENSTAM, gitarr NILS-ERIK SPARF, violin",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.nygatan6.se/wp-content/uploads/sites/4/2026/11/august_strindberg_1886-700x878.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-02-21:1600:ukrainska-b-ner",
@@ -3661,8 +4012,7 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296,
-"image": "https://images.staticjw.com/spe/2127/luteduo.jpg"
+"lon": 15.63296
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-02-24:1212:lunchmusik-kl-12-12",
@@ -3835,7 +4185,7 @@
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
 "lon": 18.07073,
-"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Kvartett-1.jpg"
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Kvartett-2.jpg"
 },
 {
 "id": "trollhattans-konsertforening:2027-02-27::familjef-rest-llning-doris-och-discot-ge",
@@ -3857,6 +4207,27 @@
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
 "cityLon": 12.28864
+},
+{
+"id": "vanersborgs-musikforening:2027-02-28:1500:bacchus-gitarrkvartett",
+"title": "Bacchus gitarrkvartett",
+"genre": "Kammarmusik",
+"date": "2027-02-28",
+"time": "15:00",
+"endTime": "",
+"church": "",
+"parish": "Vänersborgs Musikförening",
+"city": "Vänersborg",
+"county": "Västra Götalands län",
+"url": "https://www.vanersborgsmusikforening.se/program/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "vanersborgs-musikforening",
+"cityLat": 58.38075,
+"cityLon": 12.3234
 },
 {
 "id": "lumen-project:2027-02-28:1500:lumen-project-spring",
@@ -3924,6 +4295,50 @@
 "member": null
 },
 {
+"id": "sandvikens-kammarmusikforening:2027-02-28:1600:spegellandet-lynx-ensemble",
+"title": "Spegellandet – Lynx Ensemble",
+"genre": "Kammarmusik",
+"date": "2027-02-28",
+"time": "16:00",
+"endTime": "",
+"church": "Kulturcentrum, Musikverket, Sandviken",
+"parish": "Sandvikens kammarmusikförening",
+"city": "Sandviken",
+"county": "Gävleborgs län",
+"url": "https://www.kammarmusik.org",
+"ticketUrl": "https://tickets.nortic.se/ticket/event/90701",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "sandvikens-kammarmusikforening",
+"cityLat": 60.61667,
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-3.png"
+},
+{
+"id": "kammarmusik-i-lerum:2027-02-28:1600:tv-rfl-jt-gitarr-med-laura-michelin-och-",
+"title": "Tvärflöjt & gitarr med Laura Michelin och Liv Skareng",
+"genre": "Kammarmusik",
+"date": "2027-02-28",
+"time": "16:00",
+"endTime": "",
+"church": "Equmeniakyrkan, Lerum",
+"parish": "Kammarmusik i Lerum",
+"city": "Lerum",
+"county": "Västra Götalands län",
+"url": "http://www.kammarmusikilerum.se/index.html",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusik-i-lerum",
+"lat": 57.7704,
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-02-28/2027-02-28.1.jpeg?etag=W%2F%221dd2ac-19eab2289e0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
+},
+{
 "id": "pianosallskapet-i-vast:2027-02-28:1800:magiska-v-rldar-och-v-sen-quartetto-magi",
 "title": "Magiska världar och väsen – Quartetto magico",
 "genre": "Kammarmusik",
@@ -3985,8 +4400,7 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321,
-"image": "https://lkms.se/wp-content/uploads/2026/09/721-Pontus-Carron-OIP-1736771778.jpeg"
+"cityLon": 13.19321
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-02:1900:polina-osetinskaja-v-rkonsert",
@@ -4096,6 +4510,28 @@
 "image": "https://www.pianosallskapetivast.se/uploads/9/7/7/8/97789096/magiska-v-rldar-och-v-sen-poster-musiker-smallsize.jpg"
 },
 {
+"id": "vaxjo-konsertforening:2027-03-05:1900:musica-vitae-trumpetaren-jeroen-berwaert",
+"title": "Musica Vitae & Trumpetaren Jeroen Berwaerts",
+"genre": "Kammarmusik",
+"date": "2027-03-05",
+"time": "19:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/musica-vitae-och-jeroen-berwaerts/",
+"ticketUrl": "https://www.nygatan6.se/kalender/musica-vitae-och-jeroen-berwaerts/",
+"status": "",
+"description": "MUSICA VITAE & TRUMPETAREN JEROEN BERWAERTS FREDAG 5 MARS KL 19.00 NYGATAN 6 Öppen repetition onsdag 3 mars kl 12.00 Foto",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/musicavitae-jaroenberwearts-700x394.jpg"
+},
+{
 "id": "pianosallskapet-i-vast:2027-03-06:1500:magiska-v-rldar-och-v-sen-quartetto-magi",
 "title": "Magiska världar och väsen – Quartetto magico",
 "genre": "Kammarmusik",
@@ -4138,6 +4574,28 @@
 "cityLat": 56.90552,
 "cityLon": 12.49118,
 "image": "http://falkenbergskonsertforening.se/program-26-27/10/o2n.jpeg"
+},
+{
+"id": "sandvikens-kammarmusikforening:2027-03-06:1600:opus13-violinister-fr-n-norge",
+"title": "Opus13, violinister från Norge",
+"genre": "Kammarmusik",
+"date": "2027-03-06",
+"time": "16:00",
+"endTime": "",
+"church": "Kulturcentrum, Musikverket, Sandviken",
+"parish": "Sandvikens kammarmusikförening",
+"city": "Sandviken",
+"county": "Gävleborgs län",
+"url": "https://www.kammarmusik.org",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "sandvikens-kammarmusikforening",
+"cityLat": 60.61667,
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-4.png"
 },
 {
 "id": "musik-i-ljusdal:2027-03-06:1600:stina-ekblad-strindbergs-musikaliska-v-r",
@@ -4184,6 +4642,27 @@
 "image": "https://lidkopingskonsertforening.se/Userfiles/Peaux%20duo.jpg"
 },
 {
+"id": "vanersborgs-musikforening:2027-03-07:1300:familjef-rest-llning-guld-pojken-och-den",
+"title": "Familjeföreställning – Guld! Pojken och den magiska fisken",
+"genre": "Barn & familj",
+"date": "2027-03-07",
+"time": "13:00",
+"endTime": "",
+"church": "",
+"parish": "Vänersborgs Musikförening",
+"city": "Vänersborg",
+"county": "Västra Götalands län",
+"url": "https://www.vanersborgsmusikforening.se/program/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "vanersborgs-musikforening",
+"cityLat": 58.38075,
+"cityLon": 12.3234
+},
+{
 "id": "eu:malmo-live:2027-03-07:1500:kammarkonsert-3",
 "title": "Kammarkonsert #3",
 "genre": "Kammarmusik",
@@ -4203,6 +4682,28 @@
 "arranger": "malmo-live",
 "kind": "Konserthus",
 "member": null
+},
+{
+"id": "aspelands-musikforening:2027-03-07:1600:gitarrens-odyss-med-talos-guitar-duo",
+"title": "Gitarrens Odyssé med Talos Guitar Duo",
+"genre": "Kammarmusik",
+"date": "2027-03-07",
+"time": "16:00",
+"endTime": "",
+"church": "Hultsfreds församlingsgård",
+"parish": "Aspelands Musikförening",
+"city": "Hultsfred",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/gitarrens-odysse-med-talos-guitar-duo/",
+"ticketUrl": "https://aspeland.info",
+"status": "",
+"description": "<p>Fred Holmlund & Alvi Joensen gitarr Här vill Talos Guitar Duo visa gitarrens mångsidighet och hur instrumentet sömlöst kan röra sig mellan olika stilar och genrer – hela vägen från […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "aspelands-musikforening",
+"cityLat": 57.48815,
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/Talos-Guitar-Duo_DSC6266-webb16x9.jpg"
 },
 {
 "id": "music-masters:2027-03-07:1600:jeroen-bewaerts-musica-vitae",
@@ -4246,6 +4747,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.3259,
 "lon": 18.0708
+},
+{
+"id": "norra-halsinglands-konsertforening:2027-03-07:1600:opus13-str-kkvartett-genom-rhundradena",
+"title": "Opus13 – Stråkkvartett genom århundradena",
+"genre": "Kammarmusik",
+"date": "2027-03-07",
+"time": "16:00",
+"endTime": "",
+"church": "Baptistkyrkan, Hudiksvall",
+"parish": "Norra Hälsinglands Konsertförening",
+"city": "Hudiksvall",
+"county": "Gävleborgs län",
+"url": "https://www.nhk.nu/2026/12/12/sondag-7-mars-2027-1600/",
+"ticketUrl": "https://www.biljettkiosken.se/event/270307-nhk",
+"status": "",
+"description": "Fyra stråkar i dess mest sofistikerat mångsidiga form; stråkkvartetten brukar locka fram det bästa hos de tonsättare som riktigt förstår sig på den här svårbemästrade genren. Och Haydn, han som skrev de första mästerverken för stråkkvartett, finns med en av sina allra sista kvartetter förstås med i det här programmet. Eleven Beethoven gav kvartetten än mer tyngd och variation – hans sjunde är som en symfoni i omfång. Drygt 100 år senare visar Bartók i sin tredje kvartett att musik för två violiner, viola och cello kan fortsätta att utvecklas. Redan 2025 vann Opus13 två stora priser: Wigmore Hall String Quartet Competition och Bordeaux International String Quartet Competition.",
+"kind": "Förening",
+"member": true,
+"arranger": "norra-halsinglands-konsertforening",
+"cityLat": 61.72744,
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26667-1024x576.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-07:1600:orfeus-barock-det-extatiska-palatset",
@@ -4488,6 +5011,28 @@
 "image": "https://www.pianovisions.se/wp-content/uploads/2026/10/eventbild2627-batsashvili-9.png"
 },
 {
+"id": "oskarshamns-kammarmusikforening:2027-03-11:1900:unit-m-ter-luiz-mura-tuva-f-rden",
+"title": "Unit möter Luiz Mura & Tuva Færden",
+"genre": "Kammarmusik",
+"date": "2027-03-11",
+"time": "19:00",
+"endTime": "",
+"church": "Kikebokyrkan",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/unit-moter-luiz-mura-tuva-faerden/",
+"ticketUrl": "https://nortic.se/ticket/organizer/3289",
+"status": "",
+"description": "<p>– Musik utan gränser När den brasilianske gitarristen Luiz Murakami och den norska hardangerfelaspelaren Tuva Færden möttes på en konsert i Luzern uppstod ett särskilt musikaliskt möte. Där föddes ett […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"lat": 57.26145,
+"lon": 16.44329,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/Luiz-Mura-Tuva-Faerden_16x9.jpg"
+},
+{
 "id": "sodertalje-pastorat:2027-03-12:1200:lunchmusik",
 "title": "Lunchmusik",
 "genre": "Kammarmusik",
@@ -4528,6 +5073,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.33039,
 "lon": 18.07055
+},
+{
+"id": "sevedebygdens-musikforening:2027-03-12:1800:unit-m-ter-luiz-murakami-tuva-f-rden",
+"title": "Unit möter Luiz Murakami & Tuva Færden",
+"genre": "Kammarmusik",
+"date": "2027-03-12",
+"time": "18:00",
+"endTime": "",
+"church": "Kulturskolans teater",
+"parish": "Sevedebygdens musikförening",
+"city": "Vimmerby",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/unit-moter-luiz-murakami-tuva-faerden/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Unit möter Luiz Murakami & Tuva Færden – musik utan gränser När den brasilianske gitarristen Luiz Murakami och den norska hardangerfelaspelaren Tuva Færden möttes på en konsert i Luzern uppstod […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "sevedebygdens-musikforening",
+"cityLat": 57.66588,
+"cityLon": 15.85515,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/09/Luiz-Mura-Tuva-Faerden-moter-unit-scaled-1.jpg"
 },
 {
 "id": "halmstads-konsertforening:2027-03-13:1600:j-nk-pings-sinfonietta-claire-levacher-d",
@@ -4594,6 +5161,28 @@
 "kind": "Konserthus",
 "member": null,
 "image": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/soppor-fin-26-27/fin-14-mars-ns-178-1400x832.jpg"
+},
+{
+"id": "kammarmusik-i-lerum:2027-03-14:1600:borrowed-not-stolen-med-woodpeckers-bloc",
+"title": "Borrowed not Stolen med Woodpeckers blockflöjtskvartett",
+"genre": "Tidig musik",
+"date": "2027-03-14",
+"time": "16:00",
+"endTime": "",
+"church": "Equmeniakyrkan, Lerum",
+"parish": "Kammarmusik i Lerum",
+"city": "Lerum",
+"county": "Västra Götalands län",
+"url": "http://www.kammarmusikilerum.se/index.html",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusik-i-lerum",
+"lat": 57.7704,
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-03-14/2027-03-14.1.jpeg?etag=W%2F%221e6ae2-19eab22eb88%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-03-14:1600:brantelid-svensk-cellokultur-i-v-rldskla",
@@ -4680,6 +5269,28 @@
 "arranger": "lulea-kammarmusikforening",
 "cityLat": 65.58415,
 "cityLon": 22.15465
+},
+{
+"id": "laholms-konsertforening:2027-03-14:1600:yura-lee-julia-hamos-kristina-winiarski",
+"title": "Yura Lee/ Julia Hamos/ Kristina Winiarski",
+"genre": "Kammarmusik",
+"date": "2027-03-14",
+"time": "16:00",
+"endTime": "",
+"church": "Aulan Osbeck, Campus Laholm",
+"parish": "Laholms konsertförening",
+"city": "Laholm",
+"county": "Hallands län",
+"url": "https://www.laholmskonsertforening.se/event/yura-lee-julia-hamos-kristina-winiarski/",
+"ticketUrl": "https://www.laholmskonsertforening.se/event/yura-lee-julia-hamos-kristina-winiarski/",
+"status": "",
+"description": "<p>“Tre briljanta musiker möts. Sällsynt konstnärilg- och teknisk frihet” Trion med Yura Lee, Julia Hamos och Kristina Winiarski samlar tre internationellt framstående musiker med en stark förankring i den klassiska … </p>\\n<p class=\"link-more\"><a href=\"https://www.laholmskonsertforening.se/event/yura-lee-julia-hamos-kristina-winiarski/\" class=\"more-link\">Läs mer<span class=\"screen-reader-text\"> ”Yura Lee/ Julia Hamos/ Kristina Winiarski”</span></a></p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "laholms-konsertforening",
+"cityLat": 56.51207,
+"cityLon": 13.04371,
+"image": "https://www-static.laholmskonsertforening.se/wp-content/uploads/2026/08/trio.jpg"
 },
 {
 "id": "eric-ericson-choral-centre:2027-03-14:1630:svenska-kammark-ren-simon-kim-phipps-dir",
@@ -4785,8 +5396,7 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321,
-"image": "https://lkms.se/wp-content/uploads/2026/04/722-Trio-Reinecke1.jpg"
+"cityLon": 13.19321
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-15:1930:sthlm-blue-tide-en-hyllning-till-gunnar-",
@@ -5067,6 +5677,28 @@
 "image": "http://www.arboga-musikforening.se/index-filer/image027.jpg"
 },
 {
+"id": "oskarshamns-kammarmusikforening:2027-03-20:1500:magnus-hasselgren-kvartett",
+"title": "Magnus Hasselgren kvartett",
+"genre": "Jazz",
+"date": "2027-03-20",
+"time": "15:00",
+"endTime": "",
+"church": "Kulturhuset Oskarshamn",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/magnus-hasselgren-kvartett/",
+"ticketUrl": "https://nortic.se/ticket/organizer/3289",
+"status": "",
+"description": "<p>Magnus Hasselgren samlar några av regionens bästa och mest kända jazzmusikanter i en grupp som kamperat ihop länge och nu kommer till Kulturhuset för att spela egna låtar och kända […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"cityLat": 57.26455,
+"cityLon": 16.44837,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/magnus-hasselgren-IMG_6793-16x9-1.jpg"
+},
+{
 "id": "falkenbergs-konsertforening:2027-03-20:1500:yura-lee-violin-viola-och-gustav-piekut-",
 "title": "Yura Lee (violin & viola) och Gustav Piekut (piano)",
 "genre": "Kammarmusik",
@@ -5172,7 +5804,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Erno_Dohnanyi_1.jpg"
 },
 {
 "id": "helsingborgs-kammarmusikforening:2027-03-20:1800:guido-sant-anna-violin-och-pl-nio-fernan",
@@ -5195,6 +5828,49 @@
 "cityLat": 56.04673,
 "cityLon": 12.69437,
 "image": "https://hkmf.se/wp-content/uploads/2026/12/Gitarrfiol.web_.jpg"
+},
+{
+"id": "vanersborgs-musikforening:2027-03-21:1500:duo-pannakotta",
+"title": "Duo Pannakotta",
+"genre": "Kammarmusik",
+"date": "2027-03-21",
+"time": "15:00",
+"endTime": "",
+"church": "",
+"parish": "Vänersborgs Musikförening",
+"city": "Vänersborg",
+"county": "Västra Götalands län",
+"url": "https://www.vanersborgsmusikforening.se/program/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "vanersborgs-musikforening",
+"cityLat": 58.38075,
+"cityLon": 12.3234
+},
+{
+"id": "vaxjo-konsertforening:2027-03-21:1600:early-music-day-ensemble-mare-balticum-o",
+"title": "Early Music Day Ensemble Mare Balticum och Andra Ensembler Framför Tidig Musik",
+"genre": "Tidig musik",
+"date": "2027-03-21",
+"time": "16:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/tidiga-musikens-dag/",
+"ticketUrl": "https://www.nygatan6.se/kalender/tidiga-musikens-dag/",
+"status": "",
+"description": "EARLY MUSIC DAY ENSEMBLE MARE BALTICUM OCH ANDRA ENSEMBLER FRAMFÖR TIDIG MUSIK SÖNDAG 21 MARS KL 16.00 NYGATAN 6 Foto: Kiia Valavaara ÅRSMÖTE!",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.nygatan6.se/wp-content/uploads/sites/4/2026/11/emb-foto-kiia-valavaara-700x467.jpg"
 },
 {
 "id": "halmstads-konsertforening:2027-03-21:1600:halmstads-och-gislaveds-symfoniorkestrar",
@@ -5304,6 +5980,28 @@
 "lon": 15.18828
 },
 {
+"id": "kammarmusiken-i-boras:2027-03-21:1800:viva-italia-",
+"title": "Viva Italia!",
+"genre": "Kammarmusik",
+"date": "2027-03-21",
+"time": "18:00",
+"endTime": "",
+"church": "Immanuelskyrkan",
+"parish": "Kammarmusiken i Borås",
+"city": "Borås",
+"county": "Västra Götalands län",
+"url": "https://www.kammarmusiken.se/konsert/viva-italia/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>GWO och Kristina Kappelin möts i Italien Följ med oss på en musikalisk resa till Italien fylld av toner, känslor och historier. Här möts operans dramatik, filmens magi och folkvisornas […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusiken-i-boras",
+"lat": 57.72017,
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/06/DSC_5535GWO-2024-WEBB-Foto-Harald-Nilsson-1920x630-1-1024x336.jpg"
+},
+{
 "id": "eric-ericson-choral-centre:2027-03-21::360-konsertperformance-haga-vokalensembl",
 "title": "360° Konsertperformance – Haga vokalensemble",
 "genre": "Kör & vokal",
@@ -5366,6 +6064,27 @@
 "cityLat": 65.31717,
 "cityLon": 21.47944,
 "image": "https://www.pitemusik.se/wp-content/uploads/se/2026/12/jed-distler-liggande.jpg"
+},
+{
+"id": "uppsala-kammarmusikforening:2027-03-22:1900:karl-s-derstr-m-baryton-samt-pontus-carr",
+"title": "Karl Söderström, baryton samt Pontus Carron, piano",
+"genre": "Recital",
+"date": "2027-03-22",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": ". Programmet upptar sånger av Schubert, Schumann, Sibelius, Schönberg och Mahler.",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
 },
 {
 "id": "eu:spira-jonkoping:2027-03-23:1830:sara-ald-n-trio",
@@ -5471,8 +6190,7 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "http://waldemarsudde.se/wp-content/uploads/2026/12/Fredriksson-Karl-Magnus-Foto-Noa-Lundgren-Beskuren-scaled.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "sodertalje-pastorat:2027-04-02:1200:lunchmusik",
@@ -5708,8 +6426,29 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321,
-"image": "https://lkms.se/wp-content/uploads/2026/04/723-Trio-K-1-scaled.jpg"
+"cityLon": 13.19321
+},
+{
+"id": "vanersborgs-musikforening:2027-04-07:1900:piano-duo-maila-lidna-tiiu-sisask",
+"title": "Piano duo Maila Lidna & Tiiu Sisask",
+"genre": "Kammarmusik",
+"date": "2027-04-07",
+"time": "19:00",
+"endTime": "",
+"church": "",
+"parish": "Vänersborgs Musikförening",
+"city": "Vänersborg",
+"county": "Västra Götalands län",
+"url": "https://www.vanersborgsmusikforening.se/program/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "vanersborgs-musikforening",
+"cityLat": 58.38075,
+"cityLon": 12.3234,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "arboga-musikforening:2027-04-07:1900:winged-trad",
@@ -5752,7 +6491,7 @@
 "arranger": "trollhattans-konsertforening",
 "cityLat": 58.28365,
 "cityLon": 12.28864,
-"image": "https://lidkopingskonsertforening.se/Userfiles/Laidna%20-%20Sisask.jpg"
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "sodertalje-pastorat:2027-04-09:1200:lunchmusik",
@@ -5795,6 +6534,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.33039,
 "lon": 18.07055
+},
+{
+"id": "kammarmusiken-i-boras:2027-04-09:1800:piano-duo-laidna-sisask",
+"title": "Piano Duo Laidna – Sisask",
+"genre": "Kammarmusik",
+"date": "2027-04-09",
+"time": "18:00",
+"endTime": "",
+"church": "Immanuelskyrkan",
+"parish": "Kammarmusiken i Borås",
+"city": "Borås",
+"county": "Västra Götalands län",
+"url": "https://www.kammarmusiken.se/konsert/piano-duo-laidna-sisask/",
+"ticketUrl": "",
+"status": "",
+"description": "<p>Maila Laidna - piano Tiiu Sisask - piano Pianoduon bildades 2013 och båda medlemmarna studerar för närvarande på doktorandnivå vid Estlands musik- och teaterakademi samt kompletterar sina studier vid Konstuniversitetet […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusiken-i-boras",
+"lat": 57.72017,
+"lon": 12.9473,
+"image": "https://www-static.kammarmusiken.se/wp-content/uploads/2026/06/SisaksLaidna-1-1600x1023-1-1024x655.jpeg"
 },
 {
 "id": "eu:goteborgs-konserthus:2027-04-10:1100:fikastr-ket",
@@ -5884,6 +6645,72 @@
 "image": "https://lidkopingskonsertforening.se/Userfiles/Laidna%20-%20Sisask.jpg"
 },
 {
+"id": "laholms-konsertforening:2027-04-10:1800:folkmusik-fr-n-armenien-med-trion-arsen-",
+"title": "Folkmusik från Armenien med trion Arsen Petrosyan",
+"genre": "Kammarmusik",
+"date": "2027-04-10",
+"time": "18:00",
+"endTime": "",
+"church": "Laholms Teater",
+"parish": "Laholms konsertförening",
+"city": "Laholm",
+"county": "Hallands län",
+"url": "https://www.laholmskonsertforening.se/event/folkmusik-fran-armenien-med-trion-arsen-petrosyan/",
+"ticketUrl": "https://www.laholmskonsertforening.se/event/folkmusik-fran-armenien-med-trion-arsen-petrosyan/",
+"status": "",
+"description": "<p>”Stor musik från ett litet land” - Arsen Petrosyan Trio Traditionell folk- och sakral musik från Armenien. Arsen Petrosyan – Duduk (Flöjt) Astghik Snetsunts -Qanun (Stränginstrument - Cittra) Cesar Veas … </p>\\n<p class=\"link-more\"><a href=\"https://www.laholmskonsertforening.se/event/folkmusik-fran-armenien-med-trion-arsen-petrosyan/\" class=\"more-link\">Läs mer<span class=\"screen-reader-text\"> ”Folkmusik från Armenien med trion Arsen Petrosyan”</span></a></p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "laholms-konsertforening",
+"cityLat": 56.51207,
+"cityLon": 13.04371,
+"image": "https://www-static.laholmskonsertforening.se/wp-content/uploads/2026/08/arm.jpg"
+},
+{
+"id": "vaxjo-konsertforening:2027-04-10:1900:musica-vitae-m-ter-orkesterakademin-vid-",
+"title": "Musica Vitae Möter Orkesterakademin Vid Kungliga Filharmonikerna Sandra Bendrik, Sopran Andreas Hanson, Dirigent",
+"genre": "Orkester",
+"date": "2027-04-10",
+"time": "19:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/musica-vitae-och-royal-stockholm-philharmonic-orchestra-academy/",
+"ticketUrl": "https://www.nygatan6.se/kalender/musica-vitae-och-royal-stockholm-philharmonic-orchestra-academy/",
+"status": "",
+"description": "MUSICA VITAE MÖTER ORKESTERAKADEMIN VID KUNGLIGA FILHARMONIKERNA SANDRA BENDRIK, SOPRAN ANDREAS HANSON, DIRIGENT LÖRDAG 10 APRIL KL 19.00 NYGATAN 6 Försnack 18.30 (ingår i konsertbiljetten) Foto: Nadja Sjöström",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/mv-royalstockholmphilharmonicorchestraacademy-fotojulianilcrantz-700x500.jpg"
+},
+{
+"id": "aspelands-musikforening:2027-04-11:1600:by-the-fireside-med-julia-sigova",
+"title": "By the Fireside med Julia Sigova",
+"genre": "Kammarmusik",
+"date": "2027-04-11",
+"time": "16:00",
+"endTime": "",
+"church": "Valhall, Hultsfred",
+"parish": "Aspelands Musikförening",
+"city": "Hultsfred",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/by-the-fireside-med-julia-sigova/",
+"ticketUrl": "https://aspeland.info",
+"status": "",
+"description": "<p>Julia Sigova piano Den prisbelönta Malmöbaserade pianisten Julia Sigova har inte bara uppträtt i Kontrapunkt på SVT utan även spelat på festivaler runt om i Sverige och utomlands. Hon debuterade […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "aspelands-musikforening",
+"cityLat": 57.48815,
+"cityLon": 15.84357,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/06/JSigova_MB-9498_webb.jpg"
+},
+{
 "id": "storkyrkan-st-jacob:2027-04-11:1600:n-r-unga-r-ster-m-ts-k-rs-ng-fr-n-sverig",
 "title": "När unga röster möts – körsång från Sverige och Slovenien",
 "genre": "Kör & vokal",
@@ -5903,6 +6730,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.3259,
 "lon": 18.0708
+},
+{
+"id": "kammarmusik-i-lerum:2027-04-11:1600:pianoduo-med-maila-laidna-och-tiiu-sisas",
+"title": "Pianoduo med Maila Laidna och Tiiu Sisask",
+"genre": "Kammarmusik",
+"date": "2027-04-11",
+"time": "16:00",
+"endTime": "",
+"church": "Equmeniakyrkan, Lerum",
+"parish": "Kammarmusik i Lerum",
+"city": "Lerum",
+"county": "Västra Götalands län",
+"url": "http://www.kammarmusikilerum.se/index.html",
+"ticketUrl": "https://straussljudit.com",
+"status": "",
+"description": "om konserterna hittar du här nedan. Säsong 2026-2027 Klicka på respektive bild nedan för",
+"kind": "Förening",
+"member": true,
+"arranger": "kammarmusik-i-lerum",
+"lat": 57.7704,
+"lon": 12.26643,
+"image": "https://impro.usercontent.one/appid/oneComWsb/domain/kammarmusikilerum.se/media/kammarmusikilerum.se/Evenemang/2026-2027/2027-04-11/2027-04-11.1.jpeg?etag=W%2F%2218c50a-19eab2335c0%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=348%2B492&quality=85"
 },
 {
 "id": "eric-ericson-choral-centre:2027-04-11:1800:g-stspel-linnea",
@@ -5966,8 +6815,28 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296,
-"image": "https://images.staticjw.com/spe/6295/easy-beats-percussion-trio.jpg"
+"lon": 15.63296
+},
+{
+"id": "uppsala-kammarmusikforening:2027-04-12:1900:edsbergs-diplomander",
+"title": "Edsbergs Diplomander",
+"genre": "Kammarmusik",
+"date": "2027-04-12",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": ". Ett utmärkt tillfälle att möta morgondagens solister.",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
 },
 {
 "id": "kammaren:2027-04-14:1615:gr-na-linjen-kammarmusik-pianokvartett-",
@@ -6184,6 +7053,28 @@
 "lon": 18.07055
 },
 {
+"id": "norra-halsinglands-konsertforening:2027-04-16:1900:ale-m-ller-erik-rydvall-tv-m-stare-en-ny",
+"title": "Ale Möller & Erik Rydvall – Två mästare, en nyfiken resa",
+"genre": "Kammarmusik",
+"date": "2027-04-16",
+"time": "19:00",
+"endTime": "",
+"church": "Baptistkyrkan, Hudiksvall",
+"parish": "Norra Hälsinglands Konsertförening",
+"city": "Hudiksvall",
+"county": "Gävleborgs län",
+"url": "https://www.nhk.nu/2026/12/12/fredag-16-april-kl-1900/",
+"ticketUrl": "https://www.biljettkiosken.se/event/270416-nhk",
+"status": "",
+"description": "Fredag 16 april 2027 19:00Erik Rydvall, en av Sveriges mest spännande nyckelharpister, har under flera år visat hur vackert barockmusik – särskilt musik av Johann Sebastian Bach – kan klinga på sitt instrument. Ale Möller, som rört sig fritt mellan världsmusik, folkmusik och improvisation i decennier – men aldrig tidigare spelat just barock. Vad händer när de möts? Två virtuoser från olika håll, med ett gemensamt driv: nyfikenheten. För dig som gillar musik med hjärta, djup och överraskningar, det här är en konsert som både kittlar örat och värmer.",
+"kind": "Förening",
+"member": true,
+"arranger": "norra-halsinglands-konsertforening",
+"cityLat": 61.72744,
+"cityLon": 17.10558,
+"image": "https://www-static.nhk.nu/wp-content/uploads/2026/12/26669-1024x576.jpg"
+},
+{
 "id": "musik-i-ljusdal:2027-04-17:1600:rydvall-m-ller",
 "title": "Rydvall & Möller",
 "genre": "Kammarmusik",
@@ -6271,6 +7162,28 @@
 "image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/5a640d88-7d47-43d8-bb88-ca48161c8cc5/l0,t146,w2000,h1500/image-768x576.jpg"
 },
 {
+"id": "sandvikens-kammarmusikforening:2027-04-18:1600:erik-rydvall-m-ter-ale-m-ller",
+"title": "Erik Rydvall möter Ale Möller",
+"genre": "Kammarmusik",
+"date": "2027-04-18",
+"time": "16:00",
+"endTime": "",
+"church": "Kulturcentrum, Musikverket, Sandviken",
+"parish": "Sandvikens kammarmusikförening",
+"city": "Sandviken",
+"county": "Gävleborgs län",
+"url": "https://www.kammarmusik.org",
+"ticketUrl": "https://tickets.nortic.se/ticket/event/90703",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "sandvikens-kammarmusikforening",
+"cityLat": 60.61667,
+"cityLon": 16.76667,
+"image": "https://www-static.kammarmusik.org/wp-content/uploads/2026/12/image-5.png"
+},
+{
 "id": "music-masters:2027-04-18:1600:kristine-nowlain-vindla-string-quartet",
 "title": "Kristine Nowlain & Vindla String Quartet",
 "genre": "Kammarmusik",
@@ -6354,8 +7267,7 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321,
-"image": "https://lkms.se/wp-content/uploads/2026/04/724-Ensemble-Mutatis.jpg"
+"cityLon": 13.19321
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-19:1900:ntligen-m-ndag-med-str-kkvartett-och-sla",
@@ -6442,7 +7354,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Chiaroscuro-1024x683.jpg"
 },
 {
 "id": "eu:spira-jonkoping:2027-04-23:1200:en-hyllning-till-beethoven",
@@ -6529,6 +7442,28 @@
 "lat": 56.6733,
 "lon": 12.85642,
 "image": "https://28789afd2c.clvaw-cdnwnd.com/d235b08ee06de7a9d0a8d8f36566b253/200000407-9740c9740f/brandenburger-symphoniker-2024.jpeg?ph=28789afd2c"
+},
+{
+"id": "vaxjo-konsertforening:2027-04-23:1900:musica-vitae-cellisten-amalie-stalheim",
+"title": "Musica Vitae & cellisten Amalie Stalheim",
+"genre": "Recital",
+"date": "2027-04-23",
+"time": "19:00",
+"endTime": "",
+"church": "Nygatan 6",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/musica-vitae-och-amalie-stalheim/",
+"ticketUrl": "https://www.nygatan6.se/kalender/musica-vitae-och-amalie-stalheim/",
+"status": "",
+"description": "MUSICA VITAE & CELLISTEN AMALIE STALHEIM FREDAG 23 APRIL KL 19.00 NYGATAN 6 Öppen repetition onsdag 21 april kl 12.00 Foto",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/amalie-stalheim-700x500.jpg"
 },
 {
 "id": "pitebygdens-musikforbund:2027-04-24:1400:pite-str-kkvartett",
@@ -6761,8 +7696,7 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602,
-"image": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
+"cityLon": 18.29602
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-25:1600:pilgrimstoner",
@@ -6828,6 +7762,27 @@
 "kind": "Konserthus",
 "member": null,
 "image": "https://www.gso.se/wp-content/uploads/2026/09/carbe-1920x1254-72-dpi_1920x860_acf_cropped.png"
+},
+{
+"id": "uppsala-kammarmusikforening:2027-04-26:1900:dahlkvistkvartetten",
+"title": "Dahlkvistkvartetten",
+"genre": "Kammarmusik",
+"date": "2027-04-26",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": "spelar, förstärkt med Johanna Larsson på cello, Schuberts kända Stråkkvintett.",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
 },
 {
 "id": "sodertalje-pastorat:2027-04-30:1200:lunchmusik",
@@ -6911,7 +7866,8 @@
 "member": true,
 "arranger": "kammarmusikens-vanner-i-allhelgonakyrkan",
 "lat": 59.30983,
-"lon": 18.07073
+"lon": 18.07073,
+"image": "https://kammarmusikens-vanner.se/wp-content/uploads/2026/11/Karl-Magnus-o-Bengt-909x1024.jpg"
 },
 {
 "id": "foreningen-musik-i-gryt:2027-05-06:1900:apollon-hyllning-till-terje-t-nnesen",
@@ -7107,6 +8063,27 @@
 "image": "https://www.gso.se/wp-content/uploads/2025/12/1920x1254-aaron-parks-13-ph-by-isaac-namias.jpg"
 },
 {
+"id": "uppsala-kammarmusikforening:2027-05-10:1900:violinisten-ester-st-lberg",
+"title": "Violinisten Ester Stålberg",
+"genre": "Recital",
+"date": "2027-05-10",
+"time": "19:00",
+"endTime": "",
+"church": "Missionskyrkan",
+"parish": "Uppsala kammarmusikförening",
+"city": "Uppsala",
+"county": "Uppsala län",
+"url": "https://kammarmusikiuppsala.se/generalprogram.html",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "uppsala-kammarmusikforening",
+"lat": 59.86168,
+"lon": 17.63627
+},
+{
 "id": "sodertalje-pastorat:2027-05-14:1200:lunchmusik",
 "title": "Lunchmusik",
 "genre": "Kammarmusik",
@@ -7275,8 +8252,7 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296,
-"image": "https://images.staticjw.com/spe/2127/musikkonservatoriet_cmyk.jpg"
+"lon": 15.63296
 },
 {
 "id": "musik-pa-udden:2027-05-19:1830:v-rkonsert",
@@ -7297,8 +8273,7 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "http://waldemarsudde.se/wp-content/uploads/2022/11/lindh_irene_27beskuren-scaled.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "eu:konserthuset-stockholm:2027-05-19:1930:sthlm-blue-tide-gageego",
@@ -7409,6 +8384,28 @@
 "image": "https://lidkopingskonsertforening.se/Userfiles/Svenska%20Kammarko%CC%88ren%2C%20foto%20Anna%20Hult.jpg"
 },
 {
+"id": "vaxjo-konsertforening:2027-05-22:1800:symfonikonsert-musica-vitae-j-nk-pings-s",
+"title": "Symfonikonsert Musica Vitae & Jönköpings Sinfonietta Johan Dalene, Violin Johannes Gustavsson, Dirigent",
+"genre": "Orkester",
+"date": "2027-05-22",
+"time": "18:00",
+"endTime": "",
+"church": "Växjö Konserthus",
+"parish": "Växjö konsertförening",
+"city": "Växjö",
+"county": "Kronobergs län",
+"url": "https://www.nygatan6.se/kalender/varsymfoni-musica-vitae-och-jonkopings-sinfonietta/",
+"ticketUrl": "https://www.nygatan6.se/kalender/varsymfoni-musica-vitae-och-jonkopings-sinfonietta/",
+"status": "",
+"description": "SYMFONIKONSERT MUSICA VITAE & JÖNKÖPINGS SINFONIETTA JOHAN DALENE, VIOLIN JOHANNES GUSTAVSSON, DIRIGENT Foto: Kristina Ratciz LÖRDAG 22 MAJ KL 18.00 VÄXJÖ KONSERTHUS Program Gioacchino Rossini: Uvertyren till Wilhelm Tell Carl Nielsen: Violinkonsert, op. 33",
+"kind": "Förening",
+"member": true,
+"arranger": "vaxjo-konsertforening",
+"cityLat": 56.87767,
+"cityLon": 14.80906,
+"image": "https://www.musicavitae.com/wp-content/uploads/sites/5/2026/11/johan-dalene-fotonikolajlund-700x500.jpg"
+},
+{
 "id": "eu:konserthuset-stockholm:2027-05-23:1500:filharmoniker-i-n-rbild-sjostakovitj-och",
 "title": "Filharmoniker i närbild – Sjostakovitj och Gubajdulina",
 "genre": "Kammarmusik",
@@ -7514,6 +8511,28 @@
 "arranger": "ludvika-ulrika-kyrka",
 "lat": 60.15323,
 "lon": 15.18828
+},
+{
+"id": "oskarshamns-kammarmusikforening:2027-05-27:1900:v-rkonsert-med-camerata-nordica-kvartett",
+"title": "Vårkonsert med Camerata Nordica kvartett",
+"genre": "Kammarmusik",
+"date": "2027-05-27",
+"time": "19:00",
+"endTime": "",
+"church": "Kikebokyrkan",
+"parish": "Oskarshamns kammarmusikförening",
+"city": "Oskarshamn",
+"county": "Kalmar län",
+"url": "https://lansmusiken.se/event/varkonsert-med-camerata-nordica-kvartett/",
+"ticketUrl": "https://nortic.se/ticket/organizer/3289",
+"status": "",
+"description": "<p>Kammarmusikföreningen och Camerata Nordica hälsar våren välkommen med stråkar och poesi. En stråkkvartett spelar samtidigt som våren spirar och poesin slingrar sig mellan tonerna . Daina Mateikaite violin Annika Thunberg […]</p>\\n",
+"kind": "Förening",
+"member": true,
+"arranger": "oskarshamns-kammarmusikforening",
+"lat": 57.26145,
+"lon": 16.44329,
+"image": "https://lansmusiken.se/wp-content/uploads/2026/12/AdobeStock_1826051979-16x9-1.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-05-28:1200:lunchmusik",
@@ -7683,6 +8702,28 @@
 "arranger": "storkyrkan-st-jacob",
 "lat": 59.33039,
 "lon": 18.07055
+},
+{
+"id": "kilafors-kammarmusikforening:2027-06-13:1600:antons-kapell-med-g-rgen-antonsson",
+"title": "Antons kapell med Görgen Antonsson",
+"genre": "Kammarmusik",
+"date": "2027-06-13",
+"time": "16:00",
+"endTime": "",
+"church": "Hanebo kyrka",
+"parish": "Kilafors kammarmusikförening",
+"city": "Kilafors",
+"county": "Gävleborgs län",
+"url": "http://www.kikamusik.se/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Förening",
+"member": true,
+"arranger": "kilafors-kammarmusikforening",
+"lat": 61.24498,
+"lon": 16.5563,
+"image": "https://www-static.kikamusik.se/wp-content/uploads/2026/12/image-2-858x1024.jpeg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-06-13:1600:v-rldsklockan-och-v-gorna",
@@ -7914,6 +8955,27 @@
 "lon": 18.0632
 },
 {
+"id": "lycka-kammarmusikfestival:2027-07-04::lyck-kammarmusik-festival-2027",
+"title": "Lyckå Kammarmusik Festival 2027",
+"genre": "Kammarmusik",
+"date": "2027-07-04",
+"time": "",
+"endTime": "",
+"church": "Lyckeby – Karlskrona – Ronneby – Karlshamn",
+"parish": "Lyckå Kammarmusik Festival",
+"city": "Karlskrona",
+"county": "Blekinge län",
+"url": "https://www.lyckafestival.com/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"kind": "Festival",
+"member": false,
+"arranger": "lycka-kammarmusikfestival",
+"cityLat": 56.16156,
+"cityLon": 15.58661
+},
+{
 "id": "musik-i-kullabygden:2027-07-04::musik-i-kullabygden-2027",
 "title": "Musik i Kullabygden 2027",
 "genre": "Kammarmusik",
@@ -7953,8 +9015,7 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871,
-"image": "http://waldemarsudde.se/wp-content/uploads/2026/06/Musik-pa-UddenAnna-Christensson-09-fotograf-Lars-Lo╠efvendahl.jpg"
+"cityLon": 18.06871
 },
 {
 "id": "vadstena-akademien:2027-07-25:1830:den-sjungande-n",
@@ -8087,25 +9148,6 @@
 "cityLat": 58.44863,
 "cityLon": 14.88969,
 "image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
-},
-{
-"id": "kulturforeningen-katrina:2027-08-04::katrina-kammarmusikfestival-2027",
-"title": "Katrina Kammarmusikfestival 2027",
-"genre": "Kammarmusik",
-"date": "2027-08-04",
-"time": "",
-"endTime": "",
-"church": "Åland",
-"parish": "Kulturföreningen Katrina",
-"city": "Mariehamn",
-"county": "Åland",
-"url": "https://www.katrina.ax/kalender/katrina-kammarmusikfestival-2027",
-"ticketUrl": "",
-"status": "",
-"description": "Festival på Åland 4-7.8.2027 Fyra dagar med ett tiotal evenemang på olika platser på Åland. Konstnärlig ledare: Cecilia Zilliacus (violin) Tema: MINNE Vi kan lova dig en festival som är öppen, familjär och nyfiken. Programmet är variationsrikt och överraskar. På Katrina kammarmusikfestival möts internationellt verksamma solister och kammarmusiker från Finland, Sverige och hela Europa. Musikerna samlas i olika konstellationer och ensembler, både nya och etablerade, och får möjlighet att utforska musiken tillsammans. I mötet mellan olika musikaliska personligheter, erfarenheter och uttryck växer festivalens unika klangvärld fram. Passion möter professionalism – och ljuv musik uppstår.",
-"kind": "Förening",
-"member": true,
-"arranger": "kulturforeningen-katrina"
 },
 {
 "id": "vadstena-akademien:2027-08-07:1830:den-sjungande-n",
@@ -8685,8 +9727,7 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602,
-"image": "http://www.musikaliskavisby.se/wp-content/uploads/2021/02/Musikaliska-sallskapet_beskuren-kopia.jpg"
+"cityLon": 18.29602
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-11-21:1600:gotlands-sinfonietta",
@@ -8707,8 +9748,7 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602,
-"image": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
+"cityLon": 18.29602
 }
 ]
 }
