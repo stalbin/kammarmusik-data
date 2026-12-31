@@ -1,6 +1,6 @@
 {
 "version": 1,
-"generated": "2026-12-30T08:16:48+00:00",
+"generated": "2026-12-31T08:09:17+00:00",
 "source": "Arrangörernas egna webbplatser; konserthusen via EU Concerts",
 "genres": [
 "Kammarmusik",
@@ -163,7 +163,10 @@
 "member": true,
 "city": "Visby",
 "county": "Gotlands län",
-"web": "https://www.musikaliskavisby.se/evenemang"
+"web": "https://www.musikaliskavisby.se/evenemang",
+"theme": "Love Derwinger och Erik Wahlgren",
+"logo": "https://www.musikaliskavisby.se/wp-content/uploads/2013/09/cropped-loggagenosknlig-192x192.png",
+"photo": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
 },
 {
 "id": "vamlingbo-kammarmusikfestival",
@@ -359,7 +362,8 @@
 "city": "Örebro",
 "county": "Örebro län",
 "web": "https://www.orebrokammarmusik.se/konserter/",
-"logo": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/c92846ed-21d8-4e7f-8788-29a9d7a38dda/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1798284323806"
+"logo": "https://www.orebrokammarmusik.se/logga.png",
+"photo": "https://okmf.se/bilder/36d5e855daa2c007-1200.webp"
 },
 {
 "id": "arboga-musikforening",
@@ -386,8 +390,7 @@
 "member": true,
 "city": "Falun",
 "county": "Dalarnas län",
-"web": "http://www.spelrum.se",
-"logo": "https://images.staticjw.com/spe/7536/spelrum-logga_ny-liten.jpg"
+"web": "http://www.spelrum.se"
 },
 {
 "id": "gavle-kammarmusikforening",
@@ -469,7 +472,8 @@
 "member": true,
 "city": "Mariehamn",
 "county": "Åland",
-"web": "https://www.katrina.ax/kalender"
+"web": "https://www.katrina.ax/kalender",
+"logo": "https://www.katrina.ax/sites/default/files/katrina25.png"
 },
 {
 "id": "eric-ericson-choral-centre",
@@ -584,7 +588,9 @@
 "member": false,
 "city": "Stockholm",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling"
+"web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "lindome-lordagsmusik",
@@ -593,7 +599,9 @@
 "member": false,
 "city": "Lindome",
 "county": "Västra Götalands län",
-"web": "https://www.svenskakyrkan.se/lindome"
+"web": "https://www.svenskakyrkan.se/lindome",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "ludvika-ulrika-kyrka",
@@ -602,7 +610,9 @@
 "member": false,
 "city": "Ludvika",
 "county": "Dalarnas län",
-"web": "https://www.svenskakyrkan.se/ludvika"
+"web": "https://www.svenskakyrkan.se/ludvika",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "st-staffans-forsamling",
@@ -620,7 +630,9 @@
 "member": false,
 "city": "Södertälje",
 "county": "Stockholms län",
-"web": "https://www.svenskakyrkan.se/sodertalje"
+"web": "https://www.svenskakyrkan.se/sodertalje",
+"logo": "https://www.svenskakyrkan.se/assets/presentation/verktygsladan/assets/svg/logo.svg?v=2.19.2",
+"photo": "https://www.svenskakyrkan.se/bilder/kyrkan_skold.png?doprocessing=1&w=800"
 },
 {
 "id": "konserthuset-stockholm",
@@ -630,7 +642,7 @@
 "city": "Stockholm",
 "county": "Stockholms län",
 "web": "https://www.konserthuset.se",
-"logo": "https://www.konserthuset.se/globalassets/logo/logo4.svg",
+"logo": "https://www.konserthuset.se/globalassets/logo/logo2.svg",
 "photo": "https://www.konserthuset.se/globalassets/kungliga-filharmonikerna/vicki_powell_2020_1200x832.jpg"
 },
 {
@@ -659,6 +671,18 @@
 "city": "Vara",
 "county": "Västra Götalands län",
 "web": "https://www.varakonserthus.se"
+},
+{
+"id": "vasteras-konserthus",
+"name": "Västerås Konserthus (Västerås Sinfonietta)",
+"kind": "Konserthus",
+"member": false,
+"city": "Västerås",
+"county": "Västmanlands län",
+"web": "https://vastmanlandsmusiken.se/vasteras-konserthus/",
+"theme": "Upplev vårt utbud",
+"logo": "https://vastmanlandsmusiken.se/wp-content/uploads/2021/02/vmu-logo_vit.png",
+"photo": "https://vastmanlandsmusiken.se/wp-content/uploads/2024/06/vk-1.jpg"
 },
 {
 "id": "spira-jonkoping",
@@ -782,7 +806,7 @@
 "url": "https://www.svenskakyrkan.se/kalender?eventId=e41f58e6e1594ab6a863b3896af60829",
 "ticketUrl": "https://tickets.nortic.se/ticket/event/83668",
 "status": "",
-"description": "Stockholms domkyrkokör Jeanette Köhm sopran Mattias Wager orgel Johan Hammarström dirigent Program Folkliga koraler från Dalarna Den signade dag Otto Olsson Det brinner en stjärna Hugo Alfvén Julsång John Rutter Nativity carol Georg Friedrich Händel He shall feed his flock like a shepherd Otto Olsson Gammal Julvisa Guds Son är född John Rutter Shepherd's Pipe Carol Max Reger Mariae Wiegenlied Cecilia McDowall Of a Rose Alice Tegnér Betlehems stjärna Ivar Widéen Gabriella Gullin Gustaf Nordqvist Betlehemsstjärnan John Rutter Star Carol Gustaf Nordqvist Jul jul strålande jul Adolphe Adam O Holy Night Traditionell walesisk melodi Deck the Hall Entré 110305 kr så inleds Viktor Rydbergs älskade …",
+"description": "Stockholms domkyrkokör Jeanette Köhn sopran Mattias Wager orgel Johan Hammarström dirigent Program Folkliga koraler från Dalarna Den signade dag Otto Olsson Det brinner en stjärna Hugo Alfvén Julsång John Rutter Nativity carol Georg Friedrich Händel He shall feed his flock like a shepherd Otto Olsson Gammal Julvisa Guds Son är född John Rutter Shepherd's Pipe Carol Max Reger Mariae Wiegenlied Cecilia McDowall Of a Rose Alice Tegnér Betlehems stjärna Ivar Widéen Gabriella Gullin Gustaf Nordqvist Betlehemsstjärnan John Rutter Star Carol Gustaf Nordqvist Jul jul strålande jul Adolphe Adam O Holy Night Traditionell walesisk melodi Deck the Hall Entré 110305 kr så inleds Viktor Rydbergs älskade …",
 "kind": "Kyrka",
 "member": false,
 "arranger": "storkyrkan-st-jacob",
@@ -1324,7 +1348,7 @@
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
 "lon": 15.22892,
-"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/87b2dcbb-7f67-4c03-8d1d-3e3713b5ad78/l0,t211,w2000,h1500/image-768x576.jpg"
+"image": "https://www.orebrokammarmusik.se/bilder/d689c38edeb84740-455.webp"
 },
 {
 "id": "frontside:2027-01-17:1600:under-klangen",
@@ -1408,7 +1432,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-20:1212:lunchmusik-kl-12-12",
@@ -1452,6 +1477,27 @@
 "cityLat": 58.41086,
 "cityLon": 15.62157,
 "image": "https://linkopingkammarmusik.se/img/containers/assets/concerts/2025-2026-kb1_1-1.jpg/d8ca6d8defcb98d5edadad485164ab85/2025-2026-kb1_1-1.jpg"
+},
+{
+"id": "eu:vasteras-konserthus:2027-01-21:1900:torleif-thed-en-marianna-shirinyan",
+"title": "Torleif Thedéen & Marianna Shirinyan",
+"genre": "Kammarmusik",
+"date": "2027-01-21",
+"time": "19:00",
+"endTime": "",
+"church": "Västerås Konserthus",
+"parish": "Västerås Konserthus (Västerås Sinfonietta)",
+"city": "Västerås",
+"county": "Västmanlands län",
+"lat": 59.60904,
+"lon": 16.54965,
+"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"arranger": "vasteras-konserthus",
+"kind": "Konserthus",
+"member": null
 },
 {
 "id": "eu:spira-jonkoping:2027-01-22:1200:schuberts-forellkvintett",
@@ -1753,6 +1799,27 @@
 "cityLat": 55.70584,
 "cityLon": 13.19321,
 "image": "https://lkms.se/wp-content/uploads/2026/04/719-Trio-Lingo-79f228_4a5352f3d4654b6ebeb19f5e621093damv2.jpg.avif"
+},
+{
+"id": "eu:vasteras-konserthus:2027-01-26:1900:rigmor-gustafsson-kvartett",
+"title": "Rigmor Gustafsson kvartett",
+"genre": "Kammarmusik",
+"date": "2027-01-26",
+"time": "19:00",
+"endTime": "",
+"church": "Västerås Konserthus",
+"parish": "Västerås Konserthus (Västerås Sinfonietta)",
+"city": "Västerås",
+"county": "Västmanlands län",
+"lat": 59.60904,
+"lon": 16.54965,
+"url": "https://vastmanlandsmusiken.se/vasteras-konserthus/evenemang/",
+"ticketUrl": "",
+"status": "",
+"description": "",
+"arranger": "vasteras-konserthus",
+"kind": "Konserthus",
+"member": null
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-01-27:1212:lunchmusik-kl-12-12",
@@ -2659,7 +2726,8 @@
 "member": true,
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27215,
-"lon": 15.21133
+"lon": 15.21133,
+"image": "https://www.orebrokammarmusik.se/bilder/039a688b8aeb35aa-1500.webp"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-02-06:1900:echo-rising-stars-med-barocksopran",
@@ -2938,7 +3006,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "karlskoga-konsertforening:2027-02-10:1900:det-flerfaldigt-grammisnominerade-bandet",
@@ -3003,7 +3072,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "kammaren:2027-02-11:1615:cecilia-zilliacus-violin-peter-friis-joh",
@@ -3024,7 +3094,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "festival-omodernt:2027-02-11:1900:the-gaze-of-eternity",
@@ -3066,7 +3137,8 @@
 "member": true,
 "arranger": "kammaren",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "https://images.staticjw.com/spe/2495/peter-friis-johansson-foto-stewen-quigley.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-02-12:1200:lunchmusik",
@@ -4012,7 +4084,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2127/luteduo.jpg"
 },
 {
 "id": "ludvika-ulrika-kyrka:2027-02-24:1212:lunchmusik-kl-12-12",
@@ -4400,7 +4473,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://lkms.se/wp-content/uploads/2026/09/721-Pontus-Carron-OIP-1736771778.jpeg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-02:1900:polina-osetinskaja-v-rkonsert",
@@ -4812,7 +4886,7 @@
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
 "lon": 15.22892,
-"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/023e31f5-dedf-44b5-b896-0f882eed3edc/l0,t57,w2000,h1500/image-768x576.jpg"
+"image": "https://www.orebrokammarmusik.se/bilder/8705b17989a98636-455.webp"
 },
 {
 "id": "eric-ericson-choral-centre:2027-03-07:1800:ericsong-vokalharmonin",
@@ -5396,7 +5470,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://lkms.se/wp-content/uploads/2026/04/722-Trio-Reinecke1.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-03-15:1930:sthlm-blue-tide-en-hyllning-till-gunnar-",
@@ -6084,7 +6159,8 @@
 "member": true,
 "arranger": "uppsala-kammarmusikforening",
 "lat": 59.86168,
-"lon": 17.63627
+"lon": 17.63627,
+"image": "https://lkms.se/wp-content/uploads/2026/09/721-Pontus-Carron-OIP-1736771778.jpeg"
 },
 {
 "id": "eu:spira-jonkoping:2027-03-23:1830:sara-ald-n-trio",
@@ -6190,7 +6266,8 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "http://waldemarsudde.se/wp-content/uploads/2026/12/Fredriksson-Karl-Magnus-Foto-Noa-Lundgren-Beskuren-scaled.jpg"
 },
 {
 "id": "sodertalje-pastorat:2027-04-02:1200:lunchmusik",
@@ -6426,7 +6503,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://lkms.se/wp-content/uploads/2026/04/723-Trio-K-1-scaled.jpg"
 },
 {
 "id": "vanersborgs-musikforening:2027-04-07:1900:piano-duo-maila-lidna-tiiu-sisask",
@@ -6815,7 +6893,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/6295/easy-beats-percussion-trio.jpg"
 },
 {
 "id": "uppsala-kammarmusikforening:2027-04-12:1900:edsbergs-diplomander",
@@ -7159,7 +7238,7 @@
 "arranger": "orebro-kammarmusikforening",
 "lat": 59.27028,
 "lon": 15.22892,
-"image": "https://www.orebrokammarmusik.se/wp-content/uploads/go-x/u/5a640d88-7d47-43d8-bb88-ca48161c8cc5/l0,t146,w2000,h1500/image-768x576.jpg"
+"image": "https://www.orebrokammarmusik.se/bilder/45f4b882501711bb-455.webp"
 },
 {
 "id": "sandvikens-kammarmusikforening:2027-04-18:1600:erik-rydvall-m-ter-ale-m-ller",
@@ -7267,7 +7346,8 @@
 "member": true,
 "arranger": "lunds-kammarmusiksallskap",
 "cityLat": 55.70584,
-"cityLon": 13.19321
+"cityLon": 13.19321,
+"image": "https://lkms.se/wp-content/uploads/2026/04/724-Ensemble-Mutatis.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-04-19:1900:ntligen-m-ndag-med-str-kkvartett-och-sla",
@@ -7696,7 +7776,8 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602
+"cityLon": 18.29602,
+"image": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
 },
 {
 "id": "storkyrkan-st-jacob:2027-04-25:1600:pilgrimstoner",
@@ -8252,7 +8333,8 @@
 "member": true,
 "arranger": "spelrum-kammarmusik-i-falun",
 "lat": 60.61046,
-"lon": 15.63296
+"lon": 15.63296,
+"image": "https://images.staticjw.com/spe/2127/musikkonservatoriet_cmyk.jpg"
 },
 {
 "id": "musik-pa-udden:2027-05-19:1830:v-rkonsert",
@@ -8273,7 +8355,8 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "http://waldemarsudde.se/wp-content/uploads/2022/11/lindh_irene_27beskuren-scaled.jpg"
 },
 {
 "id": "eu:konserthuset-stockholm:2027-05-19:1930:sthlm-blue-tide-gageego",
@@ -9015,7 +9098,8 @@
 "member": true,
 "arranger": "musik-pa-udden",
 "cityLat": 59.32938,
-"cityLon": 18.06871
+"cityLon": 18.06871,
+"image": "http://waldemarsudde.se/wp-content/uploads/2026/06/Musik-pa-UddenAnna-Christensson-09-fotograf-Lars-Lo╠efvendahl.jpg"
 },
 {
 "id": "vadstena-akademien:2027-07-25:1830:den-sjungande-n",
@@ -9148,6 +9232,25 @@
 "cityLat": 58.44863,
 "cityLon": 14.88969,
 "image": "https://static.wixstatic.com/media/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg/v1/fill/w_2500,h_1656,al_c/f14972_c950d15e277049949b7fac69ac0ea6d3~mv2_d_2362_1565_s_2.jpg"
+},
+{
+"id": "kulturforeningen-katrina:2027-08-04::katrina-kammarmusikfestival-2027",
+"title": "Katrina Kammarmusikfestival 2027",
+"genre": "Kammarmusik",
+"date": "2027-08-04",
+"time": "",
+"endTime": "",
+"church": "Åland",
+"parish": "Kulturföreningen Katrina",
+"city": "Mariehamn",
+"county": "Åland",
+"url": "https://www.katrina.ax/kalender/katrina-kammarmusikfestival-2027",
+"ticketUrl": "",
+"status": "",
+"description": "Festival på Åland 4-7.8.2027 Fyra dagar med ett tiotal evenemang på olika platser på Åland. Konstnärlig ledare: Cecilia Zilliacus (violin) Tema: MINNE Vi kan lova dig en festival som är öppen, familjär och nyfiken. Programmet är variationsrikt och överraskar. På Katrina kammarmusikfestival möts internationellt verksamma solister och kammarmusiker från Finland, Sverige och hela Europa. Musikerna samlas i olika konstellationer och ensembler, både nya och etablerade, och får möjlighet att utforska musiken tillsammans. I mötet mellan olika musikaliska personligheter, erfarenheter och uttryck växer festivalens unika klangvärld fram. Passion möter professionalism – och ljuv musik uppstår.",
+"kind": "Förening",
+"member": true,
+"arranger": "kulturforeningen-katrina"
 },
 {
 "id": "vadstena-akademien:2027-08-07:1830:den-sjungande-n",
@@ -9727,7 +9830,8 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602
+"cityLon": 18.29602,
+"image": "http://www.musikaliskavisby.se/wp-content/uploads/2021/02/Musikaliska-sallskapet_beskuren-kopia.jpg"
 },
 {
 "id": "musikaliska-sallskapet-i-visby:2027-11-21:1600:gotlands-sinfonietta",
@@ -9748,7 +9852,8 @@
 "member": true,
 "arranger": "musikaliska-sallskapet-i-visby",
 "cityLat": 57.64089,
-"cityLon": 18.29602
+"cityLon": 18.29602,
+"image": "https://www.musikaliskavisby.se/wp-content/uploads/2019/10/cropped-IMG_6070-1.jpg"
 }
 ]
 }
